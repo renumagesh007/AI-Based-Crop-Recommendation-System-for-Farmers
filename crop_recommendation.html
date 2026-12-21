@@ -1,0 +1,167 @@
+{% extends "base.html" %}
+{% block title %}{{ t('crop_recommendation') }}{% endblock %}
+
+{% block content %}
+<div class="fade-in-up">
+    <div class="d-flex flex-wrap justify-content-between align-items-center mb-3 gap-2">
+        <div>
+            <h3 class="fw-bold text-success mb-1"><i class="bi bi-cpu me-2"></i>{{ t('crop_recommendation') }}</h3>
+            <p class="text-muted small mb-0">
+                Powered by trained <strong>RandomForestClassifier</strong>
+                (Test Accuracy: {{ ((metrics.get('test_accuracy', 0)) * 100)|round(2) }}%,
+                5-Fold CV: {{ ((metrics.get('cv_accuracy_mean', 0)) * 100)|round(2) }}%,
+                Classes: {{ metrics.get('num_classes', 22) }} crops)
+            </p>
+        </div>
+        <div class="d-flex gap-2">
+            {% if latest_soil or latest_weather %}
+            <button type="button" class="btn btn-outline-agri btn-sm" id="autoFillBtn">
+                <i class="bi bi-magic me-1"></i>Load My Latest Soil &amp; Weather
+            </button>
+            {% endif %}
+            <a href="{{ url_for('market.download_report', report_type='crop') }}" class="btn btn-outline-agri btn-sm">
+                <i class="bi bi-file-earmark-pdf me-1"></i>{{ t('download_pdf') }}
+            </a>
+        </div>
+    </div>
+
+    <div class="row g-4">
+        <div class="col-lg-5">
+            <div class="agri-card p-4">
+                <h5 class="fw-bold mb-3">Soil &amp; Climate Inputs</h5>
+                <form method="POST">
+                    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                    <div class="row g-3">
+                        <div class="col-4">
+                            <label class="form-label small fw-semibold">N (kg/ha)</label>
+                            <input type="number" step="0.1" name="nitrogen" id="inpN" class="form-control" required value="{{ request.form.get('nitrogen', '82') }}">
+                        </div>
+                        <div class="col-4">
+                            <label class="form-label small fw-semibold">P (kg/ha)</label>
+                            <input type="number" step="0.1" name="phosphorus" id="inpP" class="form-control" required value="{{ request.form.get('phosphorus', '48') }}">
+                        </div>
+                        <div class="col-4">
+                            <label class="form-label small fw-semibold">K (kg/ha)</label>
+                            <input type="number" step="0.1" name="potassium" id="inpK" class="form-control" required value="{{ request.form.get('potassium', '40') }}">
+                        </div>
+                        <div class="col-6">
+                            <label class="form-label small fw-semibold">{{ t('temperature') }}</label>
+                            <input type="number" step="0.1" name="temperature" id="inpTemp" class="form-control" required value="{{ request.form.get('temperature', '24.5') }}">
+                        </div>
+                        <div class="col-6">
+                            <label class="form-label small fw-semibold">{{ t('humidity') }}</label>
+                            <input type="number" step="0.1" name="humidity" id="inpHum" class="form-control" required value="{{ request.form.get('humidity', '82') }}">
+                        </div>
+                        <div class="col-6">
+                            <label class="form-label small fw-semibold">{{ t('soil_ph') }}</label>
+                            <input type="number" step="0.1" name="ph" id="inpPh" class="form-control" required value="{{ request.form.get('ph', '6.4') }}">
+                        </div>
+                        <div class="col-6">
+                            <label class="form-label small fw-semibold">{{ t('rainfall') }}</label>
+                            <input type="number" step="0.1" name="rainfall" id="inpRain" class="form-control" required value="{{ request.form.get('rainfall', '220') }}">
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-agri w-100 mt-4">
+                        <i class="bi bi-stars me-1"></i>Predict Suitable Crops
+                    </button>
+                </form>
+            </div>
+        </div>
+
+        <div class="col-lg-7">
+            {% if prediction %}
+            <div class="agri-card p-4 mb-4 border-success">
+                <div class="d-flex flex-wrap justify-content-between align-items-center mb-3">
+                    <div>
+                        <span class="badge badge-soft-green mb-1">Top ML Prediction</span>
+                        <h2 class="fw-bold text-success mb-0">
+                            {{ prediction.predicted_crop|title }}
+                            {% if crop_detail and crop_detail.tamil_name %}
+                            <span class="fs-5 text-muted">({{ crop_detail.tamil_name }})</span>
+                            {% endif %}
+                        </h2>
+                    </div>
+                    <div class="text-end">
+                        <div class="fs-3 fw-bold text-success">{{ prediction.confidence }}%</div>
+                        <div class="small text-muted">Model Probability</div>
+                    </div>
+                </div>
+
+                {% if crop_detail %}
+                <div class="row g-2 mb-3 small">
+                    <div class="col-md-4"><div class="p-2 bg-light rounded"><strong>Soil:</strong> {{ crop_detail.ideal_soil_types }}</div></div>
+                    <div class="col-md-4"><div class="p-2 bg-light rounded"><strong>Duration:</strong> {{ crop_detail.growing_duration_days }} days</div></div>
+                    <div class="col-md-4"><div class="p-2 bg-light rounded"><strong>Water:</strong> {{ crop_detail.water_requirement_level }}</div></div>
+                </div>
+                <p class="small text-muted">{{ crop_detail.description }}</p>
+                {% endif %}
+
+                <h6 class="fw-bold mt-3 mb-2">Top 5 Candidate Crops Ranked by Probability</h6>
+                <canvas id="topCropsChart" height="150"></canvas>
+            </div>
+            {% endif %}
+
+            <div class="agri-card p-4">
+                <h6 class="fw-bold text-success mb-3">Recent Recommendations</h6>
+                {% if history %}
+                <div class="table-responsive">
+                    <table class="table table-sm table-hover align-middle mb-0">
+                        <thead class="table-light">
+                            <tr><th>Date</th><th>Crop</th><th>Confidence</th><th>NPK</th><th>Climate</th></tr>
+                        </thead>
+                        <tbody>
+                            {% for h in history %}
+                            <tr>
+                                <td class="small">{{ h.created_at.strftime('%Y-%m-%d') }}</td>
+                                <td class="fw-bold text-success">{{ h.predicted_crop|title }}</td>
+                                <td><span class="badge badge-soft-green">{{ h.confidence_score }}%</span></td>
+                                <td class="small">{{ h.nitrogen|int }}-{{ h.phosphorus|int }}-{{ h.potassium|int }} (pH {{ h.ph }})</td>
+                                <td class="small">{{ h.temperature }}°C, {{ h.humidity }}%, {{ h.rainfall }}mm</td>
+                            </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+                {% else %}
+                <p class="text-muted small mb-0">{{ t('no_data_yet') }}</p>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block extra_scripts %}
+<script>
+const autoFillBtn = document.getElementById("autoFillBtn");
+if (autoFillBtn) {
+    autoFillBtn.addEventListener("click", function () {
+        fillInputsFromDataset({
+            inpN: {{ latest_soil.nitrogen if latest_soil else 'null' }},
+            inpP: {{ latest_soil.phosphorus if latest_soil else 'null' }},
+            inpK: {{ latest_soil.potassium if latest_soil else 'null' }},
+            inpPh: {{ latest_soil.ph if latest_soil else 'null' }},
+            inpTemp: {{ latest_weather.temperature if latest_weather else 'null' }},
+            inpHum: {{ latest_weather.humidity if latest_weather else 'null' }},
+            inpRain: {{ latest_weather.rainfall if latest_weather else 'null' }}
+        });
+    });
+}
+{% if prediction %}
+const topPreds = {{ prediction.top_predictions | tojson }};
+new Chart(document.getElementById("topCropsChart"), {
+    type: "bar",
+    data: {
+        labels: topPreds.map(p => p.crop.toUpperCase()),
+        datasets: [{
+            label: "Confidence (%)",
+            data: topPreds.map(p => p.confidence),
+            backgroundColor: ["#1b5e20", "#2e7d32", "#43a047", "#66bb6a", "#a5d6a7"],
+            borderRadius: 8
+        }]
+    },
+    options: { indexAxis: "y", responsive: true, scales: { x: { max: 100 } } }
+});
+{% endif %}
+</script>
+{% endblock %}

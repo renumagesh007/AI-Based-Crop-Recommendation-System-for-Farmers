@@ -1,0 +1,86 @@
+{% extends "base.html" %}
+{% block title %}{{ t('irrigation') }}{% endblock %}
+
+{% block content %}
+<div class="fade-in-up">
+    <h3 class="fw-bold text-success mb-1"><i class="bi bi-water me-2"></i>{{ t('irrigation') }}</h3>
+    <p class="text-muted small mb-3">Analyze climate and crop water requirements for advisory scheduling and water conservation.</p>
+
+    <div class="row g-4">
+        <div class="col-lg-5">
+            <div class="agri-card p-4">
+                <h5 class="fw-bold mb-3">Field &amp; Climate Conditions</h5>
+                <form method="POST">
+                    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                    <div class="mb-3">
+                        <label class="form-label small fw-semibold">Crop</label>
+                        <select name="crop_name" class="form-select">
+                            {% for c in crops %}
+                            <option value="{{ c.crop_name }}" {{ 'selected' if request.form.get('crop_name') == c.crop_name }}>
+                                {{ c.crop_name|title }} ({{ c.water_requirement_level }} water)
+                            </option>
+                            {% endfor %}
+                        </select>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label small fw-semibold">{{ t('soil_type') }}</label>
+                        <select name="soil_type" class="form-select">
+                            {% for s in soil_types %}
+                            <option value="{{ s }}">{{ s }}</option>
+                            {% endfor %}
+                        </select>
+                    </div>
+                    <div class="row g-2 mb-3">
+                        <div class="col-4">
+                            <label class="form-label small fw-semibold">Temp (°C)</label>
+                            <input type="number" step="0.1" name="temperature" class="form-control" required value="{{ request.form.get('temperature', latest_weather.temperature if latest_weather else '30') }}">
+                        </div>
+                        <div class="col-4">
+                            <label class="form-label small fw-semibold">Humidity (%)</label>
+                            <input type="number" step="0.1" name="humidity" class="form-control" required value="{{ request.form.get('humidity', latest_weather.humidity if latest_weather else '65') }}">
+                        </div>
+                        <div class="col-4">
+                            <label class="form-label small fw-semibold">Rainfall (mm)</label>
+                            <input type="number" step="0.1" name="rainfall" class="form-control" required value="{{ request.form.get('rainfall', latest_weather.rainfall if latest_weather else '60') }}">
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-agri w-100">Generate Irrigation Advisory</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="col-lg-7">
+            {% if result %}
+            <div class="agri-card p-4 border-success">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                    <h5 class="fw-bold text-success mb-0">{{ result.crop_name }} — {{ result.recommendation_status }}</h5>
+                    <span class="badge badge-soft-green">{{ t('advisory_only') }}</span>
+                </div>
+                <div class="row g-2 text-center mb-3">
+                    <div class="col-4"><div class="p-2 bg-light rounded"><strong>{{ result.water_requirement_level }}</strong><div class="small text-muted">Water Demand ({{ result.water_requirement_mm }})</div></div></div>
+                    <div class="col-4"><div class="p-2 bg-light rounded"><strong>{{ result.evapotranspiration_stress }}</strong><div class="small text-muted">Evap. Stress</div></div></div>
+                    <div class="col-4"><div class="p-2 bg-light rounded"><strong>~{{ result.suggested_interval_days }} Days</strong><div class="small text-muted">Suggested Interval</div></div></div>
+                </div>
+                <p class="small mb-3">{{ result.schedule_note }}</p>
+                <h6 class="fw-bold text-success">Water-Saving Recommendations</h6>
+                <ul class="small mb-3">
+                    {% for tip in result.water_saving_tips %}
+                    <li>{{ tip }}</li>
+                    {% endfor %}
+                </ul>
+                <div class="alert alert-secondary small mb-0">{{ result.hardware_disclaimer }}</div>
+            </div>
+            {% else %}
+            <div class="agri-card p-4">
+                <h6 class="fw-bold text-success">How Smart Irrigation Advisory Works</h6>
+                <p class="small text-muted mb-0">
+                    Select your crop, soil texture, and recent temperature, humidity, and rainfall values.
+                    The system calculates evapotranspiration stress, suggests an advisory irrigation interval, and shares practical water conservation practices.
+                    <em>Note: Advisory guidance only — does not control physical irrigation valves or pumps.</em>
+                </p>
+            </div>
+            {% endif %}
+        </div>
+    </div>
+</div>
+{% endblock %}

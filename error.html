@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}Error {{ code }}{% endblock %}
+{% block content %}
+<div class="container py-5 text-center">
+    <div class="agri-card p-5 mx-auto" style="max-width: 540px;">
+        <div class="display-3 fw-bold text-success mb-2">{{ code }}</div>
+        <h4 class="mb-3">{{ message }}</h4>
+        <a href="{{ url_for('main.home') }}" class="btn btn-agri">Return Home</a>
+    </div>
+</div>
+{% endblock %}

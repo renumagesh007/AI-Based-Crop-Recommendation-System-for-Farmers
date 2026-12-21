@@ -1,0 +1,111 @@
+{% extends "base.html" %}
+{% block title %}{{ t('disease_detection') }}{% endblock %}
+
+{% block content %}
+<div class="fade-in-up">
+    <div class="d-flex flex-wrap justify-content-between align-items-center mb-3 gap-2">
+        <div>
+            <h3 class="fw-bold text-success mb-1"><i class="bi bi-camera me-2"></i>{{ t('disease_detection') }}</h3>
+            <p class="text-muted small mb-0">Upload a crop leaf photo for TensorFlow image classification (when trained model weights are configured).</p>
+        </div>
+        <span class="badge {{ 'bg-success' if model_status.ready else 'bg-warning text-dark' }} px-3 py-2">
+            {{ 'TensorFlow Model Ready' if model_status.ready else 'Model Weights Not Configured (Setup Required)' }}
+        </span>
+    </div>
+
+    <div class="row g-4">
+        <div class="col-lg-5">
+            <div class="agri-card p-4">
+                <h5 class="fw-bold mb-3">Upload Leaf Image</h5>
+                <form method="POST" enctype="multipart/form-data">
+                    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                    <div class="mb-3">
+                        <label class="form-label small fw-semibold">Crop Name</label>
+                        <input type="text" name="crop_type" class="form-control" placeholder="e.g., Tomato, Rice, Cotton" required>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label small fw-semibold">Leaf Image (PNG, JPG, JPEG, WEBP)</label>
+                        <input type="file" name="leaf_image" accept=".png,.jpg,.jpeg,.webp" class="form-control" onchange="previewLeafImage(this)" required>
+                    </div>
+                    <div class="leaf-preview-box mb-3">
+                        <span id="leafPreviewPlaceholder" class="text-muted small">Image preview will appear here</span>
+                        <img id="leafPreviewImg" class="d-none" alt="Leaf preview">
+                    </div>
+                    <button type="submit" class="btn btn-agri w-100">Analyze Leaf Image</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="col-lg-7">
+            {% if result %}
+            <div class="agri-card p-4 mb-4">
+                <h5 class="fw-bold text-success mb-2">Scan Result</h5>
+                <div class="row g-3 align-items-center">
+                    <div class="col-sm-4 text-center">
+                        <img src="{{ url_for('static', filename='uploads/' + result.record.image_filename) }}"
+                             class="img-fluid rounded border" style="max-height: 160px;" alt="Uploaded leaf">
+                    </div>
+                    <div class="col-sm-8">
+                        {% if result.prediction.model_available %}
+                        <div class="mb-1"><span class="badge bg-success">Predicted Disease</span></div>
+                        <h4 class="fw-bold text-success">{{ result.prediction.detected_disease }}</h4>
+                        <p class="mb-2"><strong>Confidence:</strong> {{ result.prediction.confidence }}%</p>
+                        <div class="alert alert-success small mb-0">
+                            <strong>Preventive Guidance:</strong> {{ result.prediction.preventive_guidance }}
+                        </div>
+                        {% else %}
+                        <div class="alert alert-warning mb-0 small">
+                            <strong>Trained Model Unavailable:</strong> {{ result.prediction.status_message }}<br>
+                            Per strict accuracy guidelines, no fabricated disease prediction is shown. Your uploaded image was saved cleanly.
+                        </div>
+                        {% endif %}
+                    </div>
+                </div>
+            </div>
+            {% endif %}
+
+            {% if not model_status.ready %}
+            <div class="agri-card p-4 mb-4 border-warning">
+                <h6 class="fw-bold text-success mb-2"><i class="bi bi-wrench-adjustable me-2"></i>TensorFlow Disease Model Setup Guide</h6>
+                <p class="small text-muted mb-2">
+                    To activate automated leaf disease classification, install TensorFlow and place trained model weights in <code>ml/models/</code>:
+                </p>
+                <ol class="small mb-2">
+                    <li>Install TensorFlow: <code>pip install tensorflow==2.18.0</code></li>
+                    <li>Organize a labeled leaf dataset (e.g., PlantVillage) into <code>datasets/plant_disease/train/</code> and <code>val/</code>.</li>
+                    <li>Run the included training script:<br><code>python ml/train_disease_model.py --data_dir datasets/plant_disease --epochs 10</code></li>
+                    <li>Verify <code>ml/models/plant_disease_model.keras</code> and <code>ml/models/disease_labels.json</code> exist.</li>
+                </ol>
+                <div class="small text-muted">
+                    Status — TensorFlow installed: <strong>{{ model_status.tensorflow_installed }}</strong> |
+                    Weights present: <strong>{{ model_status.weights_present }}</strong>
+                </div>
+            </div>
+            {% endif %}
+
+            <div class="agri-card p-4">
+                <h6 class="fw-bold text-success mb-3">Recent Leaf Scan Records</h6>
+                {% if history %}
+                <div class="table-responsive">
+                    <table class="table table-sm align-middle mb-0">
+                        <thead class="table-light"><tr><th>Date</th><th>Crop</th><th>Result</th><th>Confidence</th></tr></thead>
+                        <tbody>
+                            {% for h in history %}
+                            <tr>
+                                <td class="small">{{ h.created_at.strftime('%Y-%m-%d') }}</td>
+                                <td class="small fw-semibold">{{ h.crop_type }}</td>
+                                <td class="small">{{ h.detected_disease or 'Model weights pending' }}</td>
+                                <td class="small">{{ (h.confidence_score|string + '%') if h.confidence_score is not none else '-' }}</td>
+                            </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+                {% else %}
+                <p class="text-muted small mb-0">{{ t('no_data_yet') }}</p>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

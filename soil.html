@@ -1,0 +1,124 @@
+{% extends "base.html" %}
+{% block title %}{{ t('soil_analysis') }}{% endblock %}
+
+{% block content %}
+<div class="fade-in-up">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <div>
+            <h3 class="fw-bold text-success mb-1"><i class="bi bi-layers me-2"></i>{{ t('soil_analysis') }}</h3>
+            <p class="text-muted small mb-0">Evaluate NPK nutrient levels, soil pH balance, and soil type suitability.</p>
+        </div>
+        <a href="{{ url_for('market.download_report', report_type='soil') }}" class="btn btn-outline-agri btn-sm">
+            <i class="bi bi-file-earmark-pdf me-1"></i>{{ t('download_pdf') }}
+        </a>
+    </div>
+
+    <div class="row g-4">
+        <div class="col-lg-5">
+            <div class="agri-card p-4">
+                <h5 class="fw-bold mb-3">Enter Soil Test Parameters</h5>
+                <form method="POST">
+                    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <label class="form-label fw-semibold">{{ t('nitrogen') }} (kg/ha)</label>
+                            <input type="number" step="0.1" min="0" max="300" name="nitrogen" class="form-control" required value="{{ request.form.get('nitrogen', '80') }}">
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label fw-semibold">{{ t('phosphorus') }} (kg/ha)</label>
+                            <input type="number" step="0.1" min="0" max="300" name="phosphorus" class="form-control" required value="{{ request.form.get('phosphorus', '45') }}">
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label fw-semibold">{{ t('potassium') }} (kg/ha)</label>
+                            <input type="number" step="0.1" min="0" max="400" name="potassium" class="form-control" required value="{{ request.form.get('potassium', '42') }}">
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label fw-semibold">{{ t('soil_ph') }}</label>
+                            <input type="number" step="0.1" min="3.0" max="10.0" name="ph" class="form-control" required value="{{ request.form.get('ph', '6.5') }}">
+                        </div>
+                        <div class="col-12">
+                            <label class="form-label fw-semibold">{{ t('soil_type') }}</label>
+                            <select name="soil_type" class="form-select" required>
+                                {% for s in soil_types %}
+                                <option value="{{ s }}" {{ 'selected' if request.form.get('soil_type') == s }}>{{ s }}</option>
+                                {% endfor %}
+                            </select>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-agri w-100 mt-4">{{ t('analyze') }}</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="col-lg-7">
+            {% if result %}
+            <div class="agri-card p-4 mb-4">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                    <h5 class="fw-bold text-success mb-0">Diagnostic Summary</h5>
+                    <span class="badge bg-success fs-6">{{ result.analysis.soil_health_score }} / 100 ({{ result.analysis.health_status }})</span>
+                </div>
+                <div class="row g-2 mb-3 text-center">
+                    <div class="col-3"><div class="p-2 rounded bg-light"><div class="small text-muted">Nitrogen</div><strong>{{ result.analysis.n_status }}</strong></div></div>
+                    <div class="col-3"><div class="p-2 rounded bg-light"><div class="small text-muted">Phosphorus</div><strong>{{ result.analysis.p_status }}</strong></div></div>
+                    <div class="col-3"><div class="p-2 rounded bg-light"><div class="small text-muted">Potassium</div><strong>{{ result.analysis.k_status }}</strong></div></div>
+                    <div class="col-3"><div class="p-2 rounded bg-light"><div class="small text-muted">pH</div><strong>{{ result.analysis.ph_status }}</strong></div></div>
+                </div>
+                <p class="mb-3 small">{{ result.analysis.suitability_notes }}</p>
+                <canvas id="soilRadarChart" height="160"></canvas>
+            </div>
+            {% endif %}
+
+            <div class="agri-card p-4">
+                <h6 class="fw-bold text-success mb-3">Recent Soil Records</h6>
+                {% if history %}
+                <div class="table-responsive">
+                    <table class="table table-sm table-hover align-middle mb-0">
+                        <thead class="table-light">
+                            <tr><th>Date</th><th>Soil Type</th><th>N-P-K</th><th>pH</th><th>Score</th></tr>
+                        </thead>
+                        <tbody>
+                            {% for h in history %}
+                            <tr>
+                                <td class="small">{{ h.recorded_at.strftime('%Y-%m-%d') }}</td>
+                                <td class="small">{{ h.soil_type }}</td>
+                                <td class="small">{{ h.nitrogen|round(0)|int }}-{{ h.phosphorus|round(0)|int }}-{{ h.potassium|round(0)|int }}</td>
+                                <td class="small">{{ h.ph }}</td>
+                                <td><span class="badge badge-soft-green">{{ h.soil_health_score }} ({{ h.health_status }})</span></td>
+                            </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+                {% else %}
+                <p class="text-muted small mb-0">{{ t('no_data_yet') }}</p>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block extra_scripts %}
+{% if result %}
+<script>
+new Chart(document.getElementById("soilRadarChart"), {
+    type: "bar",
+    data: {
+        labels: ["Nitrogen (N)", "Phosphorus (P)", "Potassium (K)", "pH x 10"],
+        datasets: [{
+            label: "Measured Soil Profile",
+            data: [
+                {{ result.record.nitrogen }},
+                {{ result.record.phosphorus }},
+                {{ result.record.potassium }},
+                {{ (result.record.ph * 10)|round(1) }}
+            ],
+            backgroundColor: ["#1b5e20", "#2e7d32", "#43a047", "#81c784"],
+            borderRadius: 8
+        }]
+    },
+    options: { responsive: true, plugins: { legend: { display: false } } }
+});
+</script>
+{% endif %}
+{% endblock %}

@@ -1,0 +1,95 @@
+{% extends "base.html" %}
+{% block title %}{{ t('profile') }}{% endblock %}
+
+{% block content %}
+<div class="fade-in-up">
+    <h3 class="fw-bold text-success mb-3"><i class="bi bi-person-badge me-2"></i>{{ t('profile') }}</h3>
+    <div class="row g-4">
+        <div class="col-lg-8">
+            <div class="agri-card p-4">
+                <h5 class="fw-bold mb-3">Farmer Details &amp; Farm Profile</h5>
+                <form method="POST">
+                    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                    <input type="hidden" name="action" value="update_profile">
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <label class="form-label fw-semibold">Full Name</label>
+                            <input type="text" name="full_name" class="form-control" value="{{ current_user.full_name }}" required>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label fw-semibold">Email (Read-only)</label>
+                            <input type="email" class="form-control bg-light" value="{{ current_user.email }}" disabled>
+                        </div>
+                        <div class="col-md-4">
+                            <label class="form-label fw-semibold">Phone</label>
+                            <input type="text" name="phone" class="form-control" value="{{ profile.phone or '' }}">
+                        </div>
+                        <div class="col-md-4">
+                            <label class="form-label fw-semibold">State</label>
+                            <input type="text" name="state" class="form-control" value="{{ profile.state or '' }}">
+                        </div>
+                        <div class="col-md-4">
+                            <label class="form-label fw-semibold">District</label>
+                            <input type="text" name="district" class="form-control" value="{{ profile.district or '' }}">
+                        </div>
+                        <div class="col-md-4">
+                            <label class="form-label fw-semibold">Village</label>
+                            <input type="text" name="village" class="form-control" value="{{ profile.village or '' }}">
+                        </div>
+                        <div class="col-md-4">
+                            <label class="form-label fw-semibold">Farm Size (Hectares)</label>
+                            <input type="number" step="0.1" min="0.1" name="farm_size_hectares" class="form-control" value="{{ profile.farm_size_hectares or 1.0 }}">
+                        </div>
+                        <div class="col-md-4">
+                            <label class="form-label fw-semibold">Primary Soil Type</label>
+                            <select name="primary_soil_type" class="form-select">
+                                {% for s in soil_types %}
+                                <option value="{{ s }}" {{ 'selected' if profile.primary_soil_type == s }}>{{ s }}</option>
+                                {% endfor %}
+                            </select>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label fw-semibold">Irrigation Source</label>
+                            <input type="text" name="irrigation_source" class="form-control" value="{{ profile.irrigation_source or '' }}" placeholder="Canal, Borewell, Rainfed...">
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label fw-semibold">Preferred Language</label>
+                            <select name="preferred_language" class="form-select">
+                                <option value="en" {{ 'selected' if current_user.preferred_language == 'en' }}>English</option>
+                                <option value="ta" {{ 'selected' if current_user.preferred_language == 'ta' }}>தமிழ் (Tamil)</option>
+                            </select>
+                        </div>
+                        <div class="col-12">
+                            <label class="form-label fw-semibold">Preferred Crops</label>
+                            <input type="text" name="preferred_crops" class="form-control" value="{{ profile.preferred_crops or '' }}" placeholder="e.g., rice, maize, cotton">
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-agri mt-3">Save Profile</button>
+                </form>
+            </div>
+        </div>
+        <div class="col-lg-4">
+            <div class="agri-card p-4">
+                <h5 class="fw-bold mb-3">Change Password</h5>
+                <form method="POST">
+                    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                    <input type="hidden" name="action" value="change_password">
+                    <div class="mb-3">
+                        <label class="form-label small fw-semibold">Current Password</label>
+                        <input type="password" name="current_password" class="form-control" required>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label small fw-semibold">New Password</label>
+                        <input type="password" name="new_password" class="form-control" minlength="6" required>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label small fw-semibold">Confirm New Password</label>
+                        <input type="password" name="confirm_password" class="form-control" minlength="6" required>
+                    </div>
+                    <button type="submit" class="btn btn-outline-agri w-100">Update Password</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

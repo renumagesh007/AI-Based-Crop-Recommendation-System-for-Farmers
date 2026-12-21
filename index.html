@@ -1,0 +1,73 @@
+{% extends "base.html" %}
+{% block title %}{{ t('reports') }}{% endblock %}
+
+{% block content %}
+<div class="fade-in-up">
+    <h3 class="fw-bold text-success mb-1"><i class="bi bi-file-earmark-pdf me-2"></i>{{ t('reports') }}</h3>
+    <p class="text-muted small mb-4">Generate and download formatted PDF reports for your farm records and AI insights.</p>
+
+    <div class="row g-3">
+        <div class="col-md-6 col-lg-4">
+            <div class="agri-card agri-card-hover p-4 h-100 d-flex flex-column">
+                <div class="stat-icon mb-3"><i class="bi bi-layers"></i></div>
+                <h5 class="fw-bold">Soil Analysis Report</h5>
+                <p class="small text-muted flex-grow-1">NPK levels, pH diagnostics, health scores, and suitability insights ({{ counts.soil }} records).</p>
+                <a href="{{ url_for('market.download_report', report_type='soil') }}" class="btn btn-agri">
+                    <i class="bi bi-download me-1"></i>Download Soil PDF
+                </a>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+            <div class="agri-card agri-card-hover p-4 h-100 d-flex flex-column">
+                <div class="stat-icon mb-3"><i class="bi bi-cpu"></i></div>
+                <h5 class="fw-bold">Crop Recommendation Report</h5>
+                <p class="small text-muted flex-grow-1">Random Forest crop suggestions, confidence probabilities, and climate inputs ({{ counts.crop }} records).</p>
+                <a href="{{ url_for('market.download_report', report_type='crop') }}" class="btn btn-agri">
+                    <i class="bi bi-download me-1"></i>Download Crop PDF
+                </a>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+            <div class="agri-card agri-card-hover p-4 h-100 d-flex flex-column">
+                <div class="stat-icon mb-3"><i class="bi bi-droplet-half"></i></div>
+                <h5 class="fw-bold">Fertilizer Recommendation Report</h5>
+                <p class="small text-muted flex-grow-1">Nutrient deficiency breakdown, suggested inputs, and agronomic notes ({{ counts.fertilizer }} records).</p>
+                <a href="{{ url_for('market.download_report', report_type='fertilizer') }}" class="btn btn-agri">
+                    <i class="bi bi-download me-1"></i>Download Fertilizer PDF
+                </a>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-lg-6">
+            <div class="agri-card agri-card-hover p-4 h-100 d-flex flex-column">
+                <div class="stat-icon mb-3"><i class="bi bi-bar-chart-steps"></i></div>
+                <h5 class="fw-bold">Crop Comparison Report</h5>
+                <p class="small text-muted">Choose crops to compare in your downloadable matrix PDF:</p>
+                <form method="GET" action="{{ url_for('market.download_report', report_type='comparison') }}" class="mt-auto">
+                    <select name="crops" class="form-select form-select-sm mb-3" multiple size="4">
+                        {% for c in crops %}
+                        <option value="{{ c.crop_name }}" {{ 'selected' if c.crop_name in ['rice', 'maize', 'chickpea', 'cotton'] }}>{{ c.crop_name|title }}</option>
+                        {% endfor %}
+                    </select>
+                    <button type="submit" class="btn btn-agri w-100">
+                        <i class="bi bi-download me-1"></i>Download Comparison PDF
+                    </button>
+                </form>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-lg-6">
+            <div class="agri-card agri-card-hover p-4 h-100 d-flex flex-column">
+                <div class="stat-icon mb-3"><i class="bi bi-clock-history"></i></div>
+                <h5 class="fw-bold">Recommendation History Report</h5>
+                <p class="small text-muted flex-grow-1">Complete unified timeline of soil, weather, crop, fertilizer, irrigation, disease, and yield logs ({{ counts.history }} entries).</p>
+                <a href="{{ url_for('market.download_report', report_type='history') }}" class="btn btn-agri mt-auto">
+                    <i class="bi bi-download me-1"></i>Download Full History PDF
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

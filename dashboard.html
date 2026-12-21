@@ -1,0 +1,244 @@
+{% extends "base.html" %}
+{% block title %}{{ t('admin_panel') }}{% endblock %}
+
+{% block content %}
+<div class="fade-in-up">
+    <div class="d-flex flex-wrap justify-content-between align-items-center mb-3 gap-2">
+        <div>
+            <h3 class="fw-bold text-success mb-1"><i class="bi bi-shield-check me-2"></i>{{ t('admin_panel') }}</h3>
+            <p class="text-muted small mb-0">
+                Database Engine: <span class="badge badge-soft-green">{{ db_engine|upper }}</span> &bull;
+                Crop RF Accuracy: <span class="badge bg-success">{{ ((metrics.get('crop_recommendation', {}).get('test_accuracy', 0)) * 100)|round(2) }}%</span>
+            </p>
+        </div>
+    </div>
+
+    <!-- System KPIs -->
+    <div class="row g-3 mb-4">
+        <div class="col-6 col-lg-3"><div class="agri-card stat-card p-3"><div class="small text-muted">Total Users</div><div class="fs-3 fw-bold text-success">{{ stats.total_users }}</div><div class="small text-muted">Farmers: {{ stats.total_farmers }}</div></div></div>
+        <div class="col-6 col-lg-3"><div class="agri-card stat-card p-3"><div class="small text-muted">Crop Catalog</div><div class="fs-3 fw-bold text-success">{{ stats.total_crops }}</div><div class="small text-muted">Master crops</div></div></div>
+        <div class="col-6 col-lg-3"><div class="agri-card stat-card p-3"><div class="small text-muted">AI Recommendations</div><div class="fs-3 fw-bold text-success">{{ stats.total_crop_recs }}</div><div class="small text-muted">Soil checks: {{ stats.total_soil_records }}</div></div></div>
+        <div class="col-6 col-lg-3"><div class="agri-card stat-card p-3"><div class="small text-muted">Yield &amp; Fertilizer</div><div class="fs-3 fw-bold text-success">{{ stats.total_yield_preds + stats.total_fert_recs }}</div><div class="small text-muted">Disease scans: {{ stats.total_disease_scans }}</div></div></div>
+    </div>
+
+    <!-- Navigation Tabs -->
+    <ul class="nav nav-tabs mb-3" role="tablist">
+        <li class="nav-item"><button class="nav-link active" data-bs-toggle="tab" data-bs-target="#overview-tab">Statistics &amp; Monitor</button></li>
+        <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#users-tab">Farmers ({{ users|length }})</button></li>
+        <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#crops-tab">Manage Crops ({{ crops|length }})</button></li>
+        <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#datasets-tab">Datasets &amp; ML Training</button></li>
+        <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#modules-tab">Modules</button></li>
+    </ul>
+
+    <div class="tab-content">
+        <!-- Overview & Recommendations Monitor -->
+        <div class="tab-pane fade show active" id="overview-tab">
+            <div class="row g-3">
+                <div class="col-lg-5">
+                    <div class="agri-card p-3 h-100">
+                        <h6 class="fw-bold text-success mb-3">Most Recommended Crops</h6>
+                        <canvas id="adminCropChart" height="210"></canvas>
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <div class="agri-card p-3 h-100">
+                        <h6 class="fw-bold text-success mb-3">Recent System Recommendations</h6>
+                        <div class="table-responsive">
+                            <table class="table table-sm align-middle mb-0">
+                                <thead class="table-light"><tr><th>User ID</th><th>Predicted Crop</th><th>Confidence</th><th>NPK</th><th>Date</th></tr></thead>
+                                <tbody>
+                                    {% for r in recent_recs %}
+                                    <tr>
+                                        <td class="small">#{{ r.user_id }}</td>
+                                        <td class="fw-bold text-success">{{ r.predicted_crop|title }}</td>
+                                        <td><span class="badge badge-soft-green">{{ r.confidence_score }}%</span></td>
+                                        <td class="small">{{ r.nitrogen|int }}-{{ r.phosphorus|int }}-{{ r.potassium|int }}</td>
+                                        <td class="small text-muted">{{ r.created_at.strftime('%Y-%m-%d') }}</td>
+                                    </tr>
+                                    {% endfor %}
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Farmers & Users -->
+        <div class="tab-pane fade" id="users-tab">
+            <div class="agri-card p-3">
+                <div class="table-responsive">
+                    <table class="table table-sm table-hover align-middle mb-0">
+                        <thead class="table-light"><tr><th>ID</th><th>Name</th><th>Email</th><th>Role</th><th>Lang</th><th>Status</th><th>Action</th></tr></thead>
+                        <tbody>
+                            {% for u in users %}
+                            <tr>
+                                <td class="small">{{ u.user_id }}</td>
+                                <td class="fw-semibold">{{ u.full_name }}</td>
+                                <td class="small">{{ u.email }}</td>
+                                <td><span class="badge {{ 'bg-success' if u.role == 'admin' else 'bg-secondary' }}">{{ u.role }}</span></td>
+                                <td class="small">{{ u.preferred_language|upper }}</td>
+                                <td><span class="badge {{ 'bg-success' if u.is_active else 'bg-danger' }}">{{ 'Active' if u.is_active else 'Inactive' }}</span></td>
+                                <td>
+                                    {% if u.user_id != current_user.user_id %}
+                                    <form method="POST" action="{{ url_for('admin.toggle_user', user_id=u.user_id) }}">
+                                        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                                        <button type="submit" class="btn btn-sm btn-outline-secondary">
+                                            {{ 'Deactivate' if u.is_active else 'Activate' }}
+                                        </button>
+                                    </form>
+                                    {% else %}
+                                    <span class="small text-muted">Current Admin</span>
+                                    {% endif %}
+                                </td>
+                            </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <!-- Crop Information Manager -->
+        <div class="tab-pane fade" id="crops-tab">
+            <div class="row g-3">
+                <div class="col-lg-4">
+                    <div class="agri-card p-3">
+                        <h6 class="fw-bold text-success mb-3">Add / Update Crop</h6>
+                        <form method="POST" action="{{ url_for('admin.save_crop') }}">
+                            <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                            <input type="text" name="crop_name" class="form-control form-control-sm mb-2" placeholder="Crop Name (e.g., sorghum)" required>
+                            <input type="text" name="tamil_name" class="form-control form-control-sm mb-2" placeholder="Tamil Name (e.g., சோளம்)">
+                            <input type="text" name="category" class="form-control form-control-sm mb-2" placeholder="Category (Cereal, Pulse...)" value="Cereal">
+                            <input type="text" name="ideal_soil_types" class="form-control form-control-sm mb-2" placeholder="Ideal Soil Types" value="Loamy, Red Loam">
+                            <div class="row g-2 mb-2">
+                                <div class="col-6"><input type="number" step="0.1" name="ideal_ph_min" class="form-control form-control-sm" value="6.0" placeholder="pH Min"></div>
+                                <div class="col-6"><input type="number" step="0.1" name="ideal_ph_max" class="form-control form-control-sm" value="7.5" placeholder="pH Max"></div>
+                                <div class="col-6"><input type="number" name="growing_duration_days" class="form-control form-control-sm" value="105" placeholder="Days"></div>
+                                <div class="col-6"><input type="number" name="estimated_cost_per_hectare_inr" class="form-control form-control-sm" value="30000" placeholder="Cost INR"></div>
+                            </div>
+                            <select name="water_requirement_level" class="form-select form-select-sm mb-2">
+                                <option value="Low">Low Water</option>
+                                <option value="Medium" selected>Medium Water</option>
+                                <option value="High">High Water</option>
+                            </select>
+                            <textarea name="description" class="form-control form-control-sm mb-2" rows="2" placeholder="Short description"></textarea>
+                            <button type="submit" class="btn btn-agri btn-sm w-100">Save Crop Info</button>
+                        </form>
+                    </div>
+                </div>
+                <div class="col-lg-8">
+                    <div class="agri-card p-3">
+                        <div class="table-responsive" style="max-height: 430px;">
+                            <table class="table table-sm align-middle mb-0">
+                                <thead class="table-light"><tr><th>Crop</th><th>Category</th><th>Water</th><th>Days</th><th>Est. Cost</th><th></th></tr></thead>
+                                <tbody>
+                                    {% for c in crops %}
+                                    <tr>
+                                        <td class="fw-semibold">{{ c.crop_name|title }} <small class="text-muted">{{ c.tamil_name }}</small></td>
+                                        <td class="small">{{ c.category }}</td>
+                                        <td class="small">{{ c.water_requirement_level }}</td>
+                                        <td class="small">{{ c.growing_duration_days }}</td>
+                                        <td class="small">₹{{ "{:,}".format(c.estimated_cost_per_hectare_inr or 0) }}</td>
+                                        <td>
+                                            <form method="POST" action="{{ url_for('admin.delete_crop', crop_id=c.crop_id) }}">
+                                                <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                                                <button type="submit" class="btn btn-sm btn-outline-danger py-0 px-2">Delete</button>
+                                            </form>
+                                        </td>
+                                    </tr>
+                                    {% endfor %}
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Datasets & ML Retraining -->
+        <div class="tab-pane fade" id="datasets-tab">
+            <div class="row g-3">
+                <div class="col-lg-6">
+                    <div class="agri-card p-4 h-100">
+                        <h6 class="fw-bold text-success mb-3">Trained Tabular ML Metrics</h6>
+                        <ul class="small mb-0">
+                            <li><strong>Crop Model:</strong> RandomForestClassifier ({{ metrics.get('crop_recommendation', {}).get('total_rows', 0) }} rows, {{ metrics.get('crop_recommendation', {}).get('num_classes', 0) }} classes)</li>
+                            <li><strong>Test Accuracy:</strong> {{ ((metrics.get('crop_recommendation', {}).get('test_accuracy', 0)) * 100)|round(2) }}% | <strong>F1 Macro:</strong> {{ ((metrics.get('crop_recommendation', {}).get('f1_macro', 0)) * 100)|round(2) }}%</li>
+                            <li><strong>Yield Model:</strong> RandomForestRegressor ({{ metrics.get('yield_prediction', {}).get('total_rows', 0) }} rows)</li>
+                            <li><strong>R² Score:</strong> {{ metrics.get('yield_prediction', {}).get('r2_score', 'N/A') }} | <strong>RMSE:</strong> {{ metrics.get('yield_prediction', {}).get('rmse', 'N/A') }} t/ha</li>
+                            <li><strong>Disease Vision Model:</strong> {{ 'Ready' if disease_status.ready else 'Not configured (TensorFlow/weights absent)' }}</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="agri-card p-4 h-100">
+                        <h6 class="fw-bold text-success mb-3">Upload Custom Dataset &amp; Retrain Models</h6>
+                        <form method="POST" action="{{ url_for('admin.retrain_models') }}" enctype="multipart/form-data">
+                            <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                            <div class="mb-2">
+                                <label class="form-label small fw-semibold">Target Dataset</label>
+                                <select name="dataset_type" class="form-select form-select-sm">
+                                    <option value="crop">Crop Recommendation CSV (N,P,K,temperature,humidity,ph,rainfall,label)</option>
+                                    <option value="yield">Crop Yield CSV (crop,season,state,area_hectares,annual_rainfall_mm,fertilizer_kg_per_ha,pesticide_kg_per_ha,yield_tonnes_per_ha)</option>
+                                </select>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label small fw-semibold">Optional Replacement CSV (leave blank to retrain on existing)</label>
+                                <input type="file" name="dataset_file" accept=".csv" class="form-control form-control-sm">
+                            </div>
+                            <button type="submit" class="btn btn-agri btn-sm">Retrain Random Forest Models</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- System Modules Management -->
+        <div class="tab-pane fade" id="modules-tab">
+            <div class="agri-card p-3">
+                <div class="table-responsive">
+                    <table class="table table-sm align-middle mb-0">
+                        <thead class="table-light"><tr><th>Module</th><th>Description</th><th>Status</th><th>Action</th></tr></thead>
+                        <tbody>
+                            {% for m in modules %}
+                            <tr>
+                                <td class="fw-semibold">{{ m.display_name }}</td>
+                                <td class="small text-muted">{{ m.description }}</td>
+                                <td><span class="badge {{ 'bg-success' if m.is_enabled else 'bg-secondary' }}">{{ 'Enabled' if m.is_enabled else 'Disabled' }}</span></td>
+                                <td>
+                                    <form method="POST" action="{{ url_for('admin.toggle_module', module_id=m.module_id) }}">
+                                        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                                        <button type="submit" class="btn btn-sm btn-outline-agri">
+                                            {{ 'Disable' if m.is_enabled else 'Enable' }}
+                                        </button>
+                                    </form>
+                                </td>
+                            </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block extra_scripts %}
+<script>
+new Chart(document.getElementById("adminCropChart"), {
+    type: "bar",
+    data: {
+        labels: {{ chart_labels | tojson }},
+        datasets: [{
+            label: "Predictions",
+            data: {{ chart_values | tojson }},
+            backgroundColor: "#2e7d32",
+            borderRadius: 8
+        }]
+    },
+    options: { responsive: true, plugins: { legend: { display: false } } }
+});
+</script>
+{% endblock %}

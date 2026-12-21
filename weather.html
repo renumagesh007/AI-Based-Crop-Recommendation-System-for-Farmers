@@ -1,0 +1,125 @@
+{% extends "base.html" %}
+{% block title %}{{ t('weather_analysis') }}{% endblock %}
+
+{% block content %}
+<div class="fade-in-up">
+    <h3 class="fw-bold text-success mb-1"><i class="bi bi-cloud-sun me-2"></i>{{ t('weather_analysis') }}</h3>
+    <p class="text-muted small mb-3">
+        Analyze temperature, humidity, and rainfall for agricultural planning.
+        <span class="badge {{ 'bg-success' if api_configured else 'bg-secondary' }}">
+            {{ 'OpenWeatherMap API Configured' if api_configured else 'API Key Not Configured — Manual & Labeled Sample Mode Active' }}
+        </span>
+    </p>
+
+    <div class="row g-4">
+        <div class="col-lg-5">
+            {% if api_configured %}
+            <div class="agri-card p-4 mb-3 border-success">
+                <h6 class="fw-bold text-success mb-2"><i class="bi bi-broadcast me-1"></i>Live Weather API (OpenWeatherMap)</h6>
+                <form method="POST">
+                    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                    <input type="hidden" name="action" value="live_api">
+                    <div class="mb-2">
+                        <label class="form-label small fw-semibold">City / District</label>
+                        <input type="text" name="city" class="form-control" placeholder="e.g., Thanjavur,IN" required>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label small fw-semibold">Seasonal Rainfall Override (mm, optional)</label>
+                        <input type="number" step="0.1" min="0" name="seasonal_rainfall" class="form-control" placeholder="Used if current 1h rain is 0">
+                    </div>
+                    <button type="submit" class="btn btn-agri w-100">Fetch Live Weather</button>
+                </form>
+            </div>
+            {% endif %}
+
+            <div class="agri-card p-4 mb-3">
+                <h6 class="fw-bold mb-3"><i class="bi bi-pencil-square me-1"></i>Manual Weather Entry</h6>
+                <form method="POST">
+                    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                    <input type="hidden" name="action" value="manual">
+                    <div class="mb-2">
+                        <label class="form-label small fw-semibold">Location Name</label>
+                        <input type="text" name="location_name" class="form-control" value="Thanjavur Farm" required>
+                    </div>
+                    <div class="row g-2 mb-3">
+                        <div class="col-4">
+                            <label class="form-label small fw-semibold">Temp (°C)</label>
+                            <input type="number" step="0.1" name="temperature" class="form-control" value="28.5" required>
+                        </div>
+                        <div class="col-4">
+                            <label class="form-label small fw-semibold">Humidity (%)</label>
+                            <input type="number" step="0.1" name="humidity" class="form-control" value="76" required>
+                        </div>
+                        <div class="col-4">
+                            <label class="form-label small fw-semibold">Rain (mm)</label>
+                            <input type="number" step="0.1" name="rainfall" class="form-control" value="140" required>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-agri w-100">Analyze Manual Weather</button>
+                </form>
+            </div>
+
+            <div class="agri-card p-4">
+                <h6 class="fw-bold text-secondary mb-2"><i class="bi bi-database me-1"></i>Load Sample Climate Preset (Labeled Sample Data)</h6>
+                <form method="POST">
+                    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                    <input type="hidden" name="action" value="sample">
+                    <select name="sample_region" class="form-select mb-3">
+                        {% for region in sample_regions.keys() %}
+                        <option value="{{ region }}">{{ region }} (Sample Data)</option>
+                        {% endfor %}
+                    </select>
+                    <button type="submit" class="btn btn-outline-agri w-100">Analyze Sample Regional Data</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="col-lg-7">
+            {% if result %}
+            <div class="agri-card p-4 mb-4">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                    <h5 class="fw-bold text-success mb-0">{{ result.record.location_name }}</h5>
+                    <span class="badge {{ 'bg-success' if result.record.data_source == 'live_api' else ('bg-warning text-dark' if result.record.data_source == 'sample' else 'bg-info text-dark') }}">
+                        Source: {{ result.record.data_source|upper }}
+                    </span>
+                </div>
+                <div class="row g-3 text-center mb-3">
+                    <div class="col-4"><div class="p-3 bg-light rounded"><h6>{{ result.record.temperature }}°C</h6><small class="text-muted">Temperature</small></div></div>
+                    <div class="col-4"><div class="p-3 bg-light rounded"><h6>{{ result.record.humidity }}%</h6><small class="text-muted">Humidity</small></div></div>
+                    <div class="col-4"><div class="p-3 bg-light rounded"><h6>{{ result.record.rainfall }} mm</h6><small class="text-muted">Rainfall</small></div></div>
+                </div>
+                <div class="alert alert-success small mb-0">
+                    <strong>Agronomic Advisory:</strong> {{ result.advisory.advisory_summary }}
+                </div>
+            </div>
+            {% endif %}
+
+            <div class="agri-card p-4">
+                <h6 class="fw-bold text-success mb-3">Weather History</h6>
+                {% if history %}
+                <div class="table-responsive">
+                    <table class="table table-sm table-hover align-middle mb-0">
+                        <thead class="table-light">
+                            <tr><th>Location</th><th>Temp / Hum</th><th>Rain</th><th>Source</th><th>Date</th></tr>
+                        </thead>
+                        <tbody>
+                            {% for w in history %}
+                            <tr>
+                                <td class="small fw-semibold">{{ w.location_name }}</td>
+                                <td class="small">{{ w.temperature }}°C / {{ w.humidity }}%</td>
+                                <td class="small">{{ w.rainfall }} mm</td>
+                                <td><span class="badge bg-light text-dark border">{{ w.data_source }}</span></td>
+                                <td class="small text-muted">{{ w.recorded_at.strftime('%Y-%m-%d') }}</td>
+                            </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+                {% else %}
+                <p class="text-muted small mb-0">{{ t('no_data_yet') }}</p>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
