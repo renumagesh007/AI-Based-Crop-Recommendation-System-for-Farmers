@@ -1,0 +1,2401 @@
+crop,season,state,area_hectares,annual_rainfall_mm,fertilizer_kg_per_ha,pesticide_kg_per_ha,yield_tonnes_per_ha
+maize,Whole Year,Uttar Pradesh,21.54,889.3,45.6,0.76,3.082
+watermelon,Summer,Kerala,3.64,432.7,164.3,1.53,27.126
+jute,Whole Year,Andhra Pradesh,6.07,1638.3,67.7,1.31,2.929
+watermelon,Kharif,Kerala,9.19,718.1,124.0,1.02,24.627
+jute,Rabi,Karnataka,4.28,1661.6,156.0,0.86,2.881
+rice,Whole Year,Maharashtra,12.0,1218.1,125.6,1.27,3.758
+grapes,Summer,Gujarat,20.9,480.9,203.5,1.99,20.493
+watermelon,Whole Year,Karnataka,7.56,669.8,138.7,1.49,29.17
+lentil,Whole Year,Kerala,17.78,441.6,51.5,0.54,1.173
+apple,Kharif,Tamil Nadu,16.88,1242.1,69.3,1.85,13.998
+grapes,Summer,Tamil Nadu,7.95,620.7,150.7,3.38,22.521
+grapes,Whole Year,Kerala,6.23,523.7,201.1,2.73,26.47
+chickpea,Summer,Andhra Pradesh,16.78,479.8,73.9,0.69,1.392
+lentil,Kharif,Tamil Nadu,18.2,538.4,51.6,0.7,1.234
+papaya,Summer,Karnataka,9.84,1207.1,175.7,0.66,33.302
+watermelon,Rabi,Tamil Nadu,24.07,605.0,94.7,1.04,26.727
+mango,Whole Year,Maharashtra,11.51,853.8,71.5,1.32,10.595
+mungbean,Summer,Punjab,8.0,529.7,45.2,0.4,0.984
+papaya,Summer,Uttar Pradesh,15.87,1890.6,167.1,1.03,33.794
+watermelon,Whole Year,Tamil Nadu,12.6,664.8,143.9,1.81,28.851
+lentil,Kharif,Maharashtra,14.74,314.8,71.4,0.65,1.041
+muskmelon,Rabi,Karnataka,19.68,483.8,175.9,2.22,23.272
+cotton,Summer,Andhra Pradesh,7.04,557.7,122.6,1.89,2.02
+papaya,Rabi,Kerala,22.46,1296.5,124.1,0.66,35.301
+chickpea,Rabi,Punjab,18.31,536.9,84.2,0.74,1.636
+apple,Kharif,Tamil Nadu,14.09,1532.1,105.5,2.72,13.468
+banana,Whole Year,Uttar Pradesh,13.12,1187.8,192.9,2.31,40.675
+coconut,Rabi,Karnataka,24.81,1564.7,176.8,0.84,13.634
+chickpea,Summer,Karnataka,19.41,466.6,86.6,1.04,1.632
+coconut,Rabi,Maharashtra,23.45,986.9,179.4,1.28,12.057
+blackgram,Kharif,Maharashtra,21.93,743.2,40.2,0.98,0.857
+orange,Rabi,Andhra Pradesh,4.03,1138.6,170.7,1.34,16.925
+mothbeans,Kharif,Maharashtra,17.51,292.0,33.1,0.53,0.741
+pomegranate,Kharif,Uttar Pradesh,3.71,659.2,103.7,2.03,13.877
+coconut,Whole Year,Andhra Pradesh,23.16,1416.1,128.7,0.85,13.511
+coconut,Summer,Punjab,10.77,2444.1,187.6,0.56,10.559
+watermelon,Rabi,Uttar Pradesh,0.94,715.8,101.6,0.93,20.413
+lentil,Rabi,Andhra Pradesh,15.35,416.5,44.2,0.68,0.999
+coconut,Rabi,Andhra Pradesh,6.3,1088.7,186.1,1.61,12.483
+mango,Rabi,Andhra Pradesh,4.08,1289.0,70.4,1.37,8.986
+orange,Kharif,Punjab,4.26,689.1,111.4,1.18,14.88
+coconut,Whole Year,Tamil Nadu,14.98,1879.8,125.6,0.9,13.471
+blackgram,Whole Year,Kerala,1.57,536.6,89.5,1.24,1.285
+pigeonpeas,Rabi,Tamil Nadu,9.65,905.5,46.6,1.56,1.273
+jute,Whole Year,Uttar Pradesh,21.17,1670.4,63.4,0.83,2.723
+chickpea,Summer,Uttar Pradesh,19.59,506.5,60.1,0.95,1.511
+pigeonpeas,Rabi,Kerala,16.17,912.9,62.2,0.42,1.163
+jute,Summer,Punjab,9.5,1823.9,85.6,0.98,2.553
+mango,Rabi,Kerala,22.95,1289.8,135.3,1.73,11.38
+muskmelon,Rabi,Uttar Pradesh,20.21,370.3,112.2,0.83,22.149
+rice,Kharif,Andhra Pradesh,21.59,966.7,175.7,2.27,5.714
+mungbean,Summer,Tamil Nadu,23.43,491.6,35.7,0.65,1.0
+watermelon,Whole Year,Gujarat,23.68,554.5,82.6,0.92,25.621
+lentil,Kharif,Andhra Pradesh,14.52,205.0,65.5,0.72,1.093
+pomegranate,Rabi,Punjab,23.32,860.8,60.4,2.27,12.642
+orange,Summer,Karnataka,19.47,1263.6,158.5,1.41,14.614
+orange,Rabi,Kerala,8.2,1010.0,133.8,1.75,15.1
+jute,Summer,Karnataka,18.38,1221.2,71.6,1.07,2.483
+cotton,Rabi,Uttar Pradesh,18.09,847.3,163.3,4.36,2.452
+mothbeans,Kharif,Tamil Nadu,14.91,371.9,46.5,0.88,0.861
+watermelon,Rabi,Gujarat,11.34,610.5,150.4,1.32,25.788
+papaya,Rabi,Gujarat,22.04,1190.8,204.8,1.99,44.541
+orange,Kharif,Uttar Pradesh,1.21,865.0,113.5,1.39,15.48
+kidneybeans,Kharif,Gujarat,16.58,765.5,82.0,1.29,1.479
+mothbeans,Whole Year,Gujarat,21.31,348.8,55.1,0.54,0.914
+mango,Whole Year,Uttar Pradesh,21.03,884.4,140.6,1.55,12.582
+watermelon,Kharif,Kerala,5.23,500.8,161.3,1.92,28.968
+blackgram,Summer,Tamil Nadu,15.6,615.3,52.8,0.29,0.909
+jute,Kharif,Kerala,24.51,1254.6,107.2,0.93,2.983
+banana,Rabi,Punjab,23.68,1097.2,133.7,2.75,37.316
+watermelon,Whole Year,Punjab,12.95,598.0,206.1,2.07,36.208
+cotton,Whole Year,Maharashtra,7.97,552.0,154.0,2.38,2.458
+cotton,Rabi,Kerala,14.91,504.5,120.7,2.15,2.291
+banana,Kharif,Punjab,14.53,1304.3,210.7,1.8,42.102
+orange,Rabi,Punjab,13.95,750.2,120.2,2.48,15.633
+lentil,Whole Year,Uttar Pradesh,22.22,549.7,59.0,0.66,1.202
+mango,Rabi,Andhra Pradesh,12.61,1037.8,120.0,2.07,11.882
+pigeonpeas,Kharif,Maharashtra,8.69,784.4,89.6,0.39,1.249
+watermelon,Whole Year,Uttar Pradesh,9.62,673.1,101.9,0.57,20.654
+pigeonpeas,Summer,Gujarat,24.89,942.4,58.2,1.28,1.059
+blackgram,Rabi,Gujarat,0.76,658.7,60.7,0.99,0.973
+apple,Rabi,Kerala,24.73,757.5,102.7,3.08,14.582
+pomegranate,Rabi,Kerala,2.46,774.7,123.9,2.32,13.728
+jute,Rabi,Punjab,22.72,1669.6,50.4,1.22,2.664
+mothbeans,Summer,Uttar Pradesh,2.56,242.9,33.8,0.65,0.659
+papaya,Rabi,Uttar Pradesh,19.19,1418.6,125.5,2.0,42.71
+muskmelon,Whole Year,Maharashtra,19.33,603.5,107.1,0.98,17.754
+papaya,Kharif,Kerala,8.84,1050.0,176.2,1.79,43.149
+jute,Kharif,Tamil Nadu,5.19,1440.1,76.4,1.19,3.017
+coffee,Kharif,Andhra Pradesh,0.68,1651.5,94.9,1.71,1.148
+lentil,Summer,Gujarat,19.16,523.6,16.6,0.42,0.79
+papaya,Rabi,Kerala,3.3,2024.1,116.5,1.13,31.722
+watermelon,Whole Year,Tamil Nadu,7.56,800.4,65.6,0.66,20.409
+mothbeans,Whole Year,Karnataka,24.65,445.4,21.0,0.71,0.773
+apple,Kharif,Punjab,20.15,1135.3,172.0,2.43,18.411
+grapes,Whole Year,Tamil Nadu,3.18,720.0,100.3,3.01,22.971
+blackgram,Summer,Karnataka,1.7,465.6,78.9,0.68,0.984
+lentil,Whole Year,Andhra Pradesh,17.09,536.5,50.4,0.6,1.288
+mango,Kharif,Karnataka,9.03,1473.6,87.8,0.48,7.541
+pigeonpeas,Kharif,Maharashtra,22.22,613.4,82.2,1.3,1.209
+watermelon,Whole Year,Andhra Pradesh,7.76,503.6,124.5,1.46,27.833
+mothbeans,Kharif,Karnataka,22.92,614.0,42.6,0.95,0.724
+coffee,Kharif,Andhra Pradesh,11.61,1618.7,177.3,1.42,1.311
+rice,Whole Year,Kerala,13.75,868.7,126.8,0.73,3.852
+kidneybeans,Whole Year,Maharashtra,18.69,980.9,91.9,0.75,1.452
+pomegranate,Rabi,Maharashtra,4.31,1196.7,129.5,1.7,10.706
+orange,Rabi,Kerala,24.87,913.2,104.3,1.08,14.1
+papaya,Rabi,Tamil Nadu,16.5,1206.6,197.0,1.46,46.669
+muskmelon,Whole Year,Uttar Pradesh,1.51,180.0,78.2,0.75,16.836
+chickpea,Whole Year,Maharashtra,1.75,386.0,63.9,1.23,1.397
+watermelon,Kharif,Gujarat,10.16,639.0,129.5,1.49,26.036
+coconut,Kharif,Tamil Nadu,12.95,1044.0,63.7,0.99,10.738
+papaya,Whole Year,Andhra Pradesh,8.4,580.3,99.2,1.08,34.64
+mango,Summer,Maharashtra,23.29,643.5,66.4,1.74,8.356
+orange,Kharif,Maharashtra,23.01,1091.5,148.0,1.67,15.121
+cotton,Summer,Andhra Pradesh,6.42,907.9,97.1,0.84,1.734
+coconut,Whole Year,Andhra Pradesh,4.49,1360.6,87.8,0.8,12.419
+orange,Summer,Karnataka,15.28,1518.6,160.9,0.88,12.836
+grapes,Whole Year,Tamil Nadu,5.8,788.0,213.9,3.18,28.717
+orange,Summer,Maharashtra,0.97,904.0,73.9,2.07,12.965
+pigeonpeas,Rabi,Tamil Nadu,15.05,852.6,74.3,0.68,1.348
+kidneybeans,Whole Year,Andhra Pradesh,24.8,809.5,83.0,1.63,1.915
+jute,Kharif,Andhra Pradesh,22.07,1423.9,64.2,0.95,2.629
+kidneybeans,Rabi,Andhra Pradesh,7.72,900.2,39.4,0.96,1.416
+cotton,Kharif,Kerala,6.71,552.1,94.5,2.69,2.218
+kidneybeans,Summer,Uttar Pradesh,14.39,792.9,53.3,0.89,1.358
+muskmelon,Kharif,Tamil Nadu,13.25,349.6,89.3,1.22,21.369
+lentil,Kharif,Uttar Pradesh,4.16,343.3,51.3,1.05,1.077
+coffee,Rabi,Gujarat,22.02,1562.0,125.4,2.28,1.098
+blackgram,Summer,Kerala,14.46,394.9,48.7,0.59,0.788
+pomegranate,Kharif,Tamil Nadu,18.72,687.0,180.7,1.52,16.524
+banana,Whole Year,Gujarat,10.17,1309.6,400.0,2.6,43.523
+rice,Summer,Andhra Pradesh,11.96,1165.8,131.2,1.98,3.986
+muskmelon,Rabi,Punjab,17.27,206.3,132.0,0.72,18.797
+papaya,Whole Year,Andhra Pradesh,7.31,1630.5,107.5,1.37,37.945
+kidneybeans,Rabi,Maharashtra,1.61,613.4,103.5,1.02,1.382
+kidneybeans,Kharif,Punjab,7.72,798.8,84.3,1.08,1.955
+mango,Summer,Gujarat,23.85,654.0,108.7,2.15,9.458
+watermelon,Kharif,Kerala,15.61,473.3,114.1,1.22,26.369
+pigeonpeas,Kharif,Kerala,14.81,666.8,80.1,0.51,1.258
+chickpea,Whole Year,Tamil Nadu,5.57,439.1,105.2,0.83,1.604
+blackgram,Rabi,Maharashtra,21.24,446.6,61.6,0.96,0.974
+kidneybeans,Summer,Punjab,21.93,622.6,98.5,1.48,1.509
+pigeonpeas,Rabi,Punjab,23.53,875.3,58.0,1.04,1.503
+watermelon,Summer,Karnataka,11.15,560.4,130.2,1.39,28.083
+pomegranate,Whole Year,Gujarat,4.51,860.5,75.3,1.45,12.501
+jute,Kharif,Punjab,8.38,1684.0,129.2,1.1,3.457
+muskmelon,Summer,Punjab,24.72,438.3,15.0,0.44,15.371
+pigeonpeas,Whole Year,Uttar Pradesh,1.73,1141.2,59.8,1.96,1.271
+coffee,Summer,Kerala,5.69,1600.8,90.9,1.54,1.08
+grapes,Whole Year,Maharashtra,2.02,837.1,176.8,2.34,22.958
+coconut,Rabi,Karnataka,23.09,1125.1,82.5,1.11,10.644
+apple,Summer,Tamil Nadu,23.78,617.3,149.6,2.64,15.186
+papaya,Summer,Tamil Nadu,11.52,1461.7,163.7,1.33,41.233
+coffee,Whole Year,Uttar Pradesh,18.59,1507.5,143.8,2.03,1.482
+jute,Summer,Gujarat,10.77,1477.8,74.2,0.85,2.499
+mango,Kharif,Kerala,16.85,815.7,122.7,1.7,11.382
+chickpea,Whole Year,Punjab,19.56,304.8,44.6,0.58,1.325
+kidneybeans,Rabi,Kerala,7.45,889.7,93.1,1.14,1.715
+cotton,Summer,Uttar Pradesh,23.85,318.5,141.5,2.4,1.987
+mungbean,Whole Year,Andhra Pradesh,17.29,560.6,46.3,0.8,1.17
+jute,Rabi,Karnataka,23.43,1754.0,67.8,1.34,2.657
+watermelon,Summer,Kerala,6.48,476.1,151.2,0.8,25.475
+coffee,Kharif,Uttar Pradesh,19.23,1592.5,225.4,0.83,1.443
+orange,Summer,Uttar Pradesh,6.82,1166.7,114.5,1.96,13.753
+coconut,Rabi,Kerala,4.61,1477.4,81.4,0.93,12.72
+mango,Kharif,Uttar Pradesh,3.33,848.4,52.2,1.02,9.444
+lentil,Kharif,Karnataka,15.68,409.6,85.8,0.76,1.309
+grapes,Whole Year,Punjab,22.18,610.6,101.6,1.2,23.301
+mango,Kharif,Karnataka,14.03,901.9,123.8,1.59,11.906
+rice,Whole Year,Tamil Nadu,2.83,1067.5,168.0,2.58,5.573
+pomegranate,Kharif,Karnataka,1.76,847.4,77.1,1.87,11.46
+kidneybeans,Whole Year,Gujarat,8.38,1124.9,78.1,0.6,1.348
+watermelon,Rabi,Punjab,22.04,705.9,115.9,1.35,25.99
+pomegranate,Kharif,Punjab,11.19,705.8,108.6,1.36,15.842
+rice,Rabi,Punjab,4.1,451.9,95.1,1.63,3.488
+rice,Kharif,Karnataka,18.58,964.7,131.5,1.74,4.534
+jute,Summer,Karnataka,9.51,749.4,79.5,1.01,2.21
+blackgram,Kharif,Maharashtra,4.8,691.7,58.0,1.07,1.013
+cotton,Whole Year,Uttar Pradesh,11.49,719.4,140.1,3.64,2.394
+watermelon,Kharif,Andhra Pradesh,16.57,515.0,71.2,0.79,22.861
+banana,Rabi,Kerala,17.91,1076.5,213.8,1.2,31.436
+orange,Rabi,Maharashtra,19.07,629.9,92.6,1.37,12.014
+watermelon,Kharif,Andhra Pradesh,8.21,667.5,98.8,1.47,26.33
+rice,Kharif,Andhra Pradesh,16.33,1095.6,124.5,2.77,4.758
+kidneybeans,Whole Year,Gujarat,1.96,1216.4,135.0,0.57,1.378
+rice,Kharif,Gujarat,5.57,834.5,146.4,1.74,4.276
+chickpea,Kharif,Maharashtra,9.34,405.7,109.5,0.99,1.613
+watermelon,Kharif,Kerala,23.28,185.4,76.3,0.44,15.764
+kidneybeans,Rabi,Tamil Nadu,21.38,810.9,117.9,1.14,1.933
+watermelon,Kharif,Punjab,8.44,470.7,151.8,1.44,31.926
+jute,Whole Year,Gujarat,12.72,1532.4,104.3,0.72,2.991
+apple,Rabi,Punjab,3.03,1319.2,97.9,3.34,15.111
+banana,Rabi,Karnataka,16.01,1076.4,109.8,1.88,29.134
+mango,Rabi,Gujarat,11.81,967.9,78.2,1.17,9.846
+grapes,Kharif,Karnataka,2.82,598.0,227.5,2.69,27.47
+lentil,Summer,Kerala,6.81,379.7,71.9,0.86,1.198
+blackgram,Whole Year,Tamil Nadu,23.67,498.4,61.2,0.63,1.129
+orange,Kharif,Gujarat,14.29,992.8,163.0,0.31,12.966
+apple,Kharif,Karnataka,0.63,1062.6,84.3,2.08,16.555
+pigeonpeas,Summer,Tamil Nadu,4.43,766.2,25.3,1.2,1.079
+mango,Kharif,Gujarat,21.46,639.6,71.0,1.53,8.274
+jute,Whole Year,Andhra Pradesh,14.33,569.7,66.6,1.43,2.038
+papaya,Kharif,Karnataka,3.4,1621.5,143.5,1.83,41.982
+blackgram,Whole Year,Tamil Nadu,13.25,345.8,74.6,0.59,1.03
+rice,Kharif,Karnataka,15.66,1004.3,167.7,1.98,4.536
+watermelon,Kharif,Andhra Pradesh,8.93,402.2,164.2,1.31,29.976
+banana,Rabi,Gujarat,2.48,1397.4,400.0,1.85,37.446
+chickpea,Rabi,Maharashtra,13.6,385.8,110.0,1.0,1.412
+rice,Summer,Maharashtra,22.62,889.9,151.9,0.99,3.891
+rice,Whole Year,Gujarat,13.61,829.6,114.0,1.64,4.144
+cotton,Whole Year,Tamil Nadu,24.23,850.9,124.1,2.72,2.345
+banana,Kharif,Uttar Pradesh,17.84,745.6,299.7,2.28,36.416
+kidneybeans,Summer,Punjab,20.0,934.0,89.5,1.1,1.776
+watermelon,Summer,Kerala,11.68,527.4,61.7,1.24,23.473
+papaya,Summer,Tamil Nadu,19.61,1040.9,143.7,2.43,37.257
+coconut,Kharif,Kerala,24.41,1726.0,113.4,0.96,11.922
+banana,Kharif,Punjab,1.7,1138.8,204.6,1.59,42.677
+jute,Whole Year,Maharashtra,15.84,1692.4,83.1,1.78,2.646
+pomegranate,Summer,Gujarat,9.02,590.2,191.9,2.02,13.314
+pigeonpeas,Rabi,Maharashtra,13.74,933.0,99.4,1.17,1.305
+blackgram,Kharif,Karnataka,6.1,640.0,67.3,0.72,1.02
+pigeonpeas,Kharif,Andhra Pradesh,13.23,832.3,60.8,0.1,1.096
+papaya,Summer,Karnataka,10.83,1471.7,104.9,2.41,35.939
+orange,Kharif,Andhra Pradesh,11.99,969.5,98.6,1.15,14.95
+mothbeans,Summer,Uttar Pradesh,19.65,574.1,43.5,1.08,0.742
+coconut,Rabi,Karnataka,16.96,1228.3,89.3,0.93,11.852
+apple,Rabi,Andhra Pradesh,18.55,659.9,80.1,0.8,12.105
+jute,Kharif,Maharashtra,18.81,1428.5,90.4,1.73,2.701
+orange,Whole Year,Punjab,5.34,1168.1,140.3,1.35,18.54
+cotton,Summer,Kerala,9.26,459.7,153.8,2.55,2.04
+cotton,Rabi,Punjab,13.98,512.5,125.1,1.47,2.258
+grapes,Summer,Tamil Nadu,11.48,583.7,142.2,3.81,22.326
+lentil,Kharif,Karnataka,10.11,227.1,59.2,1.19,1.064
+jute,Kharif,Tamil Nadu,7.92,750.9,47.1,1.07,2.143
+watermelon,Rabi,Karnataka,16.25,284.0,80.5,0.1,17.39
+pigeonpeas,Whole Year,Andhra Pradesh,11.79,1104.7,66.4,0.28,1.189
+lentil,Rabi,Karnataka,14.42,597.8,39.0,1.19,0.977
+banana,Whole Year,Tamil Nadu,24.87,1654.9,221.2,2.59,38.991
+pigeonpeas,Summer,Maharashtra,15.35,799.7,32.6,0.79,0.985
+banana,Kharif,Punjab,1.92,1025.5,213.7,1.04,37.344
+banana,Summer,Punjab,4.8,1442.7,229.5,1.73,37.044
+coconut,Summer,Gujarat,6.26,1261.9,78.1,0.85,10.398
+lentil,Whole Year,Karnataka,6.7,453.6,66.1,0.7,1.227
+pigeonpeas,Kharif,Uttar Pradesh,14.49,379.5,77.3,1.56,1.198
+rice,Summer,Kerala,2.68,921.7,66.8,0.32,3.239
+cotton,Kharif,Andhra Pradesh,12.25,453.3,132.7,1.79,2.196
+watermelon,Kharif,Karnataka,10.38,582.8,191.5,0.75,28.851
+mothbeans,Kharif,Karnataka,5.41,387.2,63.3,0.71,0.99
+papaya,Kharif,Gujarat,20.17,1447.3,166.4,1.58,42.756
+rice,Whole Year,Andhra Pradesh,6.0,528.0,142.6,1.32,4.183
+jute,Whole Year,Uttar Pradesh,19.68,1940.8,100.5,1.4,2.641
+maize,Kharif,Andhra Pradesh,21.75,500.4,82.6,1.47,3.509
+maize,Kharif,Kerala,23.49,402.3,142.1,1.4,3.746
+mothbeans,Summer,Tamil Nadu,18.86,371.6,53.8,0.29,0.793
+pigeonpeas,Summer,Andhra Pradesh,14.77,812.0,55.4,0.9,1.229
+lentil,Summer,Maharashtra,13.32,291.9,67.0,0.27,0.927
+apple,Whole Year,Gujarat,24.61,725.0,135.7,3.42,17.35
+banana,Kharif,Andhra Pradesh,21.95,1284.6,189.7,1.94,35.288
+watermelon,Rabi,Gujarat,7.88,518.7,67.0,1.62,24.018
+muskmelon,Whole Year,Gujarat,5.89,297.5,92.3,1.57,20.121
+rice,Rabi,Maharashtra,21.69,1008.9,124.5,2.35,4.13
+coffee,Summer,Andhra Pradesh,21.73,1343.9,81.3,1.83,1.043
+mango,Whole Year,Punjab,6.15,945.8,66.2,1.24,11.412
+jute,Summer,Gujarat,12.17,1330.0,102.4,1.36,2.672
+pomegranate,Whole Year,Kerala,9.06,870.2,111.1,0.97,12.89
+apple,Whole Year,Kerala,4.64,665.4,184.0,1.07,15.68
+coffee,Kharif,Gujarat,2.31,1587.8,93.3,1.3,1.149
+rice,Summer,Karnataka,16.14,899.1,73.8,1.47,3.598
+kidneybeans,Kharif,Karnataka,4.66,652.0,87.8,0.86,1.657
+lentil,Whole Year,Uttar Pradesh,17.31,387.0,49.6,0.78,1.174
+coffee,Whole Year,Punjab,17.38,1310.2,104.4,1.28,1.388
+coffee,Summer,Maharashtra,15.45,1150.6,132.7,0.94,0.955
+orange,Summer,Uttar Pradesh,2.31,773.9,114.8,0.75,12.577
+coffee,Rabi,Kerala,6.31,1429.5,112.4,1.64,1.126
+blackgram,Summer,Karnataka,15.68,590.8,32.8,0.86,0.802
+mothbeans,Summer,Tamil Nadu,13.13,180.0,31.7,0.74,0.677
+maize,Whole Year,Gujarat,11.54,774.3,143.5,0.59,4.009
+apple,Rabi,Maharashtra,18.47,918.6,126.3,1.99,14.791
+blackgram,Whole Year,Punjab,15.85,610.8,50.0,0.69,1.146
+cotton,Kharif,Punjab,12.76,706.9,180.4,0.76,2.438
+kidneybeans,Summer,Maharashtra,6.64,854.9,73.2,1.23,1.505
+chickpea,Summer,Maharashtra,21.57,620.0,88.8,1.1,1.369
+apple,Kharif,Maharashtra,11.28,1389.7,103.2,1.93,13.814
+mothbeans,Rabi,Tamil Nadu,13.91,480.8,46.2,0.65,0.862
+coffee,Summer,Uttar Pradesh,8.67,1322.4,130.4,2.09,1.103
+mothbeans,Rabi,Tamil Nadu,19.1,302.6,39.8,0.74,0.784
+mango,Rabi,Uttar Pradesh,7.24,1051.2,114.3,1.14,10.48
+rice,Whole Year,Tamil Nadu,15.36,1105.7,87.7,2.69,4.559
+cotton,Summer,Gujarat,0.77,663.4,168.5,2.09,2.305
+kidneybeans,Kharif,Kerala,18.26,575.2,57.9,0.36,1.29
+apple,Whole Year,Karnataka,9.31,593.5,170.4,3.15,16.619
+coffee,Kharif,Maharashtra,16.28,1137.9,137.8,0.73,1.114
+watermelon,Kharif,Tamil Nadu,12.14,393.7,45.9,1.09,20.981
+grapes,Rabi,Punjab,4.83,497.1,145.9,3.57,24.629
+watermelon,Summer,Tamil Nadu,23.16,390.4,131.3,1.26,24.027
+banana,Whole Year,Punjab,13.98,1365.6,30.0,2.83,29.163
+mothbeans,Rabi,Karnataka,14.51,386.7,25.2,0.37,0.727
+banana,Whole Year,Andhra Pradesh,12.99,842.3,198.0,1.29,36.63
+papaya,Whole Year,Punjab,5.88,1213.8,133.4,2.32,45.086
+muskmelon,Whole Year,Uttar Pradesh,21.37,332.3,83.5,0.61,19.796
+jute,Kharif,Uttar Pradesh,24.69,1357.6,43.6,0.74,2.287
+coconut,Kharif,Karnataka,18.97,1592.0,56.0,0.62,10.663
+papaya,Rabi,Kerala,11.44,944.1,164.5,1.27,37.762
+mungbean,Rabi,Maharashtra,4.24,408.2,63.0,0.87,1.048
+cotton,Kharif,Karnataka,10.65,658.7,127.1,2.49,2.624
+coconut,Rabi,Maharashtra,3.16,1581.5,176.7,0.94,13.623
+apple,Whole Year,Kerala,9.76,937.0,107.0,1.89,16.551
+blackgram,Rabi,Kerala,2.96,603.7,64.0,0.86,1.127
+watermelon,Kharif,Kerala,7.48,591.8,126.4,0.98,30.355
+blackgram,Kharif,Maharashtra,13.9,584.6,31.8,1.11,0.924
+watermelon,Kharif,Karnataka,21.15,636.0,80.7,1.95,25.824
+rice,Kharif,Punjab,23.66,987.8,128.9,1.38,4.942
+maize,Kharif,Gujarat,12.81,577.8,114.3,1.37,3.507
+cotton,Rabi,Punjab,21.46,735.9,119.9,3.5,2.546
+coconut,Summer,Maharashtra,1.26,1542.7,146.5,0.67,12.502
+pomegranate,Summer,Maharashtra,9.2,873.8,181.1,1.1,11.085
+mango,Kharif,Kerala,14.51,1012.0,103.1,0.91,10.854
+grapes,Rabi,Andhra Pradesh,6.34,742.3,205.6,2.15,22.498
+chickpea,Kharif,Uttar Pradesh,17.98,331.9,98.6,0.99,1.565
+pigeonpeas,Summer,Kerala,15.52,843.1,81.1,1.02,1.279
+cotton,Whole Year,Tamil Nadu,6.39,654.2,142.4,1.32,2.486
+watermelon,Rabi,Gujarat,8.53,606.0,145.1,0.72,25.632
+coffee,Summer,Gujarat,23.25,1513.1,111.7,1.25,1.101
+maize,Whole Year,Uttar Pradesh,22.44,867.4,113.1,1.78,4.356
+pigeonpeas,Kharif,Gujarat,2.81,1178.0,75.4,0.44,1.049
+chickpea,Kharif,Uttar Pradesh,20.08,702.1,44.6,0.65,1.229
+blackgram,Whole Year,Karnataka,1.54,675.3,58.3,0.94,1.066
+maize,Whole Year,Punjab,22.4,859.1,128.3,1.42,4.423
+mango,Rabi,Maharashtra,12.82,943.5,166.2,1.23,11.303
+papaya,Whole Year,Gujarat,24.26,1222.4,197.5,1.15,43.437
+mango,Whole Year,Andhra Pradesh,4.66,971.8,137.8,1.45,12.622
+muskmelon,Kharif,Maharashtra,18.17,330.6,78.9,1.46,19.326
+grapes,Summer,Andhra Pradesh,6.83,804.4,130.5,1.62,19.391
+mango,Kharif,Maharashtra,14.9,1052.4,77.7,1.23,9.027
+coffee,Summer,Gujarat,11.66,2054.2,154.7,1.94,1.199
+kidneybeans,Kharif,Andhra Pradesh,23.71,693.7,63.3,0.62,1.407
+muskmelon,Rabi,Punjab,22.51,405.2,125.9,1.3,26.742
+chickpea,Summer,Tamil Nadu,16.56,277.9,45.5,0.35,1.017
+coffee,Rabi,Punjab,8.34,2329.2,151.4,2.01,1.196
+papaya,Rabi,Andhra Pradesh,9.96,723.5,170.3,1.61,36.908
+mango,Kharif,Maharashtra,13.58,860.2,102.7,1.82,11.941
+coconut,Summer,Tamil Nadu,19.94,1729.1,104.4,1.02,12.231
+muskmelon,Whole Year,Karnataka,2.77,313.4,110.5,1.1,21.834
+maize,Summer,Kerala,15.91,581.7,112.8,1.01,3.17
+kidneybeans,Kharif,Tamil Nadu,14.13,938.8,140.7,1.1,1.877
+rice,Kharif,Gujarat,17.74,730.7,89.3,1.78,3.716
+coffee,Kharif,Punjab,7.66,2026.4,98.6,0.82,1.178
+orange,Rabi,Uttar Pradesh,18.35,854.5,118.0,1.83,13.928
+rice,Rabi,Kerala,12.06,384.4,170.3,1.06,3.634
+grapes,Rabi,Maharashtra,22.5,275.9,133.8,2.73,17.333
+orange,Whole Year,Maharashtra,7.54,1209.7,112.3,0.46,12.871
+pigeonpeas,Kharif,Gujarat,10.38,1043.0,72.7,0.1,1.015
+maize,Kharif,Punjab,14.55,362.9,150.8,1.41,4.301
+coconut,Kharif,Uttar Pradesh,17.4,1761.6,202.0,1.07,13.064
+watermelon,Rabi,Punjab,2.19,715.4,113.4,1.69,28.574
+mothbeans,Whole Year,Uttar Pradesh,2.68,387.9,38.4,0.41,0.729
+pigeonpeas,Rabi,Andhra Pradesh,10.94,745.2,110.6,1.11,1.517
+jute,Kharif,Andhra Pradesh,1.77,2013.3,96.6,1.17,2.859
+pigeonpeas,Whole Year,Maharashtra,10.76,1324.8,64.3,1.26,1.188
+mungbean,Rabi,Kerala,9.44,564.6,18.4,1.21,0.887
+mango,Rabi,Uttar Pradesh,21.27,550.7,107.8,1.48,9.63
+coconut,Whole Year,Punjab,1.6,1893.6,150.4,1.21,15.154
+mothbeans,Whole Year,Maharashtra,0.77,505.2,31.9,0.56,0.738
+pomegranate,Kharif,Karnataka,15.11,866.6,113.7,1.6,12.378
+grapes,Kharif,Punjab,14.12,735.1,238.5,4.03,32.864
+kidneybeans,Whole Year,Karnataka,13.67,1339.0,122.7,1.39,1.495
+watermelon,Kharif,Tamil Nadu,23.32,398.7,120.7,1.15,28.461
+cotton,Whole Year,Gujarat,2.18,577.7,141.8,2.33,2.377
+mungbean,Whole Year,Uttar Pradesh,14.86,435.4,66.3,0.63,1.088
+banana,Summer,Karnataka,19.02,611.7,290.8,0.84,30.034
+watermelon,Rabi,Karnataka,14.5,489.2,122.9,0.93,26.071
+coffee,Summer,Andhra Pradesh,16.22,1279.7,96.2,0.68,0.987
+mungbean,Whole Year,Andhra Pradesh,21.89,433.0,40.1,1.24,1.011
+rice,Summer,Gujarat,15.04,773.1,105.3,2.19,3.254
+pigeonpeas,Kharif,Uttar Pradesh,13.23,1179.4,60.8,1.14,1.245
+cotton,Rabi,Gujarat,12.88,1018.9,76.1,3.26,1.696
+muskmelon,Whole Year,Karnataka,19.43,304.2,77.6,1.21,21.17
+mothbeans,Whole Year,Gujarat,13.29,318.0,55.0,0.77,1.041
+kidneybeans,Kharif,Tamil Nadu,17.23,977.6,105.9,0.81,1.663
+orange,Whole Year,Uttar Pradesh,13.54,1073.5,155.9,1.02,15.662
+muskmelon,Rabi,Tamil Nadu,6.2,268.7,104.9,0.64,17.991
+mothbeans,Kharif,Maharashtra,14.3,489.5,45.2,0.5,0.786
+cotton,Whole Year,Gujarat,22.61,541.2,141.5,0.69,2.134
+pomegranate,Summer,Andhra Pradesh,23.97,584.8,122.5,1.48,12.01
+rice,Whole Year,Andhra Pradesh,12.93,1151.4,183.7,1.8,5.115
+watermelon,Kharif,Andhra Pradesh,7.7,700.0,216.2,1.15,25.838
+coffee,Rabi,Maharashtra,17.47,1764.3,139.7,2.16,1.266
+lentil,Summer,Andhra Pradesh,18.79,523.1,76.3,0.62,1.169
+apple,Summer,Tamil Nadu,16.55,1201.2,145.2,1.67,14.907
+papaya,Whole Year,Maharashtra,15.69,1277.4,276.2,1.48,44.15
+pomegranate,Rabi,Tamil Nadu,5.27,736.9,102.2,2.07,13.322
+banana,Rabi,Tamil Nadu,19.31,1243.7,227.4,2.73,39.155
+jute,Rabi,Tamil Nadu,10.47,1736.7,108.7,1.14,2.971
+pomegranate,Rabi,Uttar Pradesh,1.27,691.5,184.7,0.59,13.318
+blackgram,Kharif,Maharashtra,22.22,490.4,20.6,0.91,0.827
+chickpea,Rabi,Maharashtra,21.59,713.7,72.0,0.91,1.396
+banana,Rabi,Punjab,23.33,917.5,254.5,2.31,37.878
+maize,Rabi,Uttar Pradesh,2.52,985.2,116.0,1.36,3.597
+mango,Kharif,Karnataka,11.88,1184.9,141.2,0.98,10.954
+pigeonpeas,Whole Year,Gujarat,21.64,1061.3,71.7,1.64,1.354
+grapes,Kharif,Uttar Pradesh,21.24,1047.0,199.7,3.25,20.598
+maize,Rabi,Gujarat,10.16,375.5,144.3,1.13,3.621
+muskmelon,Summer,Karnataka,10.16,517.9,80.4,0.72,15.993
+orange,Kharif,Uttar Pradesh,11.95,1266.2,98.3,1.12,12.434
+grapes,Rabi,Andhra Pradesh,12.77,838.2,134.5,4.11,21.309
+apple,Whole Year,Andhra Pradesh,4.26,862.0,133.5,3.09,19.352
+pigeonpeas,Summer,Uttar Pradesh,6.75,869.2,49.3,1.08,1.152
+mango,Whole Year,Karnataka,4.56,1171.7,90.1,1.39,10.519
+kidneybeans,Whole Year,Uttar Pradesh,13.55,802.0,60.3,0.67,1.647
+pomegranate,Whole Year,Maharashtra,4.67,804.6,197.5,0.94,12.587
+mango,Kharif,Kerala,6.05,895.3,82.4,1.64,10.549
+pomegranate,Summer,Gujarat,9.2,618.7,103.0,0.75,10.069
+lentil,Rabi,Punjab,10.14,447.4,59.6,0.54,1.308
+rice,Rabi,Andhra Pradesh,11.77,893.1,144.3,2.79,4.828
+mango,Whole Year,Tamil Nadu,21.19,1177.4,93.4,2.02,10.732
+cotton,Kharif,Kerala,12.68,658.0,194.0,0.8,2.279
+banana,Kharif,Tamil Nadu,22.11,1090.3,340.7,2.67,47.22
+grapes,Summer,Karnataka,23.02,825.7,116.6,3.36,20.8
+apple,Summer,Karnataka,17.05,1100.1,19.8,2.32,11.519
+banana,Whole Year,Punjab,18.98,857.9,229.8,2.05,42.233
+maize,Summer,Punjab,3.37,524.5,115.8,2.03,3.542
+blackgram,Summer,Punjab,13.71,425.6,52.2,1.32,0.95
+mungbean,Rabi,Uttar Pradesh,24.72,715.9,47.4,0.79,0.892
+pomegranate,Summer,Kerala,24.96,1011.0,85.6,1.84,10.13
+blackgram,Rabi,Punjab,8.56,709.5,72.3,0.67,1.089
+banana,Whole Year,Punjab,1.48,1081.9,123.4,2.08,41.365
+mungbean,Rabi,Karnataka,23.12,541.4,67.4,1.04,1.13
+mothbeans,Whole Year,Gujarat,11.9,363.1,35.6,0.22,0.806
+blackgram,Whole Year,Karnataka,11.84,683.1,64.5,0.73,1.056
+papaya,Rabi,Andhra Pradesh,1.62,1193.5,205.1,1.03,45.872
+jute,Whole Year,Punjab,14.9,1899.7,106.0,1.03,3.259
+orange,Rabi,Maharashtra,20.47,1438.4,116.1,0.94,11.722
+watermelon,Whole Year,Karnataka,18.82,471.2,151.9,1.09,30.264
+pomegranate,Kharif,Karnataka,3.53,913.9,81.1,1.05,11.19
+watermelon,Whole Year,Andhra Pradesh,11.71,588.3,76.3,0.93,25.09
+cotton,Rabi,Maharashtra,0.52,606.3,78.6,3.06,2.094
+pomegranate,Rabi,Andhra Pradesh,5.93,806.0,138.3,0.96,13.335
+banana,Kharif,Gujarat,15.63,700.7,400.0,1.36,37.104
+mothbeans,Rabi,Punjab,15.77,471.8,43.5,0.72,0.949
+watermelon,Whole Year,Karnataka,16.39,700.7,152.6,1.51,28.347
+jute,Summer,Uttar Pradesh,4.16,1267.2,117.4,1.34,2.862
+pigeonpeas,Kharif,Maharashtra,1.34,675.3,103.1,1.08,1.358
+pigeonpeas,Kharif,Uttar Pradesh,1.97,537.9,83.3,0.8,1.432
+coffee,Summer,Andhra Pradesh,5.59,2142.6,132.5,1.92,1.003
+orange,Summer,Maharashtra,2.6,552.6,124.2,0.28,9.48
+chickpea,Whole Year,Gujarat,7.45,559.7,82.4,1.14,1.818
+cotton,Summer,Gujarat,4.26,789.5,145.9,2.07,2.081
+banana,Rabi,Uttar Pradesh,0.79,1001.0,192.3,1.15,34.857
+cotton,Kharif,Maharashtra,13.8,841.5,116.5,1.22,2.103
+mango,Rabi,Punjab,3.64,1157.1,100.6,0.87,10.544
+apple,Summer,Uttar Pradesh,18.05,999.7,46.1,2.36,14.452
+mungbean,Summer,Punjab,6.41,614.0,43.1,0.86,0.934
+maize,Summer,Kerala,20.64,881.7,136.4,1.54,3.481
+pigeonpeas,Summer,Punjab,24.49,1100.4,92.2,0.81,1.118
+banana,Rabi,Uttar Pradesh,2.57,1079.6,185.9,3.15,39.588
+blackgram,Whole Year,Maharashtra,22.29,581.2,81.4,0.92,1.231
+coconut,Whole Year,Gujarat,2.74,1783.1,109.4,0.1,9.468
+chickpea,Summer,Punjab,3.96,544.0,103.0,0.5,1.558
+coconut,Rabi,Kerala,2.08,1510.6,62.4,1.19,10.968
+mungbean,Summer,Gujarat,5.02,493.3,54.5,0.64,0.979
+rice,Rabi,Karnataka,18.86,630.7,99.4,1.72,3.475
+lentil,Kharif,Punjab,2.89,456.5,64.7,0.38,1.278
+kidneybeans,Kharif,Punjab,5.78,865.5,120.3,1.22,2.217
+cotton,Whole Year,Maharashtra,11.43,565.9,89.2,4.36,2.277
+jute,Rabi,Tamil Nadu,24.12,1757.9,151.0,0.46,2.776
+apple,Rabi,Tamil Nadu,15.42,932.4,171.1,3.83,18.332
+orange,Rabi,Kerala,19.14,1309.2,99.6,1.01,13.394
+lentil,Whole Year,Karnataka,22.94,234.6,37.9,1.07,1.01
+kidneybeans,Rabi,Tamil Nadu,10.06,822.7,103.8,0.52,1.586
+mungbean,Whole Year,Maharashtra,17.06,346.3,60.9,1.11,1.118
+apple,Rabi,Maharashtra,6.75,791.3,137.0,3.03,15.344
+cotton,Kharif,Kerala,7.13,634.6,160.4,2.84,2.76
+apple,Whole Year,Karnataka,5.17,766.4,102.1,2.04,14.895
+blackgram,Whole Year,Tamil Nadu,22.58,457.6,49.8,1.13,1.113
+watermelon,Summer,Kerala,1.89,510.1,130.2,1.31,26.596
+papaya,Whole Year,Tamil Nadu,20.76,1420.1,95.2,2.03,45.782
+maize,Rabi,Punjab,0.52,409.4,68.5,1.91,3.315
+papaya,Rabi,Tamil Nadu,1.89,1191.1,219.9,0.95,41.699
+maize,Whole Year,Punjab,18.02,942.9,88.1,1.86,3.914
+pomegranate,Kharif,Kerala,24.67,626.9,184.5,1.81,13.993
+orange,Rabi,Tamil Nadu,21.74,1326.3,117.5,1.32,14.66
+blackgram,Rabi,Kerala,4.76,582.3,75.1,1.25,1.198
+papaya,Kharif,Punjab,7.56,1125.0,171.7,1.14,42.155
+banana,Summer,Kerala,14.1,1363.8,257.5,2.39,37.273
+jute,Rabi,Gujarat,22.96,1638.6,114.0,0.77,2.804
+mango,Kharif,Punjab,2.84,1184.8,132.0,1.78,13.832
+chickpea,Summer,Punjab,18.82,417.0,60.6,0.98,1.419
+pigeonpeas,Rabi,Andhra Pradesh,19.12,1227.6,75.0,1.2,1.142
+lentil,Rabi,Punjab,16.38,407.0,46.0,1.35,1.208
+jute,Kharif,Andhra Pradesh,3.75,1705.0,110.8,1.24,3.08
+cotton,Summer,Gujarat,14.29,591.6,101.5,1.4,1.918
+coconut,Rabi,Maharashtra,22.05,1791.3,56.6,1.04,10.116
+lentil,Whole Year,Karnataka,1.41,361.6,33.0,0.53,1.03
+banana,Kharif,Tamil Nadu,17.55,983.0,214.3,1.05,33.189
+maize,Rabi,Punjab,19.2,507.5,106.2,1.92,3.727
+cotton,Summer,Uttar Pradesh,17.75,599.6,188.9,2.14,2.492
+mungbean,Whole Year,Tamil Nadu,16.78,560.0,60.3,1.09,1.217
+pigeonpeas,Summer,Tamil Nadu,10.82,632.1,91.4,1.28,1.231
+orange,Summer,Andhra Pradesh,12.54,1313.0,171.4,1.34,13.286
+pigeonpeas,Rabi,Punjab,23.59,655.7,68.7,1.34,1.289
+rice,Kharif,Tamil Nadu,15.19,694.6,163.9,1.49,4.627
+lentil,Summer,Karnataka,2.07,341.8,80.0,0.49,1.077
+coconut,Rabi,Tamil Nadu,11.13,1626.4,89.6,0.42,11.491
+muskmelon,Rabi,Tamil Nadu,12.91,259.5,141.9,0.96,21.645
+pigeonpeas,Kharif,Punjab,9.48,663.7,62.9,1.14,1.305
+kidneybeans,Summer,Punjab,20.63,901.0,15.0,0.99,1.217
+coffee,Whole Year,Kerala,14.95,1423.6,123.1,1.39,1.175
+kidneybeans,Kharif,Tamil Nadu,12.64,662.9,74.8,1.61,1.686
+coffee,Kharif,Uttar Pradesh,8.29,1263.1,169.4,0.84,1.339
+mungbean,Rabi,Andhra Pradesh,16.36,534.7,46.8,0.96,1.056
+mungbean,Whole Year,Kerala,4.5,492.4,47.7,0.84,1.185
+pomegranate,Rabi,Maharashtra,7.53,1329.1,132.8,1.75,10.439
+muskmelon,Summer,Uttar Pradesh,13.95,349.4,131.4,1.03,21.189
+jute,Summer,Punjab,1.19,1248.8,127.4,1.27,2.922
+mothbeans,Kharif,Uttar Pradesh,16.38,501.8,57.3,0.66,0.966
+maize,Whole Year,Kerala,13.14,723.4,108.9,0.48,3.758
+lentil,Whole Year,Punjab,13.02,450.4,68.8,0.44,1.284
+maize,Whole Year,Uttar Pradesh,21.33,860.8,61.5,1.29,3.516
+maize,Rabi,Punjab,13.45,554.9,112.1,1.61,4.292
+mungbean,Summer,Punjab,24.62,422.3,46.3,0.51,0.983
+grapes,Rabi,Tamil Nadu,15.11,716.6,126.3,3.04,21.843
+chickpea,Whole Year,Punjab,17.14,536.2,60.0,0.42,1.479
+coffee,Whole Year,Andhra Pradesh,0.52,1314.3,154.4,1.44,1.323
+banana,Whole Year,Tamil Nadu,19.9,1763.5,191.8,1.95,35.308
+rice,Summer,Kerala,19.93,582.1,110.1,1.12,2.963
+lentil,Rabi,Andhra Pradesh,14.03,552.1,43.7,0.64,0.976
+watermelon,Rabi,Gujarat,23.34,663.4,102.2,1.64,22.531
+kidneybeans,Summer,Andhra Pradesh,18.87,744.8,127.6,1.17,1.687
+mungbean,Whole Year,Kerala,15.45,516.2,49.1,0.49,1.082
+coffee,Rabi,Karnataka,10.64,2026.0,130.3,1.54,1.189
+pigeonpeas,Kharif,Andhra Pradesh,12.67,929.7,78.0,1.3,1.599
+orange,Summer,Tamil Nadu,24.3,960.5,123.9,0.72,13.741
+mothbeans,Kharif,Andhra Pradesh,19.25,390.2,71.0,1.02,1.017
+lentil,Summer,Gujarat,3.16,440.5,52.4,0.94,1.049
+watermelon,Whole Year,Tamil Nadu,12.1,646.8,205.7,1.5,35.138
+mungbean,Summer,Kerala,7.94,471.5,67.7,0.83,1.019
+cotton,Kharif,Maharashtra,12.04,786.0,226.7,3.54,2.377
+papaya,Whole Year,Uttar Pradesh,8.93,1247.7,239.2,1.91,49.26
+grapes,Summer,Gujarat,15.76,642.1,234.7,2.62,23.267
+kidneybeans,Kharif,Maharashtra,20.4,999.2,112.6,1.26,1.712
+mothbeans,Kharif,Kerala,3.94,292.7,32.1,0.54,0.743
+cotton,Whole Year,Karnataka,18.76,888.9,130.3,2.9,2.368
+mango,Summer,Uttar Pradesh,22.92,632.1,104.8,2.37,9.763
+jute,Rabi,Karnataka,8.54,1691.5,55.3,0.78,2.468
+lentil,Summer,Kerala,22.13,522.8,54.5,0.81,1.109
+rice,Summer,Gujarat,23.42,959.6,117.8,0.8,3.421
+banana,Rabi,Punjab,16.57,802.9,129.1,1.92,35.722
+grapes,Summer,Karnataka,4.41,760.1,104.9,3.45,19.581
+jute,Summer,Karnataka,20.97,1566.4,105.0,0.95,2.789
+muskmelon,Summer,Punjab,3.11,504.9,84.9,1.32,19.258
+banana,Rabi,Tamil Nadu,20.64,688.8,306.7,1.82,36.649
+mungbean,Kharif,Tamil Nadu,4.82,589.7,56.9,0.45,1.039
+lentil,Rabi,Punjab,21.55,566.1,38.6,0.82,1.209
+blackgram,Rabi,Kerala,4.38,540.0,45.0,0.27,0.903
+maize,Rabi,Gujarat,17.15,479.2,131.3,2.41,3.717
+mothbeans,Rabi,Tamil Nadu,9.32,312.5,47.7,0.43,0.776
+grapes,Whole Year,Gujarat,8.39,986.2,198.5,2.26,24.777
+rice,Kharif,Gujarat,12.43,1281.6,167.8,3.32,4.087
+watermelon,Summer,Andhra Pradesh,9.84,660.8,65.7,1.82,22.882
+mango,Whole Year,Gujarat,7.84,769.6,86.1,0.53,9.942
+watermelon,Whole Year,Uttar Pradesh,1.99,597.9,119.6,1.34,28.517
+kidneybeans,Summer,Uttar Pradesh,19.08,1234.5,86.2,0.68,1.293
+kidneybeans,Rabi,Uttar Pradesh,20.14,1064.1,68.4,0.96,1.373
+apple,Whole Year,Punjab,20.58,1059.3,83.5,0.96,17.216
+watermelon,Kharif,Kerala,23.44,512.3,72.4,1.8,25.023
+blackgram,Whole Year,Punjab,18.26,585.3,69.1,1.0,1.39
+mango,Kharif,Kerala,13.01,1331.0,72.8,1.5,8.844
+blackgram,Rabi,Andhra Pradesh,2.58,526.8,28.9,0.8,0.859
+banana,Rabi,Maharashtra,6.91,1346.4,277.9,2.4,35.54
+papaya,Rabi,Karnataka,6.59,1556.2,142.9,1.64,37.976
+maize,Kharif,Uttar Pradesh,15.95,639.3,75.3,1.53,3.464
+papaya,Whole Year,Maharashtra,17.76,1592.4,175.4,0.51,35.78
+papaya,Rabi,Kerala,23.36,1114.0,171.1,1.01,36.328
+pomegranate,Kharif,Gujarat,17.6,603.5,133.0,1.38,12.915
+coffee,Kharif,Andhra Pradesh,16.5,1442.2,148.3,1.97,1.414
+chickpea,Kharif,Maharashtra,8.15,620.0,73.7,1.04,1.525
+banana,Whole Year,Uttar Pradesh,23.42,1480.5,305.6,1.93,45.614
+banana,Kharif,Uttar Pradesh,10.06,1274.1,187.0,2.49,44.914
+watermelon,Summer,Kerala,15.88,488.6,111.0,1.85,24.126
+coconut,Rabi,Punjab,23.42,859.4,142.7,1.58,12.797
+coffee,Summer,Karnataka,7.61,1268.3,180.7,1.44,1.16
+watermelon,Rabi,Maharashtra,16.25,481.7,122.2,0.67,24.038
+mungbean,Summer,Punjab,7.44,594.9,60.0,0.97,1.126
+watermelon,Summer,Maharashtra,20.21,677.5,159.3,1.02,22.567
+banana,Whole Year,Tamil Nadu,17.06,1527.1,172.6,1.37,35.666
+rice,Rabi,Punjab,11.94,510.0,93.1,2.65,4.21
+orange,Summer,Gujarat,10.6,1061.2,184.1,1.08,14.253
+coffee,Summer,Andhra Pradesh,17.97,977.6,123.3,0.67,0.91
+muskmelon,Whole Year,Gujarat,6.74,368.1,85.3,1.02,21.194
+pigeonpeas,Whole Year,Gujarat,8.12,883.8,67.9,1.26,1.425
+orange,Summer,Kerala,17.77,985.6,161.4,0.97,14.533
+pomegranate,Summer,Uttar Pradesh,13.03,929.8,157.5,1.47,12.515
+pigeonpeas,Kharif,Maharashtra,13.21,1031.5,74.9,1.19,1.21
+kidneybeans,Whole Year,Punjab,23.11,661.2,121.5,1.1,2.051
+coffee,Kharif,Punjab,22.79,1484.3,76.1,1.55,1.282
+orange,Rabi,Tamil Nadu,8.9,1025.3,218.6,1.69,16.653
+mango,Whole Year,Punjab,5.18,595.4,89.5,1.55,10.235
+blackgram,Kharif,Kerala,7.74,604.3,35.0,1.0,0.914
+kidneybeans,Kharif,Tamil Nadu,15.04,596.0,95.6,1.58,1.716
+coffee,Rabi,Andhra Pradesh,17.52,1360.1,82.7,0.88,1.063
+chickpea,Kharif,Karnataka,4.01,350.8,70.8,0.75,1.481
+grapes,Kharif,Uttar Pradesh,1.84,689.5,123.5,2.22,22.59
+banana,Summer,Karnataka,14.74,775.9,71.5,1.26,25.047
+chickpea,Rabi,Tamil Nadu,24.91,437.3,71.3,1.1,1.615
+mothbeans,Kharif,Punjab,0.85,250.1,78.0,0.27,0.809
+apple,Summer,Maharashtra,21.37,1605.6,120.0,1.13,9.522
+coffee,Whole Year,Punjab,4.46,1297.6,138.6,1.82,1.518
+grapes,Kharif,Karnataka,13.93,682.1,221.6,3.32,26.006
+grapes,Whole Year,Punjab,5.24,500.4,214.7,2.92,30.22
+watermelon,Summer,Uttar Pradesh,12.26,614.6,132.7,1.82,26.585
+apple,Kharif,Andhra Pradesh,3.54,1049.4,169.5,3.01,19.239
+rice,Whole Year,Gujarat,18.96,940.5,101.6,3.3,4.456
+watermelon,Summer,Punjab,6.99,685.9,51.9,0.88,21.924
+cotton,Summer,Karnataka,20.79,934.5,161.7,2.02,2.028
+watermelon,Rabi,Kerala,24.19,406.4,105.9,0.77,20.968
+chickpea,Whole Year,Uttar Pradesh,17.53,433.1,70.8,1.0,1.605
+coconut,Summer,Karnataka,4.78,1622.8,110.8,0.7,10.367
+maize,Kharif,Gujarat,9.55,799.2,149.5,0.96,4.041
+watermelon,Whole Year,Gujarat,13.71,455.1,153.5,0.91,29.368
+blackgram,Whole Year,Andhra Pradesh,5.07,584.8,69.8,0.88,1.377
+pigeonpeas,Rabi,Uttar Pradesh,22.68,782.4,79.9,0.78,1.387
+coconut,Whole Year,Uttar Pradesh,17.94,2146.1,126.2,0.77,12.902
+chickpea,Summer,Kerala,19.38,520.7,68.8,1.01,1.377
+coffee,Whole Year,Gujarat,12.35,1300.5,154.8,1.51,1.342
+coconut,Rabi,Gujarat,4.24,1720.2,141.4,0.6,12.05
+apple,Summer,Kerala,10.97,956.6,143.9,1.99,15.638
+orange,Kharif,Kerala,17.88,1010.8,114.1,1.04,14.743
+maize,Rabi,Andhra Pradesh,6.75,791.8,92.1,1.68,3.906
+papaya,Whole Year,Punjab,13.68,1642.2,218.5,1.93,52.951
+watermelon,Whole Year,Tamil Nadu,11.55,463.6,137.1,1.37,29.284
+maize,Rabi,Karnataka,16.15,321.2,102.8,1.32,3.055
+apple,Rabi,Gujarat,17.82,347.0,119.8,1.81,11.576
+mothbeans,Rabi,Andhra Pradesh,24.65,428.2,40.0,0.82,0.883
+kidneybeans,Summer,Maharashtra,23.01,974.7,143.1,1.02,1.445
+papaya,Whole Year,Karnataka,2.48,754.4,209.7,2.06,44.26
+mothbeans,Summer,Gujarat,22.17,338.3,70.0,0.53,0.825
+chickpea,Whole Year,Tamil Nadu,15.55,710.9,65.6,1.08,1.562
+pomegranate,Rabi,Uttar Pradesh,17.63,635.9,153.9,2.01,13.87
+banana,Kharif,Punjab,17.14,1419.8,168.0,2.25,40.918
+coconut,Kharif,Uttar Pradesh,4.24,1419.8,84.8,1.08,11.993
+coffee,Whole Year,Andhra Pradesh,6.77,1142.0,106.2,2.37,1.265
+mungbean,Kharif,Andhra Pradesh,9.92,931.8,59.7,0.69,0.881
+cotton,Kharif,Karnataka,12.97,1049.0,135.1,0.94,1.832
+mothbeans,Kharif,Andhra Pradesh,8.84,348.0,37.4,0.68,0.903
+lentil,Summer,Tamil Nadu,1.25,320.2,36.1,0.83,0.888
+blackgram,Whole Year,Karnataka,20.52,409.2,53.4,0.94,1.096
+coconut,Summer,Kerala,19.04,1220.2,81.4,0.66,10.151
+pomegranate,Rabi,Gujarat,7.58,975.8,117.7,0.76,12.118
+pigeonpeas,Whole Year,Punjab,22.47,934.9,62.3,0.82,1.58
+kidneybeans,Summer,Punjab,2.1,614.3,117.6,0.7,1.618
+maize,Kharif,Karnataka,14.94,777.3,83.3,0.43,3.387
+banana,Whole Year,Maharashtra,0.8,1202.7,303.9,2.79,44.9
+coffee,Kharif,Uttar Pradesh,13.25,1764.6,124.8,1.53,1.346
+watermelon,Whole Year,Kerala,21.41,496.9,193.3,1.43,38.061
+lentil,Summer,Tamil Nadu,5.44,530.3,67.2,1.18,1.178
+mango,Whole Year,Gujarat,23.52,683.8,142.2,2.15,12.286
+chickpea,Rabi,Tamil Nadu,1.11,509.8,77.5,0.91,1.571
+pomegranate,Summer,Maharashtra,19.27,744.9,122.4,1.76,12.249
+muskmelon,Whole Year,Tamil Nadu,16.57,356.7,125.9,0.39,21.378
+pomegranate,Rabi,Uttar Pradesh,18.67,1033.3,102.3,1.65,12.203
+papaya,Whole Year,Uttar Pradesh,3.39,1642.9,143.8,1.33,39.342
+rice,Rabi,Gujarat,13.05,648.1,87.8,2.05,3.864
+chickpea,Summer,Punjab,22.46,619.6,60.3,0.78,1.334
+banana,Rabi,Tamil Nadu,22.92,1060.9,210.5,3.18,37.555
+pigeonpeas,Summer,Punjab,19.13,937.9,60.7,0.49,1.123
+orange,Kharif,Karnataka,4.35,981.4,96.3,2.06,14.69
+blackgram,Summer,Maharashtra,11.97,450.7,45.2,0.8,0.842
+blackgram,Kharif,Karnataka,1.78,223.0,60.4,0.81,0.885
+jute,Whole Year,Tamil Nadu,0.55,1480.3,112.5,0.81,3.145
+mango,Kharif,Maharashtra,9.79,563.5,103.5,1.01,9.032
+orange,Whole Year,Maharashtra,22.6,1199.2,56.2,2.14,12.257
+lentil,Whole Year,Karnataka,7.76,377.4,62.7,0.58,1.197
+mango,Summer,Gujarat,3.19,1152.4,97.6,1.25,8.578
+blackgram,Kharif,Punjab,24.35,606.0,63.6,0.74,1.127
+pigeonpeas,Summer,Punjab,14.81,631.7,54.2,1.42,1.192
+coffee,Rabi,Punjab,4.79,1681.4,115.6,1.27,1.141
+mothbeans,Whole Year,Punjab,22.69,401.2,43.1,0.75,0.959
+chickpea,Summer,Maharashtra,6.33,633.8,22.0,0.42,0.932
+pomegranate,Whole Year,Kerala,6.42,1114.6,125.8,1.75,12.234
+blackgram,Rabi,Kerala,13.36,634.0,28.1,1.25,0.887
+pomegranate,Kharif,Maharashtra,12.23,576.9,74.9,1.63,11.26
+apple,Rabi,Kerala,11.78,987.9,120.4,1.6,16.774
+orange,Rabi,Kerala,8.37,910.0,128.8,1.27,13.468
+orange,Kharif,Punjab,11.06,852.6,114.1,0.91,16.156
+coconut,Summer,Karnataka,19.45,2009.3,161.6,1.01,10.96
+mothbeans,Summer,Kerala,13.99,437.9,26.2,0.56,0.652
+mango,Summer,Andhra Pradesh,2.71,1019.0,111.3,2.5,11.245
+banana,Kharif,Karnataka,12.59,911.3,264.0,0.49,33.969
+mothbeans,Kharif,Uttar Pradesh,7.45,306.8,50.7,0.6,0.923
+coffee,Rabi,Punjab,19.36,1029.1,145.8,1.93,1.491
+blackgram,Whole Year,Punjab,7.22,470.8,58.5,0.91,1.227
+banana,Kharif,Uttar Pradesh,14.61,1361.5,239.1,1.78,43.719
+grapes,Rabi,Kerala,5.17,552.5,268.7,3.41,24.79
+apple,Summer,Uttar Pradesh,21.32,1189.5,156.4,2.26,15.655
+lentil,Rabi,Gujarat,16.27,487.1,48.5,1.11,1.091
+rice,Kharif,Karnataka,24.46,735.4,101.3,1.19,3.79
+banana,Rabi,Andhra Pradesh,23.11,554.3,257.3,1.65,30.193
+muskmelon,Whole Year,Gujarat,3.11,329.9,162.9,1.39,23.216
+banana,Summer,Karnataka,8.42,1121.3,227.8,2.89,35.269
+apple,Summer,Maharashtra,23.5,960.1,127.9,0.82,12.608
+banana,Rabi,Punjab,6.99,1222.5,314.8,1.17,43.53
+mungbean,Summer,Gujarat,8.84,613.6,59.8,1.3,0.91
+maize,Kharif,Tamil Nadu,12.11,555.4,119.9,0.86,3.902
+banana,Kharif,Kerala,11.86,910.0,280.7,2.01,34.322
+coconut,Whole Year,Kerala,22.11,1192.8,155.8,0.61,13.011
+pigeonpeas,Whole Year,Karnataka,2.54,926.4,79.7,1.4,1.397
+papaya,Rabi,Kerala,7.21,1567.4,140.4,1.78,39.389
+rice,Summer,Uttar Pradesh,3.23,992.5,155.0,2.08,4.457
+cotton,Rabi,Uttar Pradesh,24.92,464.7,153.1,2.77,2.416
+lentil,Summer,Tamil Nadu,6.49,422.7,73.7,0.61,1.235
+papaya,Rabi,Karnataka,12.22,1250.4,205.3,1.88,49.153
+blackgram,Rabi,Gujarat,3.78,666.7,80.5,0.87,1.025
+jute,Kharif,Maharashtra,19.94,1783.9,119.8,0.87,2.917
+maize,Kharif,Kerala,14.96,727.9,108.2,1.67,4.188
+coffee,Summer,Maharashtra,15.5,2052.6,85.5,1.36,0.908
+maize,Summer,Kerala,8.25,620.9,164.7,0.1,3.142
+watermelon,Rabi,Uttar Pradesh,17.2,397.9,128.4,1.23,26.63
+rice,Kharif,Karnataka,7.51,1136.9,102.8,1.15,3.439
+lentil,Rabi,Kerala,3.21,338.7,65.6,0.41,0.891
+lentil,Whole Year,Punjab,10.67,662.3,49.0,0.92,1.228
+pomegranate,Whole Year,Andhra Pradesh,23.09,739.0,88.6,1.59,13.682
+maize,Summer,Uttar Pradesh,17.88,639.3,114.8,1.36,3.49
+banana,Whole Year,Tamil Nadu,2.34,916.5,123.2,1.75,35.03
+grapes,Rabi,Uttar Pradesh,22.95,901.7,216.8,4.29,23.215
+mothbeans,Summer,Uttar Pradesh,3.85,373.2,52.5,0.63,0.855
+muskmelon,Whole Year,Andhra Pradesh,4.95,306.0,73.9,1.72,20.996
+coconut,Summer,Karnataka,5.61,1256.6,94.5,0.44,9.102
+maize,Rabi,Uttar Pradesh,11.19,772.8,118.8,1.04,3.813
+orange,Rabi,Gujarat,10.99,1025.4,158.8,1.3,16.506
+kidneybeans,Summer,Maharashtra,7.23,968.7,99.7,1.15,1.459
+mungbean,Whole Year,Punjab,10.64,553.3,45.7,1.11,1.186
+rice,Summer,Andhra Pradesh,8.64,865.0,141.2,1.9,3.672
+blackgram,Whole Year,Punjab,22.03,501.0,59.1,1.12,1.25
+rice,Rabi,Andhra Pradesh,16.57,912.9,118.6,3.21,3.977
+cotton,Kharif,Kerala,3.57,563.3,177.8,3.08,2.633
+orange,Kharif,Andhra Pradesh,12.88,1029.4,113.2,1.41,16.516
+coconut,Whole Year,Tamil Nadu,7.69,844.3,151.2,0.87,13.509
+pomegranate,Kharif,Andhra Pradesh,14.82,781.5,144.5,0.98,13.873
+mungbean,Rabi,Karnataka,9.4,537.6,81.5,1.14,1.22
+mungbean,Whole Year,Punjab,3.17,700.1,58.3,0.1,0.978
+pigeonpeas,Rabi,Karnataka,7.08,1001.9,52.1,0.6,1.069
+orange,Whole Year,Uttar Pradesh,12.72,826.8,131.3,1.33,14.559
+lentil,Whole Year,Andhra Pradesh,22.05,717.7,70.4,0.28,0.898
+banana,Rabi,Tamil Nadu,23.56,935.8,265.2,2.59,39.144
+jute,Kharif,Karnataka,10.05,1653.3,110.5,0.99,3.177
+banana,Rabi,Kerala,12.38,1018.6,199.1,1.95,35.694
+banana,Summer,Kerala,6.65,1188.1,252.6,0.35,36.041
+mothbeans,Summer,Andhra Pradesh,21.53,370.5,35.9,0.91,0.757
+banana,Summer,Kerala,15.08,1064.2,222.3,2.9,32.713
+coconut,Summer,Andhra Pradesh,24.53,1195.6,61.9,0.59,8.473
+mango,Kharif,Maharashtra,18.01,990.8,105.6,0.97,9.481
+banana,Kharif,Maharashtra,9.58,1470.7,285.4,1.48,37.027
+rice,Whole Year,Tamil Nadu,8.27,1433.8,61.3,1.65,3.589
+pomegranate,Kharif,Kerala,22.89,708.1,59.9,1.81,12.543
+lentil,Kharif,Maharashtra,8.65,490.4,43.8,0.62,1.218
+watermelon,Kharif,Maharashtra,17.74,364.1,83.2,0.76,20.38
+pigeonpeas,Whole Year,Karnataka,9.15,961.1,46.9,0.89,1.218
+apple,Kharif,Gujarat,11.27,912.8,149.5,3.27,17.255
+rice,Kharif,Punjab,13.53,601.5,87.0,1.27,3.645
+pigeonpeas,Summer,Kerala,15.22,915.5,60.6,0.3,1.051
+papaya,Rabi,Uttar Pradesh,16.06,2060.9,247.0,2.04,38.964
+pomegranate,Kharif,Tamil Nadu,21.37,843.8,127.3,0.93,14.135
+rice,Rabi,Gujarat,5.16,937.8,141.0,2.41,4.449
+cotton,Rabi,Andhra Pradesh,6.52,452.3,187.1,3.4,2.493
+jute,Summer,Gujarat,6.03,1756.4,69.0,1.61,2.438
+grapes,Rabi,Tamil Nadu,13.97,395.9,211.7,1.73,22.076
+grapes,Whole Year,Maharashtra,4.05,551.3,166.5,4.32,25.798
+jute,Rabi,Punjab,7.71,1923.7,71.4,0.97,2.423
+pomegranate,Summer,Punjab,12.46,765.0,41.7,1.82,11.026
+watermelon,Summer,Karnataka,1.76,482.9,104.7,1.25,23.207
+watermelon,Summer,Gujarat,7.62,596.7,123.1,0.61,23.678
+chickpea,Whole Year,Tamil Nadu,17.39,539.3,76.0,1.25,1.736
+grapes,Whole Year,Maharashtra,1.06,389.0,274.8,1.29,22.138
+pigeonpeas,Rabi,Andhra Pradesh,21.0,1025.8,37.2,1.07,1.061
+pomegranate,Kharif,Tamil Nadu,23.2,952.0,103.2,1.91,13.044
+mungbean,Summer,Andhra Pradesh,11.08,412.9,62.1,0.87,0.966
+coconut,Kharif,Punjab,22.96,1194.3,130.9,1.02,13.487
+coffee,Rabi,Maharashtra,12.75,1686.2,113.6,1.08,1.066
+kidneybeans,Summer,Andhra Pradesh,14.29,660.8,112.9,0.86,1.472
+maize,Whole Year,Kerala,22.41,689.4,137.2,0.48,4.304
+papaya,Summer,Punjab,2.04,1332.2,234.8,0.78,47.253
+maize,Rabi,Gujarat,23.52,721.0,82.8,1.58,3.313
+mothbeans,Summer,Maharashtra,18.78,514.9,30.8,0.6,0.695
+muskmelon,Kharif,Uttar Pradesh,1.69,326.9,111.0,1.09,21.524
+cotton,Rabi,Uttar Pradesh,9.93,706.0,96.0,3.07,2.198
+coffee,Kharif,Uttar Pradesh,22.43,728.8,164.7,1.22,1.21
+pomegranate,Kharif,Uttar Pradesh,22.07,1108.8,105.4,2.15,11.823
+banana,Summer,Gujarat,4.72,994.3,169.1,1.55,30.174
+mango,Whole Year,Tamil Nadu,23.28,1193.6,70.7,1.11,8.899
+cotton,Whole Year,Kerala,10.42,465.5,140.0,2.83,2.37
+muskmelon,Kharif,Tamil Nadu,3.01,305.3,76.3,0.76,20.403
+lentil,Rabi,Gujarat,0.61,382.0,76.0,0.61,1.151
+cotton,Kharif,Karnataka,10.42,658.9,140.4,3.07,2.76
+mungbean,Rabi,Uttar Pradesh,3.9,411.5,65.8,0.85,1.041
+grapes,Whole Year,Uttar Pradesh,12.98,593.2,252.8,3.04,30.437
+apple,Kharif,Karnataka,20.2,1003.0,140.5,1.1,15.712
+mango,Whole Year,Karnataka,5.25,1003.8,82.6,1.75,10.977
+pigeonpeas,Rabi,Maharashtra,8.53,492.6,72.4,1.71,1.101
+maize,Summer,Gujarat,20.72,1012.9,107.3,1.42,3.298
+muskmelon,Summer,Uttar Pradesh,18.42,449.5,89.4,0.28,16.808
+cotton,Whole Year,Punjab,3.25,730.9,102.0,1.81,2.296
+blackgram,Rabi,Uttar Pradesh,21.64,649.9,53.5,0.68,0.916
+watermelon,Summer,Punjab,6.93,840.9,184.3,0.47,22.441
+pomegranate,Rabi,Punjab,15.99,1311.8,77.8,1.62,10.277
+rice,Whole Year,Maharashtra,9.0,976.2,89.3,1.87,4.273
+maize,Whole Year,Tamil Nadu,8.54,888.7,112.4,0.83,3.705
+jute,Rabi,Punjab,4.09,1320.6,68.3,0.58,2.418
+grapes,Whole Year,Maharashtra,6.55,613.0,104.9,2.95,22.958
+blackgram,Summer,Uttar Pradesh,20.82,623.9,43.2,0.58,0.904
+mungbean,Summer,Kerala,2.2,252.8,77.3,0.91,1.005
+coconut,Rabi,Gujarat,18.95,1396.8,133.2,0.71,12.865
+orange,Summer,Maharashtra,9.41,885.7,111.4,0.9,12.282
+watermelon,Whole Year,Gujarat,22.17,666.7,102.7,1.53,27.382
+rice,Rabi,Andhra Pradesh,24.93,895.2,171.1,2.0,4.684
+cotton,Rabi,Maharashtra,18.18,999.2,202.1,3.06,2.103
+kidneybeans,Whole Year,Gujarat,6.33,869.0,98.3,1.32,1.852
+banana,Rabi,Gujarat,14.27,1168.5,131.5,0.6,30.662
+orange,Rabi,Maharashtra,8.48,887.4,141.3,1.0,12.691
+coconut,Summer,Karnataka,4.09,1335.0,191.1,0.37,11.676
+blackgram,Kharif,Andhra Pradesh,7.06,602.2,39.4,0.59,0.992
+lentil,Rabi,Karnataka,1.27,372.3,66.1,1.29,1.192
+mothbeans,Rabi,Kerala,0.65,485.1,50.4,0.44,0.788
+lentil,Summer,Gujarat,15.22,661.5,92.5,0.73,1.045
+jute,Summer,Maharashtra,20.83,1112.4,109.0,0.94,2.473
+chickpea,Rabi,Kerala,20.56,692.9,27.3,0.98,1.169
+jute,Rabi,Uttar Pradesh,11.42,1508.1,141.4,1.71,3.161
+pomegranate,Whole Year,Gujarat,13.49,822.7,128.8,1.66,15.5
+apple,Summer,Uttar Pradesh,3.1,1223.1,153.2,2.93,15.828
+chickpea,Rabi,Punjab,13.2,257.6,63.4,0.69,1.235
+lentil,Kharif,Gujarat,3.64,412.2,65.3,0.94,1.192
+mungbean,Kharif,Tamil Nadu,9.08,258.0,54.1,0.68,0.952
+pigeonpeas,Kharif,Uttar Pradesh,18.77,781.2,76.1,1.87,1.407
+watermelon,Rabi,Kerala,6.64,795.0,159.3,1.33,25.525
+pigeonpeas,Kharif,Uttar Pradesh,3.26,847.2,63.4,1.0,1.417
+pomegranate,Kharif,Andhra Pradesh,2.98,624.6,128.1,2.3,15.084
+banana,Whole Year,Andhra Pradesh,5.22,1119.7,355.5,1.0,39.354
+cotton,Rabi,Uttar Pradesh,7.4,808.6,158.4,3.39,2.284
+papaya,Whole Year,Kerala,9.0,903.3,180.3,1.73,45.371
+pomegranate,Rabi,Maharashtra,0.53,546.5,132.4,1.91,13.365
+rice,Summer,Andhra Pradesh,24.3,559.7,153.9,2.4,3.9
+coconut,Whole Year,Tamil Nadu,9.08,1050.2,113.6,0.79,12.999
+grapes,Rabi,Maharashtra,4.16,851.1,295.1,1.23,21.79
+apple,Whole Year,Gujarat,6.55,765.4,111.7,1.67,14.783
+maize,Kharif,Kerala,12.78,480.6,134.0,1.37,4.089
+rice,Summer,Uttar Pradesh,21.34,941.9,180.5,1.9,4.556
+muskmelon,Summer,Uttar Pradesh,23.79,327.5,128.8,0.39,19.823
+mungbean,Rabi,Karnataka,19.88,569.8,52.3,0.5,0.963
+apple,Whole Year,Tamil Nadu,14.57,1369.2,155.6,2.78,17.172
+watermelon,Rabi,Gujarat,13.93,496.9,140.5,0.75,24.213
+coconut,Summer,Andhra Pradesh,17.92,1751.5,100.8,0.8,11.823
+maize,Kharif,Karnataka,20.97,1063.6,86.8,0.92,2.917
+pomegranate,Summer,Punjab,0.75,647.9,142.0,1.69,13.935
+orange,Summer,Maharashtra,10.82,848.3,102.3,0.29,10.182
+watermelon,Summer,Andhra Pradesh,17.93,479.4,82.2,1.27,23.59
+mango,Summer,Kerala,9.7,553.3,81.4,1.29,8.176
+mothbeans,Whole Year,Punjab,14.97,316.3,54.2,0.73,0.994
+watermelon,Whole Year,Kerala,3.76,356.1,147.8,1.29,27.57
+chickpea,Kharif,Tamil Nadu,17.55,514.4,68.2,1.01,1.575
+banana,Whole Year,Andhra Pradesh,21.79,1369.4,152.7,2.09,38.086
+grapes,Kharif,Gujarat,18.98,963.9,265.0,3.5,24.07
+grapes,Summer,Andhra Pradesh,10.8,653.1,204.4,2.02,23.256
+chickpea,Whole Year,Maharashtra,3.09,444.7,38.8,1.41,1.529
+grapes,Summer,Gujarat,21.43,548.6,201.7,3.82,21.079
+mothbeans,Whole Year,Uttar Pradesh,10.66,383.9,23.9,0.73,0.87
+pomegranate,Summer,Kerala,13.99,661.0,85.8,2.04,11.765
+pomegranate,Whole Year,Punjab,2.91,646.5,120.4,1.2,15.462
+mothbeans,Summer,Gujarat,20.11,426.9,47.3,0.8,0.847
+coconut,Rabi,Punjab,22.22,1231.4,130.4,0.71,14.434
+coconut,Whole Year,Andhra Pradesh,16.87,1641.9,116.8,0.45,12.511
+kidneybeans,Whole Year,Maharashtra,17.16,1008.9,67.4,0.76,1.513
+kidneybeans,Kharif,Gujarat,1.4,798.0,82.4,1.01,1.66
+coffee,Summer,Punjab,12.58,896.5,111.1,2.29,1.137
+cotton,Rabi,Uttar Pradesh,23.33,389.1,168.3,4.01,2.053
+apple,Rabi,Kerala,20.13,997.8,41.3,2.43,14.556
+blackgram,Rabi,Tamil Nadu,17.84,493.4,24.3,0.99,0.978
+pigeonpeas,Whole Year,Punjab,21.72,670.2,36.5,1.12,1.297
+papaya,Whole Year,Kerala,11.84,1552.9,150.4,1.5,38.613
+kidneybeans,Whole Year,Tamil Nadu,13.22,897.7,91.2,0.91,1.794
+orange,Whole Year,Andhra Pradesh,19.13,1133.4,113.3,1.01,15.831
+blackgram,Whole Year,Maharashtra,19.0,508.2,49.6,0.66,0.92
+maize,Rabi,Andhra Pradesh,19.95,872.9,92.5,2.33,3.611
+pomegranate,Summer,Maharashtra,18.16,1037.4,162.3,1.82,11.234
+pigeonpeas,Summer,Punjab,13.37,792.8,100.2,1.35,1.683
+coffee,Summer,Andhra Pradesh,2.86,834.3,119.1,2.24,1.068
+grapes,Rabi,Karnataka,8.65,718.6,228.2,2.99,26.675
+mungbean,Whole Year,Gujarat,2.95,547.9,97.4,0.38,1.109
+banana,Whole Year,Maharashtra,1.56,1510.9,274.0,2.11,40.874
+muskmelon,Rabi,Karnataka,1.25,419.5,53.6,0.89,18.843
+orange,Rabi,Kerala,18.03,1058.5,169.3,1.32,16.208
+grapes,Kharif,Karnataka,4.56,377.1,234.6,3.3,25.224
+cotton,Whole Year,Maharashtra,8.13,791.1,176.5,0.87,2.178
+jute,Kharif,Karnataka,4.37,1621.8,126.8,1.4,3.128
+mango,Rabi,Andhra Pradesh,21.26,857.6,109.7,0.1,10.969
+watermelon,Summer,Gujarat,20.91,502.2,135.2,1.0,26.436
+maize,Rabi,Gujarat,16.07,936.7,129.3,1.37,3.809
+grapes,Kharif,Andhra Pradesh,7.18,709.0,243.8,2.05,26.55
+pomegranate,Whole Year,Kerala,7.68,652.9,113.1,2.43,14.573
+coconut,Summer,Karnataka,20.58,1922.5,121.0,0.68,11.14
+cotton,Summer,Punjab,8.08,1097.7,148.6,1.75,2.017
+orange,Summer,Gujarat,17.47,1343.4,108.8,1.13,11.331
+pigeonpeas,Rabi,Maharashtra,1.9,635.2,109.7,1.28,1.347
+mango,Rabi,Andhra Pradesh,1.62,961.3,91.9,1.73,11.216
+papaya,Rabi,Uttar Pradesh,8.07,1399.4,169.0,0.54,39.981
+mothbeans,Summer,Punjab,19.43,363.4,30.0,0.64,0.793
+mango,Rabi,Tamil Nadu,13.62,454.8,127.8,1.1,9.763
+coffee,Rabi,Kerala,16.81,1545.6,148.7,2.41,1.428
+cotton,Summer,Uttar Pradesh,9.47,799.7,138.5,3.25,2.393
+apple,Kharif,Karnataka,24.1,931.3,172.7,2.08,19.165
+mungbean,Whole Year,Kerala,21.6,650.7,37.9,0.94,0.97
+cotton,Rabi,Andhra Pradesh,21.43,780.6,224.7,2.55,2.954
+apple,Whole Year,Tamil Nadu,15.84,680.2,186.6,1.73,17.099
+pomegranate,Summer,Uttar Pradesh,24.48,682.1,113.2,1.47,12.719
+muskmelon,Kharif,Kerala,4.22,597.5,139.6,1.01,21.149
+maize,Rabi,Maharashtra,1.01,933.6,110.8,1.29,3.479
+chickpea,Summer,Punjab,10.93,579.1,66.0,0.8,1.472
+pigeonpeas,Rabi,Andhra Pradesh,7.02,861.2,51.8,1.38,1.386
+chickpea,Whole Year,Punjab,1.18,594.7,62.0,1.07,1.762
+chickpea,Whole Year,Uttar Pradesh,10.38,481.8,60.3,1.44,1.847
+orange,Rabi,Karnataka,6.04,798.7,116.3,1.71,14.474
+watermelon,Kharif,Tamil Nadu,20.37,516.4,129.2,0.53,25.218
+banana,Kharif,Kerala,5.2,1273.6,284.0,0.71,35.467
+mungbean,Whole Year,Andhra Pradesh,6.42,272.1,68.9,0.55,1.103
+papaya,Kharif,Andhra Pradesh,15.37,1584.7,82.4,1.84,37.658
+jute,Kharif,Andhra Pradesh,5.35,956.9,130.4,0.86,2.672
+grapes,Kharif,Gujarat,3.67,1004.3,239.1,1.87,21.346
+papaya,Rabi,Punjab,10.58,1409.5,169.2,1.57,50.028
+muskmelon,Rabi,Tamil Nadu,1.87,343.5,91.7,0.56,18.369
+mango,Rabi,Andhra Pradesh,0.63,1058.5,25.6,1.8,8.497
+mango,Rabi,Uttar Pradesh,6.95,788.4,36.3,1.98,9.102
+kidneybeans,Kharif,Punjab,5.14,865.9,126.1,1.07,1.871
+watermelon,Summer,Uttar Pradesh,19.45,668.8,153.7,0.1,22.833
+coconut,Summer,Punjab,7.43,1654.1,60.9,1.0,11.709
+coffee,Rabi,Tamil Nadu,23.32,1170.5,170.0,0.75,1.27
+coconut,Whole Year,Kerala,15.26,1445.0,142.1,0.43,13.726
+apple,Summer,Karnataka,10.99,1213.7,47.5,2.35,12.956
+mothbeans,Rabi,Gujarat,1.4,353.2,40.9,0.71,0.77
+watermelon,Kharif,Uttar Pradesh,18.13,541.5,77.6,0.64,24.899
+banana,Kharif,Gujarat,12.41,1449.2,228.6,1.49,34.481
+banana,Whole Year,Karnataka,24.75,1171.1,286.4,1.62,40.868
+jute,Rabi,Tamil Nadu,1.27,1173.6,99.4,1.17,3.122
+coconut,Rabi,Punjab,13.57,1769.7,78.5,0.53,10.651
+muskmelon,Kharif,Maharashtra,4.08,407.9,24.4,1.89,16.759
+grapes,Kharif,Karnataka,11.13,541.9,59.4,2.93,18.243
+watermelon,Rabi,Tamil Nadu,10.81,647.8,200.7,0.91,28.611
+maize,Kharif,Punjab,1.41,626.6,125.3,1.9,4.868
+orange,Whole Year,Maharashtra,9.78,964.8,94.5,1.05,15.137
+orange,Rabi,Gujarat,23.03,981.2,208.1,1.89,15.541
+chickpea,Whole Year,Karnataka,1.83,428.8,73.6,1.36,1.523
+cotton,Kharif,Kerala,1.41,623.6,223.9,3.24,2.877
+pigeonpeas,Kharif,Tamil Nadu,18.32,1016.1,80.3,1.6,1.423
+rice,Summer,Maharashtra,10.04,1161.8,72.7,2.26,3.314
+banana,Whole Year,Maharashtra,22.32,1634.3,360.6,2.25,43.751
+coffee,Summer,Punjab,20.0,1375.1,109.9,1.22,1.05
+lentil,Kharif,Gujarat,13.28,403.0,45.6,0.41,1.006
+papaya,Rabi,Kerala,9.06,789.5,160.9,1.02,36.394
+kidneybeans,Kharif,Punjab,12.89,722.1,126.2,1.19,2.067
+mungbean,Whole Year,Punjab,9.77,760.4,76.9,0.28,1.035
+pigeonpeas,Whole Year,Uttar Pradesh,10.37,686.8,70.7,0.1,1.114
+grapes,Whole Year,Karnataka,10.97,350.0,155.0,3.52,20.105
+mothbeans,Whole Year,Tamil Nadu,11.57,395.8,42.7,0.78,0.904
+kidneybeans,Summer,Karnataka,17.38,774.7,73.4,0.95,1.481
+lentil,Rabi,Gujarat,8.54,390.2,62.5,1.07,1.111
+papaya,Kharif,Uttar Pradesh,13.24,1328.7,91.9,2.39,39.353
+mango,Kharif,Karnataka,17.7,872.5,81.2,2.14,11.551
+grapes,Whole Year,Maharashtra,5.51,630.9,174.6,2.0,24.968
+pomegranate,Summer,Punjab,16.63,753.8,141.2,1.51,14.538
+kidneybeans,Kharif,Punjab,24.42,684.1,81.8,1.0,1.813
+banana,Kharif,Karnataka,19.1,1128.7,227.7,1.08,34.723
+orange,Whole Year,Punjab,5.59,1041.3,102.6,1.86,19.083
+orange,Whole Year,Tamil Nadu,16.4,1526.1,128.7,1.18,14.795
+banana,Rabi,Gujarat,13.59,1265.8,306.7,1.19,38.302
+orange,Summer,Tamil Nadu,13.43,1175.2,108.4,1.0,13.219
+coffee,Rabi,Tamil Nadu,10.18,1988.4,126.9,1.49,1.192
+coconut,Kharif,Andhra Pradesh,15.18,1454.0,115.7,1.01,14.864
+muskmelon,Kharif,Andhra Pradesh,12.62,456.3,194.9,1.34,23.604
+rice,Kharif,Punjab,11.98,723.0,132.9,1.26,4.333
+mungbean,Whole Year,Karnataka,7.2,430.1,36.1,0.28,0.856
+lentil,Summer,Tamil Nadu,6.01,668.5,47.1,0.64,0.895
+mungbean,Rabi,Kerala,6.61,297.7,89.6,0.31,0.921
+maize,Summer,Kerala,14.43,939.9,112.6,1.67,3.757
+mothbeans,Rabi,Maharashtra,19.06,364.1,32.6,0.81,0.708
+blackgram,Whole Year,Gujarat,16.65,588.5,97.3,0.77,1.136
+mango,Rabi,Kerala,4.43,1223.9,104.9,1.37,8.831
+banana,Rabi,Punjab,22.91,791.3,330.4,2.02,41.273
+grapes,Kharif,Tamil Nadu,23.6,543.2,123.3,3.68,23.384
+rice,Kharif,Kerala,18.93,1041.0,98.1,3.1,4.142
+cotton,Whole Year,Punjab,7.95,841.2,170.8,3.36,2.838
+chickpea,Rabi,Punjab,7.92,486.4,65.7,0.74,1.561
+mothbeans,Rabi,Gujarat,17.76,321.1,66.7,0.73,0.966
+muskmelon,Summer,Tamil Nadu,18.7,414.3,51.5,1.36,18.757
+pomegranate,Summer,Maharashtra,21.22,582.2,140.1,0.89,11.421
+coconut,Whole Year,Maharashtra,21.08,1298.7,135.2,0.78,12.193
+mango,Summer,Punjab,21.95,1330.7,92.4,2.11,8.993
+pomegranate,Whole Year,Andhra Pradesh,17.41,570.5,115.8,0.77,12.437
+watermelon,Rabi,Uttar Pradesh,13.55,515.8,85.9,0.93,26.187
+muskmelon,Whole Year,Karnataka,24.02,240.3,76.5,1.62,19.025
+mothbeans,Rabi,Karnataka,6.8,416.2,53.7,0.1,0.804
+apple,Rabi,Uttar Pradesh,11.15,716.6,192.2,1.91,15.755
+mungbean,Kharif,Karnataka,0.93,692.3,60.6,0.86,1.075
+maize,Kharif,Andhra Pradesh,5.92,829.6,115.5,2.01,4.146
+kidneybeans,Rabi,Andhra Pradesh,3.23,1152.5,84.8,0.84,1.495
+muskmelon,Kharif,Tamil Nadu,20.31,433.2,109.3,0.84,22.31
+mango,Kharif,Gujarat,16.22,1103.4,138.7,2.01,11.389
+orange,Kharif,Uttar Pradesh,14.7,1226.6,125.3,2.48,16.794
+kidneybeans,Rabi,Kerala,9.96,853.6,59.4,0.39,1.273
+blackgram,Summer,Tamil Nadu,2.26,516.0,51.4,0.61,0.924
+chickpea,Summer,Gujarat,16.9,447.2,63.7,0.89,1.256
+lentil,Whole Year,Andhra Pradesh,10.89,348.6,59.2,0.73,1.103
+lentil,Whole Year,Maharashtra,18.03,534.1,100.1,1.01,1.468
+rice,Rabi,Punjab,13.0,1181.3,108.2,1.87,4.124
+coffee,Whole Year,Gujarat,1.38,1283.8,146.1,1.52,1.175
+rice,Whole Year,Andhra Pradesh,9.14,1048.4,138.5,2.47,5.129
+banana,Summer,Karnataka,1.94,1262.9,319.2,2.64,41.391
+mungbean,Rabi,Karnataka,18.18,461.8,74.0,1.24,1.11
+chickpea,Kharif,Tamil Nadu,11.73,371.6,60.4,0.8,1.298
+watermelon,Kharif,Punjab,21.48,490.4,128.5,1.19,33.21
+cotton,Summer,Uttar Pradesh,21.09,701.0,94.4,2.18,2.062
+jute,Rabi,Tamil Nadu,10.89,1411.4,82.1,0.94,2.798
+chickpea,Kharif,Andhra Pradesh,20.25,461.4,89.6,1.09,1.833
+orange,Whole Year,Punjab,15.12,864.9,165.1,1.98,17.831
+rice,Rabi,Tamil Nadu,0.71,1089.1,61.4,0.79,3.431
+blackgram,Rabi,Tamil Nadu,0.91,607.2,52.7,0.7,1.052
+mungbean,Whole Year,Tamil Nadu,20.07,504.7,61.3,1.28,1.36
+mango,Summer,Andhra Pradesh,17.11,847.0,95.7,0.97,10.332
+muskmelon,Rabi,Kerala,10.1,464.2,117.4,1.38,20.513
+maize,Summer,Andhra Pradesh,10.18,606.9,27.5,0.87,2.638
+jute,Kharif,Karnataka,15.62,1718.5,97.3,0.99,3.025
+apple,Summer,Uttar Pradesh,21.23,1354.7,156.5,1.58,13.915
+blackgram,Kharif,Andhra Pradesh,19.43,476.5,44.2,0.89,1.0
+coconut,Summer,Maharashtra,9.8,1432.0,108.4,0.86,11.635
+papaya,Summer,Karnataka,19.81,1268.8,149.4,1.02,35.188
+mungbean,Summer,Karnataka,16.04,379.3,27.6,1.03,0.813
+banana,Whole Year,Gujarat,12.5,1326.9,339.0,1.72,42.146
+apple,Whole Year,Uttar Pradesh,18.74,1611.0,26.3,2.03,10.626
+orange,Rabi,Karnataka,4.48,1263.1,115.9,0.89,13.032
+mungbean,Summer,Andhra Pradesh,18.21,749.1,44.4,0.76,0.805
+mothbeans,Summer,Punjab,23.86,480.9,24.5,0.31,0.675
+coffee,Kharif,Tamil Nadu,6.22,1129.1,188.2,2.62,1.376
+coffee,Whole Year,Gujarat,2.59,1791.7,110.6,0.99,1.129
+mungbean,Kharif,Karnataka,14.31,401.8,83.6,0.43,1.16
+apple,Kharif,Punjab,12.75,877.5,125.6,2.69,19.879
+mothbeans,Kharif,Gujarat,10.25,337.9,31.6,0.36,0.69
+apple,Summer,Maharashtra,15.41,988.4,203.7,2.92,16.557
+blackgram,Kharif,Punjab,3.54,702.6,51.5,1.31,1.001
+cotton,Rabi,Maharashtra,13.41,642.1,82.5,2.9,2.145
+mango,Summer,Kerala,24.69,674.1,58.9,2.27,8.29
+lentil,Rabi,Uttar Pradesh,18.87,464.9,69.5,0.78,1.282
+mungbean,Summer,Andhra Pradesh,19.88,587.0,52.6,0.58,0.972
+blackgram,Rabi,Maharashtra,22.85,487.6,35.0,1.29,0.962
+mothbeans,Summer,Maharashtra,16.28,565.1,40.2,0.47,0.712
+mungbean,Whole Year,Maharashtra,17.85,325.2,63.6,1.38,1.09
+lentil,Whole Year,Kerala,18.0,387.6,58.3,0.4,1.232
+mungbean,Rabi,Tamil Nadu,15.98,355.7,80.3,0.7,1.034
+cotton,Rabi,Punjab,9.24,591.0,171.3,2.08,2.701
+muskmelon,Whole Year,Andhra Pradesh,13.68,349.9,173.4,0.97,25.398
+kidneybeans,Rabi,Uttar Pradesh,23.8,1035.4,81.9,1.21,1.579
+mango,Whole Year,Kerala,17.78,729.2,123.3,1.3,11.894
+mothbeans,Rabi,Gujarat,15.14,446.0,45.6,0.49,0.808
+orange,Kharif,Maharashtra,22.72,1016.2,83.8,2.37,14.838
+pomegranate,Rabi,Gujarat,18.68,270.4,101.2,0.78,8.929
+kidneybeans,Kharif,Gujarat,11.63,586.7,95.2,1.01,1.566
+pomegranate,Kharif,Gujarat,0.63,1082.7,87.7,1.89,10.947
+mothbeans,Summer,Tamil Nadu,1.16,388.6,15.0,0.1,0.616
+muskmelon,Rabi,Andhra Pradesh,13.29,588.7,109.4,0.6,17.158
+chickpea,Whole Year,Tamil Nadu,6.11,734.3,108.7,1.05,1.609
+cotton,Kharif,Kerala,22.23,649.4,160.2,1.91,2.525
+blackgram,Kharif,Gujarat,24.08,535.6,74.1,0.74,1.121
+mothbeans,Whole Year,Maharashtra,9.54,368.9,45.0,0.63,0.801
+banana,Whole Year,Punjab,14.81,1086.5,223.8,2.11,44.692
+cotton,Kharif,Karnataka,20.35,516.0,124.3,1.24,2.148
+jute,Kharif,Uttar Pradesh,5.82,1534.6,60.7,0.64,2.382
+watermelon,Whole Year,Karnataka,23.92,614.1,97.4,1.52,26.043
+chickpea,Whole Year,Uttar Pradesh,19.04,822.6,77.3,0.71,1.391
+jute,Rabi,Uttar Pradesh,21.01,1411.2,83.1,0.88,2.55
+grapes,Rabi,Maharashtra,6.26,646.0,229.9,2.57,23.876
+pigeonpeas,Kharif,Kerala,1.6,893.6,40.6,1.41,1.247
+mango,Whole Year,Gujarat,14.82,801.5,78.2,1.21,10.057
+grapes,Rabi,Karnataka,6.13,584.6,193.9,2.72,25.404
+mungbean,Summer,Kerala,7.63,672.8,67.7,1.28,1.101
+watermelon,Rabi,Gujarat,16.81,544.3,116.8,1.46,26.116
+watermelon,Summer,Punjab,6.2,786.9,121.4,1.39,26.46
+mango,Whole Year,Karnataka,21.37,1439.4,132.6,1.61,11.035
+chickpea,Rabi,Andhra Pradesh,14.18,707.8,28.6,1.08,1.197
+cotton,Summer,Karnataka,23.89,602.1,121.2,1.37,1.841
+pigeonpeas,Kharif,Andhra Pradesh,20.05,1007.3,56.1,0.63,1.141
+papaya,Summer,Karnataka,12.84,1585.0,238.5,1.43,39.287
+rice,Kharif,Tamil Nadu,3.33,603.1,95.3,1.35,3.634
+pigeonpeas,Rabi,Karnataka,9.24,514.3,63.0,1.03,1.021
+mungbean,Rabi,Punjab,16.64,450.8,57.5,0.61,1.232
+jute,Whole Year,Maharashtra,3.7,1546.5,129.6,0.79,3.271
+mothbeans,Whole Year,Tamil Nadu,24.56,555.5,47.7,0.54,0.887
+kidneybeans,Kharif,Maharashtra,13.1,736.8,73.3,0.58,1.453
+orange,Whole Year,Tamil Nadu,17.43,710.6,124.6,1.82,13.911
+watermelon,Kharif,Punjab,3.82,628.6,158.3,1.32,34.438
+pomegranate,Whole Year,Punjab,24.72,847.9,182.8,1.97,15.483
+blackgram,Summer,Andhra Pradesh,9.43,553.7,72.5,0.61,1.085
+lentil,Kharif,Maharashtra,17.74,532.6,76.8,0.17,1.12
+rice,Kharif,Kerala,15.22,863.1,131.9,2.54,4.094
+lentil,Summer,Andhra Pradesh,1.7,370.5,66.1,1.0,1.206
+blackgram,Whole Year,Karnataka,13.89,538.0,43.6,0.62,1.053
+pigeonpeas,Rabi,Uttar Pradesh,22.87,492.0,87.5,0.89,1.223
+kidneybeans,Kharif,Kerala,19.04,785.0,94.7,1.43,1.664
+mungbean,Kharif,Uttar Pradesh,2.6,476.7,52.7,0.92,1.177
+coffee,Whole Year,Gujarat,14.57,1933.7,175.5,1.7,1.248
+chickpea,Whole Year,Punjab,16.33,371.2,58.0,0.46,1.494
+jute,Summer,Punjab,16.66,1478.8,109.7,0.86,2.941
+papaya,Kharif,Tamil Nadu,19.78,1356.4,188.0,1.49,46.492
+chickpea,Rabi,Uttar Pradesh,8.13,447.5,129.2,1.03,1.508
+orange,Summer,Maharashtra,1.66,1288.6,112.4,1.1,13.058
+pomegranate,Rabi,Punjab,11.0,666.7,136.1,2.13,15.48
+mothbeans,Rabi,Maharashtra,16.62,442.3,48.4,0.63,0.797
+rice,Kharif,Uttar Pradesh,13.9,1030.2,130.8,2.29,4.821
+kidneybeans,Summer,Andhra Pradesh,8.83,1187.1,81.4,0.97,1.276
+orange,Kharif,Andhra Pradesh,14.6,1166.7,116.1,1.58,15.843
+muskmelon,Kharif,Maharashtra,16.57,355.9,118.3,1.18,22.673
+watermelon,Kharif,Punjab,4.65,471.3,109.4,0.75,28.694
+chickpea,Kharif,Kerala,13.64,683.2,53.9,0.84,1.254
+mothbeans,Whole Year,Karnataka,9.09,476.4,46.0,0.49,0.837
+watermelon,Summer,Tamil Nadu,19.85,454.7,131.6,1.07,23.704
+muskmelon,Rabi,Punjab,5.79,252.1,58.4,0.96,17.867
+rice,Summer,Maharashtra,25.0,979.5,155.4,1.76,4.292
+blackgram,Summer,Punjab,0.84,376.4,63.9,0.54,1.003
+pomegranate,Whole Year,Kerala,18.56,539.5,91.6,1.7,13.282
+watermelon,Kharif,Tamil Nadu,11.81,510.2,172.9,0.8,30.777
+kidneybeans,Summer,Karnataka,18.84,915.7,51.5,1.15,1.381
+mothbeans,Whole Year,Gujarat,16.37,318.6,43.6,0.62,0.824
+pigeonpeas,Whole Year,Tamil Nadu,9.26,1145.7,48.1,1.13,1.267
+pigeonpeas,Summer,Uttar Pradesh,1.69,939.5,58.7,1.34,1.317
+cotton,Summer,Maharashtra,10.75,817.6,78.6,2.79,1.768
+orange,Whole Year,Kerala,16.5,855.7,161.5,0.87,15.458
+chickpea,Summer,Gujarat,0.59,317.0,75.6,0.78,1.32
+coffee,Kharif,Gujarat,9.16,1220.3,122.5,1.82,1.152
+lentil,Rabi,Maharashtra,10.9,450.6,60.9,0.72,1.172
+jute,Rabi,Tamil Nadu,6.98,1483.2,82.5,1.11,2.66
+lentil,Rabi,Gujarat,19.17,392.3,55.0,0.49,1.12
+mungbean,Summer,Andhra Pradesh,1.09,498.0,34.9,0.75,0.895
+apple,Whole Year,Andhra Pradesh,18.52,718.0,201.5,2.71,20.061
+chickpea,Summer,Uttar Pradesh,1.95,385.2,87.4,0.92,1.607
+pomegranate,Rabi,Uttar Pradesh,9.39,720.6,161.1,2.39,14.212
+muskmelon,Kharif,Maharashtra,6.14,466.7,103.5,1.12,21.131
+banana,Summer,Tamil Nadu,2.63,1095.3,278.3,2.43,42.896
+orange,Summer,Maharashtra,3.67,1102.7,82.8,1.37,12.124
+pigeonpeas,Rabi,Gujarat,13.99,730.2,61.5,0.92,1.236
+apple,Kharif,Maharashtra,16.95,1115.7,196.7,2.58,18.805
+kidneybeans,Kharif,Maharashtra,8.38,640.4,79.8,0.75,1.348
+chickpea,Kharif,Tamil Nadu,7.75,511.0,49.5,0.92,1.475
+watermelon,Rabi,Gujarat,16.43,645.7,137.9,0.61,23.904
+muskmelon,Whole Year,Andhra Pradesh,1.19,438.2,65.7,1.11,21.459
+kidneybeans,Whole Year,Kerala,14.08,823.6,89.7,1.54,1.708
+coffee,Rabi,Tamil Nadu,22.69,817.2,107.3,0.1,0.906
+jute,Summer,Maharashtra,17.74,1323.5,121.3,0.39,2.31
+rice,Summer,Karnataka,22.48,649.9,138.4,1.71,3.813
+grapes,Whole Year,Gujarat,19.32,434.1,200.9,2.3,22.794
+kidneybeans,Whole Year,Maharashtra,17.28,1116.1,104.2,0.66,1.332
+coconut,Rabi,Tamil Nadu,3.88,1220.6,162.2,0.56,12.538
+mothbeans,Kharif,Karnataka,12.97,534.4,47.8,0.86,0.904
+pigeonpeas,Summer,Tamil Nadu,12.67,615.0,86.0,0.5,1.127
+mungbean,Whole Year,Tamil Nadu,17.77,419.6,54.1,0.9,1.171
+coffee,Whole Year,Maharashtra,17.66,1596.6,147.4,1.38,1.396
+banana,Whole Year,Punjab,19.52,1312.9,194.5,1.56,44.078
+lentil,Whole Year,Uttar Pradesh,23.41,501.7,17.3,0.56,1.059
+watermelon,Summer,Uttar Pradesh,24.8,496.1,143.2,1.4,28.411
+pomegranate,Kharif,Andhra Pradesh,7.0,500.2,107.9,0.84,10.446
+apple,Summer,Andhra Pradesh,21.34,1055.0,118.4,0.78,14.364
+watermelon,Summer,Maharashtra,9.53,542.5,139.0,0.89,22.392
+coconut,Summer,Maharashtra,20.84,1863.8,76.3,0.88,9.707
+coconut,Whole Year,Andhra Pradesh,16.24,1796.7,113.8,0.92,12.261
+grapes,Rabi,Maharashtra,11.15,760.8,147.4,3.96,21.681
+apple,Whole Year,Tamil Nadu,13.73,1429.7,126.7,1.62,13.87
+grapes,Whole Year,Maharashtra,10.28,1209.8,192.1,1.41,17.507
+maize,Whole Year,Andhra Pradesh,4.22,647.5,90.6,0.72,3.994
+maize,Whole Year,Andhra Pradesh,18.59,804.8,119.1,1.74,4.451
+jute,Whole Year,Karnataka,20.5,1561.0,88.7,1.54,3.034
+pigeonpeas,Summer,Tamil Nadu,20.39,678.3,62.6,0.91,1.055
+coconut,Whole Year,Karnataka,22.77,1974.7,140.0,0.1,11.43
+pigeonpeas,Rabi,Uttar Pradesh,6.74,809.1,67.9,1.09,1.407
+muskmelon,Kharif,Karnataka,24.45,494.0,132.0,0.41,21.151
+apple,Whole Year,Maharashtra,10.98,703.7,223.0,1.4,17.162
+mungbean,Kharif,Kerala,7.72,494.4,33.5,0.8,0.963
+watermelon,Summer,Gujarat,13.74,346.2,163.2,1.2,23.241
+pigeonpeas,Whole Year,Karnataka,16.05,602.3,108.8,1.09,1.394
+chickpea,Rabi,Gujarat,20.2,319.2,51.8,1.32,1.286
+banana,Summer,Kerala,8.82,1424.4,220.8,1.88,34.283
+mungbean,Summer,Andhra Pradesh,14.07,289.1,51.9,0.72,0.922
+mango,Summer,Karnataka,16.38,791.6,128.8,1.48,11.649
+orange,Kharif,Gujarat,4.09,957.1,150.9,0.69,14.189
+lentil,Rabi,Tamil Nadu,17.48,215.8,84.7,0.67,0.996
+coffee,Summer,Maharashtra,21.97,1524.5,154.7,1.29,1.115
+coffee,Kharif,Maharashtra,12.93,1639.4,99.2,2.1,1.169
+mungbean,Whole Year,Punjab,12.34,483.4,43.5,1.06,1.393
+grapes,Summer,Kerala,18.66,856.1,143.2,2.62,18.589
+coconut,Kharif,Gujarat,14.92,1218.8,109.7,0.95,12.072
+banana,Whole Year,Tamil Nadu,13.78,744.2,257.6,2.35,40.626
+pomegranate,Whole Year,Punjab,1.22,536.6,140.6,1.93,16.472
+coconut,Whole Year,Maharashtra,5.87,1314.9,143.5,0.66,12.96
+watermelon,Kharif,Uttar Pradesh,9.89,493.6,198.5,0.71,28.079
+cotton,Whole Year,Maharashtra,9.29,880.5,202.1,1.81,2.332
+coffee,Kharif,Karnataka,20.81,1508.9,75.6,0.87,1.079
+orange,Summer,Karnataka,21.9,965.7,178.3,1.2,15.842
+lentil,Whole Year,Maharashtra,16.46,464.6,42.9,0.46,1.174
+watermelon,Kharif,Punjab,5.03,490.0,129.0,1.44,30.688
+maize,Summer,Kerala,4.68,275.7,102.5,1.82,3.046
+maize,Kharif,Punjab,15.76,596.0,116.1,0.4,3.848
+blackgram,Whole Year,Tamil Nadu,7.53,580.8,46.1,0.26,0.984
+watermelon,Kharif,Tamil Nadu,21.02,615.9,185.3,1.18,32.014
+coffee,Whole Year,Uttar Pradesh,6.86,2026.3,108.9,1.46,1.236
+cotton,Summer,Andhra Pradesh,21.29,1146.5,94.7,2.35,1.676
+papaya,Summer,Uttar Pradesh,19.61,1270.7,119.7,2.8,37.93
+rice,Rabi,Karnataka,10.26,865.7,112.2,0.82,3.713
+blackgram,Kharif,Kerala,23.7,470.6,40.2,1.2,0.942
+muskmelon,Summer,Tamil Nadu,8.81,385.4,64.6,0.57,17.997
+mothbeans,Summer,Tamil Nadu,7.31,459.6,51.4,0.4,0.77
+kidneybeans,Kharif,Kerala,21.08,256.2,101.5,0.64,1.318
+chickpea,Rabi,Punjab,6.4,540.0,96.0,0.57,1.685
+rice,Summer,Punjab,6.96,1223.7,113.2,3.1,4.516
+mungbean,Rabi,Gujarat,24.07,351.6,33.4,1.15,0.892
+blackgram,Whole Year,Maharashtra,0.53,221.9,51.9,0.59,0.851
+banana,Whole Year,Andhra Pradesh,10.56,750.8,282.5,2.44,43.71
+cotton,Summer,Uttar Pradesh,24.46,632.0,108.8,2.54,2.122
+muskmelon,Whole Year,Kerala,23.43,295.9,76.2,0.96,18.236
+mungbean,Summer,Gujarat,16.33,401.7,69.4,0.78,1.063
+jute,Kharif,Tamil Nadu,10.62,1497.4,115.3,0.86,3.328
+chickpea,Whole Year,Punjab,11.5,444.6,81.6,0.92,1.981
+pomegranate,Whole Year,Uttar Pradesh,5.66,490.4,67.3,1.83,11.655
+mothbeans,Summer,Kerala,23.52,357.3,67.3,0.45,0.761
+blackgram,Kharif,Tamil Nadu,24.76,477.6,69.0,1.1,1.156
+mango,Rabi,Karnataka,23.32,1029.4,57.7,0.91,7.499
+banana,Summer,Karnataka,6.87,692.6,160.9,1.67,26.792
+rice,Summer,Maharashtra,23.69,1489.0,129.2,2.5,3.165
+lentil,Rabi,Punjab,18.27,481.8,46.0,0.22,1.217
+jute,Whole Year,Gujarat,9.23,1836.8,74.2,1.38,2.62
+muskmelon,Summer,Gujarat,20.11,476.8,107.0,1.3,19.96
+kidneybeans,Kharif,Tamil Nadu,19.36,523.7,100.3,1.01,1.577
+apple,Rabi,Kerala,14.8,994.4,153.3,1.81,15.569
+orange,Summer,Andhra Pradesh,13.25,1227.5,112.9,0.3,10.939
+mango,Whole Year,Uttar Pradesh,6.41,689.8,94.5,1.83,10.798
+banana,Rabi,Punjab,9.84,1338.3,220.7,2.46,45.407
+cotton,Rabi,Kerala,17.41,833.7,160.5,1.5,2.271
+mothbeans,Summer,Uttar Pradesh,14.51,457.6,47.0,0.58,0.808
+kidneybeans,Summer,Punjab,10.28,688.0,152.7,0.51,1.553
+rice,Kharif,Uttar Pradesh,21.33,636.5,146.6,1.96,4.403
+mungbean,Summer,Kerala,11.47,443.6,58.2,0.28,0.921
+banana,Summer,Andhra Pradesh,7.86,694.4,269.2,0.81,30.718
+coconut,Whole Year,Uttar Pradesh,24.35,1720.5,161.4,1.24,14.306
+watermelon,Summer,Kerala,14.56,652.6,110.8,0.81,23.059
+coffee,Rabi,Tamil Nadu,7.07,1601.1,150.5,1.77,1.426
+muskmelon,Rabi,Uttar Pradesh,6.16,237.3,105.7,0.57,17.819
+rice,Kharif,Gujarat,13.24,1129.7,49.4,1.47,3.39
+muskmelon,Kharif,Gujarat,9.43,510.1,143.1,1.24,23.408
+papaya,Rabi,Tamil Nadu,10.17,1389.1,145.9,2.31,47.354
+maize,Whole Year,Punjab,19.29,548.3,152.1,1.67,4.907
+watermelon,Whole Year,Gujarat,24.13,637.2,183.8,1.89,32.175
+apple,Whole Year,Karnataka,4.35,1534.9,103.5,2.06,14.509
+pigeonpeas,Rabi,Kerala,23.18,639.7,95.7,0.64,1.235
+blackgram,Kharif,Andhra Pradesh,3.09,634.5,62.5,0.69,1.138
+blackgram,Kharif,Gujarat,23.75,645.1,56.6,0.44,0.905
+blackgram,Whole Year,Uttar Pradesh,7.3,547.8,84.3,1.15,1.272
+muskmelon,Kharif,Andhra Pradesh,18.93,227.3,133.5,1.49,19.199
+papaya,Kharif,Gujarat,22.42,1597.9,152.1,1.13,39.575
+pomegranate,Summer,Maharashtra,21.82,496.4,141.1,1.63,12.075
+muskmelon,Whole Year,Tamil Nadu,23.5,536.1,59.7,1.58,20.685
+apple,Whole Year,Kerala,5.2,947.5,85.6,1.39,15.569
+papaya,Rabi,Uttar Pradesh,20.79,1578.2,204.5,2.45,46.427
+banana,Summer,Maharashtra,9.19,813.9,231.2,1.97,31.002
+apple,Kharif,Tamil Nadu,1.74,1098.1,132.6,1.56,17.449
+pomegranate,Summer,Uttar Pradesh,17.03,423.1,116.2,1.4,10.408
+lentil,Rabi,Karnataka,9.64,564.8,99.4,0.96,1.274
+grapes,Rabi,Maharashtra,10.84,563.2,137.2,2.3,20.265
+chickpea,Summer,Andhra Pradesh,18.22,431.3,61.9,0.84,1.457
+chickpea,Summer,Maharashtra,8.16,590.9,62.6,0.52,1.313
+chickpea,Summer,Karnataka,14.37,546.0,76.7,1.44,1.547
+watermelon,Kharif,Tamil Nadu,13.91,572.5,79.6,0.77,24.838
+pomegranate,Summer,Punjab,14.91,843.2,86.7,2.17,12.455
+coconut,Summer,Kerala,17.18,1975.9,120.0,0.76,10.958
+kidneybeans,Rabi,Tamil Nadu,20.78,903.7,57.0,0.61,1.436
+mango,Rabi,Tamil Nadu,16.57,696.7,153.3,1.98,11.53
+pigeonpeas,Summer,Punjab,24.12,707.1,72.2,1.27,1.34
+watermelon,Summer,Kerala,19.71,509.3,113.4,1.3,25.521
+blackgram,Summer,Kerala,8.04,412.6,61.6,1.21,0.968
+chickpea,Rabi,Andhra Pradesh,3.21,397.4,42.8,1.31,1.33
+apple,Rabi,Gujarat,5.35,868.2,195.1,1.95,16.975
+mungbean,Summer,Tamil Nadu,16.56,534.3,29.4,0.87,0.915
+muskmelon,Kharif,Karnataka,12.83,425.9,154.1,0.65,22.346
+lentil,Rabi,Kerala,7.43,810.4,71.1,0.98,0.995
+rice,Whole Year,Kerala,0.97,1119.1,145.9,2.05,4.699
+mungbean,Whole Year,Andhra Pradesh,2.05,605.1,38.4,1.01,1.029
+muskmelon,Whole Year,Karnataka,22.25,556.6,96.2,1.17,20.511
+maize,Summer,Maharashtra,0.95,627.5,95.5,1.94,3.291
+rice,Rabi,Maharashtra,14.45,618.2,150.2,0.91,3.725
+coconut,Summer,Kerala,24.02,1545.9,153.4,0.57,11.958
+pomegranate,Whole Year,Andhra Pradesh,3.09,293.6,184.5,1.78,13.461
+coffee,Kharif,Tamil Nadu,20.61,1331.0,151.2,1.48,1.368
+pigeonpeas,Whole Year,Punjab,23.34,597.5,117.2,1.96,1.728
+blackgram,Kharif,Punjab,4.97,536.8,29.4,1.22,1.12
+mango,Summer,Andhra Pradesh,18.78,768.1,45.4,2.0,8.039
+coffee,Summer,Maharashtra,17.9,1642.4,117.0,2.07,1.064
+lentil,Rabi,Maharashtra,21.93,685.4,20.7,1.14,0.922
+grapes,Rabi,Karnataka,22.5,828.5,148.0,2.82,21.669
+jute,Summer,Gujarat,20.16,1610.0,67.2,1.16,2.374
+orange,Rabi,Maharashtra,4.34,1291.4,55.5,1.09,11.041
+orange,Summer,Kerala,9.37,1024.7,172.4,0.94,14.561
+rice,Summer,Andhra Pradesh,21.85,1056.5,181.8,1.57,4.191
+rice,Whole Year,Uttar Pradesh,10.96,1064.8,115.0,1.38,4.423
+coffee,Whole Year,Karnataka,10.76,1999.1,114.7,1.95,1.239
+apple,Kharif,Uttar Pradesh,16.25,584.2,182.4,2.04,17.084
+jute,Summer,Kerala,18.3,1745.8,86.4,1.33,2.571
+cotton,Summer,Maharashtra,1.71,750.4,124.3,2.6,2.24
+mango,Summer,Maharashtra,0.63,928.0,151.7,2.13,11.142
+pomegranate,Summer,Karnataka,13.66,717.6,125.7,1.95,13.511
+banana,Rabi,Punjab,9.79,903.9,336.2,3.02,45.195
+coffee,Rabi,Maharashtra,23.74,2090.9,158.4,0.86,1.177
+cotton,Kharif,Uttar Pradesh,14.31,788.3,128.3,2.68,2.534
+papaya,Rabi,Gujarat,2.36,1480.2,151.2,1.68,37.27
+mango,Whole Year,Tamil Nadu,9.07,722.6,65.0,1.51,10.606
+maize,Kharif,Kerala,16.97,773.6,159.6,1.5,4.057
+orange,Whole Year,Maharashtra,6.53,1057.8,111.9,1.34,15.614
+kidneybeans,Kharif,Kerala,12.9,1081.8,82.0,0.88,1.417
+grapes,Rabi,Punjab,9.28,757.9,211.1,2.22,26.435
+cotton,Rabi,Punjab,8.92,960.4,173.8,2.43,2.536
+orange,Kharif,Punjab,18.11,1063.1,109.5,0.63,15.447
+coffee,Summer,Tamil Nadu,5.28,1406.6,117.5,1.25,1.181
+coconut,Rabi,Kerala,18.89,1536.0,134.6,0.65,12.211
+blackgram,Kharif,Punjab,9.4,763.3,49.7,0.79,1.13
+mothbeans,Whole Year,Tamil Nadu,13.67,496.8,48.9,0.64,0.948
+coconut,Summer,Uttar Pradesh,4.67,2260.7,163.6,0.89,11.559
+lentil,Whole Year,Tamil Nadu,13.86,658.5,46.1,0.58,1.193
+lentil,Rabi,Punjab,6.33,504.8,64.4,0.63,1.391
+muskmelon,Summer,Tamil Nadu,7.11,491.5,105.7,0.91,19.952
+chickpea,Whole Year,Gujarat,14.34,547.6,41.4,0.62,1.337
+papaya,Whole Year,Tamil Nadu,4.9,990.5,204.6,0.5,39.461
+apple,Rabi,Andhra Pradesh,4.35,549.3,141.3,3.31,16.274
+mango,Summer,Tamil Nadu,8.55,631.5,96.6,2.14,10.098
+apple,Summer,Uttar Pradesh,14.21,439.1,108.4,1.49,11.566
+coconut,Rabi,Punjab,7.36,1508.4,139.4,0.84,14.63
+cotton,Whole Year,Tamil Nadu,19.82,602.7,137.5,3.38,2.511
+coffee,Summer,Tamil Nadu,23.75,1181.8,215.3,1.32,1.175
+mothbeans,Summer,Gujarat,9.91,385.5,43.2,0.1,0.67
+grapes,Whole Year,Tamil Nadu,23.94,648.1,217.9,1.6,28.044
+mungbean,Summer,Tamil Nadu,14.42,476.8,78.1,0.85,1.245
+muskmelon,Kharif,Andhra Pradesh,4.89,422.5,117.2,1.35,24.512
+mungbean,Kharif,Andhra Pradesh,20.33,716.5,45.4,0.29,0.875
+banana,Kharif,Maharashtra,15.14,1063.1,220.6,1.93,39.681
+chickpea,Whole Year,Maharashtra,5.57,364.5,67.7,0.54,1.234
+rice,Kharif,Andhra Pradesh,2.71,1019.7,137.3,2.18,4.944
+papaya,Kharif,Kerala,0.9,1268.8,208.0,1.37,46.227
+maize,Summer,Andhra Pradesh,12.52,991.4,147.2,1.34,3.53
+cotton,Kharif,Karnataka,4.25,642.9,83.2,2.59,2.205
+coconut,Whole Year,Tamil Nadu,18.92,2355.2,128.4,0.43,10.522
+mungbean,Summer,Maharashtra,8.33,381.6,50.1,0.75,0.866
+mungbean,Rabi,Maharashtra,6.35,458.6,74.8,0.42,0.97
+muskmelon,Whole Year,Maharashtra,12.77,520.2,90.1,0.92,18.806
+mungbean,Summer,Gujarat,21.75,331.8,45.6,1.13,0.878
+banana,Kharif,Maharashtra,11.29,1024.4,342.2,2.98,42.271
+mungbean,Rabi,Kerala,7.39,459.5,70.8,1.0,1.282
+orange,Whole Year,Punjab,0.94,738.7,144.0,1.29,17.28
+mango,Whole Year,Kerala,17.54,1077.8,144.7,1.21,12.082
+lentil,Kharif,Maharashtra,12.78,296.8,36.6,0.51,0.805
+banana,Summer,Kerala,0.56,542.9,108.7,2.0,27.846
+apple,Rabi,Andhra Pradesh,9.53,880.0,142.3,2.99,16.821
+blackgram,Summer,Karnataka,10.06,700.0,43.7,1.19,0.869
+kidneybeans,Kharif,Tamil Nadu,23.01,716.4,85.0,0.85,1.711
+coffee,Summer,Gujarat,15.12,880.9,154.1,0.96,0.998
+pigeonpeas,Kharif,Karnataka,22.11,943.2,73.3,0.1,1.14
+pigeonpeas,Whole Year,Tamil Nadu,11.87,560.3,62.7,0.5,1.256
+pigeonpeas,Kharif,Karnataka,1.23,885.3,99.0,1.57,1.615
+pigeonpeas,Summer,Uttar Pradesh,11.49,1023.4,66.0,0.96,1.205
+rice,Kharif,Kerala,16.44,887.4,143.7,2.11,4.642
+mango,Whole Year,Andhra Pradesh,12.39,1295.7,86.5,1.45,9.253
+kidneybeans,Whole Year,Tamil Nadu,2.44,973.3,95.7,0.9,1.724
+coconut,Rabi,Tamil Nadu,22.57,1762.3,55.8,0.99,9.893
+coconut,Kharif,Punjab,9.44,2036.7,78.3,0.34,10.576
+maize,Rabi,Karnataka,10.13,361.5,75.8,1.12,2.974
+mothbeans,Rabi,Kerala,23.24,403.9,15.0,0.68,0.762
+muskmelon,Whole Year,Andhra Pradesh,12.22,347.5,173.8,0.55,22.035
+muskmelon,Rabi,Andhra Pradesh,17.05,281.8,160.4,1.28,22.16
+chickpea,Summer,Punjab,3.6,701.7,82.4,0.74,1.404
+blackgram,Whole Year,Karnataka,9.34,291.9,64.1,0.77,0.928
+grapes,Rabi,Andhra Pradesh,13.4,544.3,148.8,2.53,21.012
+pigeonpeas,Kharif,Punjab,15.2,1231.3,66.6,0.89,1.345
+jute,Rabi,Gujarat,12.27,1035.9,115.3,1.2,2.94
+pomegranate,Summer,Karnataka,20.37,729.3,85.2,2.61,10.889
+lentil,Rabi,Tamil Nadu,21.22,502.7,78.0,0.21,1.173
+watermelon,Summer,Andhra Pradesh,24.02,337.3,80.2,1.42,22.329
+mungbean,Rabi,Maharashtra,7.4,473.1,36.9,0.96,1.004
+orange,Kharif,Andhra Pradesh,1.13,743.3,144.9,1.3,14.943
+muskmelon,Kharif,Andhra Pradesh,23.63,258.2,77.2,0.97,19.954
+watermelon,Rabi,Punjab,11.56,735.8,182.6,0.71,24.146
+mungbean,Summer,Punjab,12.02,391.1,83.9,0.18,0.994
+mothbeans,Kharif,Karnataka,8.47,556.3,57.9,0.32,0.838
+banana,Rabi,Gujarat,3.55,1018.4,314.7,1.87,36.731
+orange,Rabi,Tamil Nadu,4.42,1028.3,64.1,2.16,14.508
+grapes,Whole Year,Maharashtra,10.96,488.0,191.9,1.39,21.794
+rice,Kharif,Gujarat,18.78,1340.9,132.3,1.93,3.502
+chickpea,Rabi,Gujarat,6.83,240.0,69.0,1.02,1.321
+pomegranate,Rabi,Maharashtra,12.73,563.1,77.2,1.89,9.48
+rice,Kharif,Kerala,15.83,1162.9,66.0,0.79,3.566
+pigeonpeas,Whole Year,Karnataka,3.8,612.4,72.1,0.66,1.298
+mothbeans,Whole Year,Tamil Nadu,4.47,180.0,22.3,0.93,0.649
+lentil,Rabi,Tamil Nadu,20.73,657.9,56.4,0.6,1.059
+muskmelon,Kharif,Uttar Pradesh,15.13,418.5,180.3,1.27,26.966
+lentil,Kharif,Uttar Pradesh,19.8,393.2,67.1,0.87,1.288
+mothbeans,Rabi,Punjab,12.04,500.3,68.8,0.3,0.962
+orange,Kharif,Maharashtra,17.77,1197.4,164.4,0.78,14.329
+banana,Whole Year,Maharashtra,11.03,2230.8,270.2,1.49,26.815
+jute,Rabi,Punjab,18.0,1675.3,107.9,0.84,3.424
+mango,Kharif,Uttar Pradesh,23.08,1100.7,138.3,1.72,12.56
+blackgram,Kharif,Tamil Nadu,8.18,674.4,80.0,0.33,0.977
+maize,Kharif,Punjab,3.01,910.8,91.0,1.19,3.609
+papaya,Whole Year,Karnataka,21.72,1119.5,140.2,1.45,40.534
+blackgram,Kharif,Uttar Pradesh,16.48,470.7,45.3,0.32,0.831
+muskmelon,Whole Year,Andhra Pradesh,0.83,507.6,51.0,0.89,16.878
+muskmelon,Summer,Kerala,14.23,395.2,158.0,1.28,22.253
+banana,Rabi,Gujarat,8.75,1326.1,277.1,1.04,36.211
+watermelon,Kharif,Maharashtra,12.01,615.6,118.2,1.59,25.735
+apple,Whole Year,Andhra Pradesh,15.78,1103.4,137.1,1.5,17.404
+cotton,Whole Year,Karnataka,13.93,519.8,157.2,1.93,2.391
+watermelon,Summer,Kerala,5.41,562.7,98.3,1.01,24.423
+mothbeans,Summer,Uttar Pradesh,19.53,409.1,31.4,0.21,0.693
+rice,Kharif,Maharashtra,24.58,1037.6,172.2,2.18,4.705
+cotton,Rabi,Tamil Nadu,13.06,716.8,132.4,1.49,2.367
+orange,Whole Year,Kerala,19.39,1079.1,180.5,1.02,18.148
+pomegranate,Summer,Kerala,24.97,695.1,172.3,1.75,13.105
+banana,Rabi,Karnataka,12.54,1476.9,163.8,1.9,32.856
+coffee,Whole Year,Punjab,0.82,1526.0,176.4,1.4,1.696
+mango,Kharif,Uttar Pradesh,16.9,1136.0,147.1,1.09,10.523
+banana,Summer,Uttar Pradesh,13.37,1462.9,200.8,0.62,27.678
+apple,Summer,Punjab,17.7,925.7,81.5,3.31,17.069
+orange,Whole Year,Karnataka,14.25,1117.4,85.4,1.16,15.575
+pigeonpeas,Kharif,Tamil Nadu,1.34,649.7,94.1,0.1,1.205
+grapes,Kharif,Punjab,17.37,884.3,100.9,4.51,21.021
+watermelon,Summer,Karnataka,19.41,480.7,114.0,1.19,24.244
+grapes,Kharif,Punjab,23.73,473.4,132.1,1.55,21.324
+grapes,Kharif,Andhra Pradesh,13.4,1015.6,59.0,3.03,17.798
+orange,Whole Year,Karnataka,13.55,1095.3,93.2,1.58,13.952
+apple,Rabi,Gujarat,21.99,878.2,130.2,1.98,16.257
+banana,Kharif,Gujarat,15.71,1388.9,288.5,1.35,35.663
+banana,Kharif,Tamil Nadu,2.52,716.5,188.1,2.4,35.315
+apple,Rabi,Gujarat,24.17,615.5,54.8,2.06,11.0
+mungbean,Whole Year,Maharashtra,16.26,475.5,41.1,0.92,1.055
+watermelon,Whole Year,Punjab,14.96,317.9,123.3,0.67,24.233
+kidneybeans,Whole Year,Gujarat,5.7,1109.5,89.1,0.98,1.439
+muskmelon,Summer,Kerala,14.47,420.0,54.5,0.47,15.039
+orange,Kharif,Karnataka,6.63,1325.4,86.9,1.56,13.374
+jute,Rabi,Maharashtra,3.87,1264.1,96.2,0.95,2.618
+coconut,Whole Year,Tamil Nadu,14.56,1528.0,91.1,0.51,12.299
+jute,Summer,Tamil Nadu,24.08,1285.7,113.1,0.16,2.563
+apple,Rabi,Punjab,17.83,871.4,231.1,3.33,20.587
+papaya,Summer,Tamil Nadu,7.24,1164.6,135.9,1.69,37.36
+orange,Whole Year,Gujarat,3.32,1069.7,88.4,1.11,14.476
+mungbean,Rabi,Maharashtra,13.28,417.4,47.2,0.76,0.918
+apple,Rabi,Uttar Pradesh,16.5,847.2,206.8,2.41,17.638
+rice,Summer,Uttar Pradesh,16.53,874.0,81.4,2.04,3.627
+chickpea,Summer,Punjab,17.22,904.7,52.1,0.25,0.894
+mothbeans,Kharif,Andhra Pradesh,20.34,554.3,55.0,0.56,0.857
+pigeonpeas,Whole Year,Punjab,18.25,934.4,55.8,1.03,1.573
+banana,Rabi,Punjab,8.97,1362.0,259.7,2.08,44.676
+cotton,Kharif,Uttar Pradesh,10.1,578.6,156.2,2.34,2.451
+grapes,Whole Year,Punjab,23.6,533.3,181.9,4.94,26.662
+jute,Kharif,Karnataka,0.75,2108.6,70.9,1.31,2.395
+blackgram,Summer,Karnataka,18.71,518.5,29.1,1.23,0.787
+muskmelon,Rabi,Gujarat,16.7,341.4,59.9,1.89,17.341
+coffee,Summer,Maharashtra,14.49,1961.1,157.7,1.86,1.097
+rice,Kharif,Punjab,22.42,1127.9,84.4,3.07,4.213
+rice,Summer,Punjab,11.71,742.3,92.1,1.54,3.597
+banana,Kharif,Karnataka,1.68,931.9,211.7,2.69,37.891
+grapes,Rabi,Karnataka,2.36,462.7,243.6,3.08,23.059
+pigeonpeas,Summer,Maharashtra,24.18,661.8,79.7,0.99,1.264
+cotton,Summer,Punjab,10.4,626.0,165.1,2.11,2.72
+mungbean,Whole Year,Maharashtra,3.95,515.9,83.7,0.4,1.247
+rice,Kharif,Tamil Nadu,5.05,557.9,155.5,1.15,4.089
+watermelon,Whole Year,Karnataka,10.91,513.1,79.2,1.04,28.657
+banana,Whole Year,Tamil Nadu,8.02,1187.2,249.4,1.71,44.604
+coconut,Rabi,Andhra Pradesh,20.42,1638.8,77.9,1.0,11.713
+apple,Rabi,Punjab,2.61,1173.3,129.6,3.46,18.543
+mango,Kharif,Karnataka,9.6,730.1,63.4,2.46,9.814
+coffee,Summer,Uttar Pradesh,7.81,1537.4,173.2,1.77,1.272
+muskmelon,Summer,Andhra Pradesh,1.09,354.4,16.6,1.34,15.915
+papaya,Rabi,Punjab,16.26,1225.3,205.0,1.96,49.943
+grapes,Rabi,Kerala,3.76,594.3,185.4,1.36,22.337
+kidneybeans,Summer,Uttar Pradesh,18.86,774.9,80.5,1.56,1.534
+watermelon,Rabi,Tamil Nadu,18.55,605.6,100.2,0.94,25.09
+mothbeans,Summer,Karnataka,2.58,527.7,22.8,0.43,0.593
+mungbean,Rabi,Kerala,3.14,837.7,47.3,0.68,0.817
+jute,Kharif,Kerala,16.69,516.9,98.5,0.94,2.49
+pomegranate,Summer,Karnataka,5.8,701.6,42.9,0.86,9.623
+pigeonpeas,Kharif,Andhra Pradesh,15.4,798.5,60.0,1.47,1.422
+banana,Rabi,Tamil Nadu,15.38,1089.6,336.1,1.27,38.37
+pomegranate,Summer,Punjab,11.3,769.0,152.0,1.47,14.922
+maize,Summer,Tamil Nadu,24.19,592.9,125.7,1.39,3.671
+chickpea,Whole Year,Uttar Pradesh,22.85,458.6,31.7,0.89,1.392
+pigeonpeas,Whole Year,Gujarat,12.66,1178.2,72.3,1.47,1.312
+mungbean,Summer,Gujarat,21.31,478.8,33.1,0.99,0.943
+mungbean,Summer,Gujarat,15.07,743.2,65.2,0.86,0.833
+grapes,Summer,Gujarat,10.05,689.3,199.8,2.51,24.121
+pigeonpeas,Summer,Maharashtra,4.38,1105.5,109.3,1.38,1.318
+coffee,Summer,Punjab,4.25,1548.8,99.5,1.31,1.133
+pomegranate,Whole Year,Karnataka,0.51,682.4,95.4,1.77,14.104
+mango,Kharif,Uttar Pradesh,9.26,1114.8,58.7,1.79,10.448
+banana,Whole Year,Punjab,3.5,1274.2,293.1,2.5,56.187
+mango,Summer,Andhra Pradesh,1.46,824.1,137.2,1.48,11.262
+lentil,Summer,Gujarat,13.83,414.3,64.9,0.51,1.094
+coffee,Whole Year,Tamil Nadu,5.45,891.5,129.8,3.22,1.331
+banana,Kharif,Andhra Pradesh,19.8,1418.3,141.5,2.96,35.456
+muskmelon,Whole Year,Punjab,8.51,324.5,53.7,1.22,19.078
+mango,Whole Year,Gujarat,5.51,1030.3,131.3,1.83,13.853
+cotton,Whole Year,Uttar Pradesh,1.32,867.4,137.4,3.84,2.444
+apple,Rabi,Karnataka,5.52,991.9,162.8,2.29,18.057
+mungbean,Whole Year,Karnataka,22.63,289.6,68.9,0.45,1.001
+mungbean,Kharif,Tamil Nadu,20.56,278.2,53.5,0.93,1.022
+grapes,Whole Year,Maharashtra,12.42,817.8,146.8,1.0,20.223
+lentil,Kharif,Karnataka,8.72,760.3,44.9,0.72,0.877
+orange,Kharif,Andhra Pradesh,9.65,1791.8,102.2,1.08,11.831
+rice,Summer,Tamil Nadu,24.62,664.7,138.3,0.61,3.672
+coffee,Whole Year,Tamil Nadu,3.58,1722.4,119.8,2.45,1.431
+chickpea,Whole Year,Andhra Pradesh,23.99,740.9,49.3,1.45,1.501
+jute,Rabi,Karnataka,9.55,1426.9,126.4,1.32,2.988
+coffee,Summer,Punjab,9.65,1710.0,56.6,2.23,1.165
+papaya,Kharif,Uttar Pradesh,4.35,1431.6,118.0,1.95,38.807
+coconut,Rabi,Uttar Pradesh,12.97,1420.8,129.8,0.62,13.759
+mothbeans,Summer,Andhra Pradesh,7.0,525.3,52.8,0.69,0.853
+lentil,Kharif,Gujarat,5.76,470.9,56.4,0.84,1.245
+banana,Summer,Andhra Pradesh,18.91,797.7,267.9,0.69,31.745
+grapes,Whole Year,Andhra Pradesh,13.31,832.1,186.9,1.1,22.335
+chickpea,Rabi,Uttar Pradesh,16.09,592.8,73.6,1.09,1.558
+papaya,Summer,Tamil Nadu,17.41,1201.5,108.6,1.13,35.0
+kidneybeans,Rabi,Kerala,24.31,794.4,48.7,0.86,1.361
+blackgram,Rabi,Andhra Pradesh,23.15,523.7,47.9,0.41,0.907
+apple,Summer,Andhra Pradesh,8.13,941.4,129.4,0.84,14.481
+kidneybeans,Summer,Punjab,18.09,1089.9,80.2,0.64,1.385
+maize,Whole Year,Punjab,20.33,821.4,126.4,1.23,4.201
+apple,Summer,Uttar Pradesh,3.03,1053.6,146.3,0.71,14.398
+blackgram,Kharif,Kerala,3.92,278.1,76.1,0.92,0.944
+mothbeans,Whole Year,Kerala,16.47,491.4,38.4,0.77,0.799
+coconut,Rabi,Maharashtra,7.79,2065.5,194.1,0.87,11.419
+jute,Summer,Gujarat,13.79,913.9,78.7,1.5,2.132
+coffee,Kharif,Tamil Nadu,4.51,1307.8,133.0,1.94,1.48
+chickpea,Rabi,Karnataka,22.05,718.6,54.3,0.48,1.164
+mango,Kharif,Maharashtra,17.19,1522.7,56.5,1.47,7.76
+blackgram,Summer,Maharashtra,3.88,496.7,43.5,0.87,0.891
+watermelon,Rabi,Uttar Pradesh,12.16,586.1,110.3,1.97,29.79
+apple,Kharif,Maharashtra,12.45,1142.3,176.6,2.66,17.502
+rice,Summer,Maharashtra,13.71,584.8,155.1,1.64,3.694
+jute,Whole Year,Gujarat,4.09,1482.9,117.4,0.93,2.985
+mango,Kharif,Uttar Pradesh,2.68,670.0,108.5,1.45,9.655
+mungbean,Rabi,Andhra Pradesh,5.71,443.6,52.3,1.09,1.147
+mothbeans,Rabi,Maharashtra,5.87,486.8,78.2,0.44,0.755
+mango,Whole Year,Tamil Nadu,23.06,1047.1,132.2,1.45,12.417
+lentil,Summer,Gujarat,10.82,604.5,82.7,0.97,1.129
+blackgram,Rabi,Punjab,6.82,445.8,52.9,0.61,1.025
+rice,Summer,Punjab,14.27,719.7,130.0,2.4,4.515
+mungbean,Rabi,Kerala,18.08,590.5,77.7,0.92,1.049
+pigeonpeas,Summer,Andhra Pradesh,2.05,1194.3,68.7,1.13,1.164
+maize,Summer,Maharashtra,19.65,881.8,61.4,1.26,2.95
+coffee,Kharif,Punjab,8.77,895.1,160.0,2.08,1.361
+mango,Whole Year,Tamil Nadu,23.3,716.9,78.8,1.6,11.341
+watermelon,Summer,Punjab,22.26,607.5,129.7,0.97,28.695
+coconut,Kharif,Gujarat,2.13,903.2,94.3,0.94,10.911
+mango,Rabi,Andhra Pradesh,5.97,731.7,51.4,0.95,8.257
+lentil,Rabi,Punjab,3.79,630.3,87.7,0.82,1.48
+apple,Summer,Punjab,11.24,540.4,108.3,2.48,13.998
+pigeonpeas,Kharif,Gujarat,12.73,847.7,91.1,1.11,1.412
+pigeonpeas,Rabi,Kerala,16.81,923.0,53.2,0.25,1.089
+maize,Rabi,Andhra Pradesh,13.95,583.9,77.4,1.48,3.893
+banana,Summer,Punjab,1.15,674.7,159.2,0.24,29.384
+chickpea,Kharif,Kerala,8.99,537.6,34.7,0.83,1.451
+blackgram,Summer,Kerala,14.72,739.8,53.8,0.31,0.745
+banana,Rabi,Maharashtra,22.27,1262.2,203.8,2.54,37.031
+papaya,Kharif,Uttar Pradesh,15.3,1159.5,131.2,1.03,38.135
+muskmelon,Rabi,Gujarat,0.95,209.5,115.3,0.58,16.539
+rice,Summer,Uttar Pradesh,20.8,914.3,101.8,1.25,3.576
+coffee,Kharif,Karnataka,17.17,2421.6,146.2,1.03,1.021
+pigeonpeas,Kharif,Kerala,2.39,565.0,57.6,1.36,1.279
+apple,Kharif,Gujarat,6.26,979.3,173.4,1.26,15.447
+kidneybeans,Whole Year,Uttar Pradesh,6.75,844.5,91.3,1.33,1.934
+grapes,Whole Year,Tamil Nadu,20.52,698.3,143.7,2.42,28.623
+mungbean,Kharif,Gujarat,17.24,627.5,67.5,1.01,1.132
+banana,Summer,Karnataka,1.83,1284.9,231.7,2.63,35.087
+muskmelon,Kharif,Uttar Pradesh,14.83,482.8,78.2,0.92,19.077
+pomegranate,Whole Year,Andhra Pradesh,1.07,737.4,112.9,1.27,13.716
+mothbeans,Rabi,Uttar Pradesh,0.94,370.8,50.7,0.29,0.789
+maize,Summer,Maharashtra,15.61,779.8,70.9,1.16,3.171
+muskmelon,Summer,Maharashtra,15.85,361.4,199.0,0.94,21.027
+rice,Kharif,Gujarat,22.99,1156.8,107.1,1.77,3.738
+coconut,Summer,Gujarat,1.38,594.9,183.6,0.58,9.5
+pomegranate,Summer,Karnataka,22.43,719.4,72.6,0.64,9.939
+pigeonpeas,Summer,Karnataka,10.2,854.3,31.4,1.28,1.082
+cotton,Summer,Uttar Pradesh,6.65,535.0,137.9,2.12,2.132
+mungbean,Rabi,Kerala,14.54,532.9,77.8,0.82,1.23
+mango,Rabi,Karnataka,11.13,716.7,105.9,2.13,10.971
+jute,Whole Year,Kerala,6.91,1455.5,93.5,1.41,2.824
+apple,Kharif,Uttar Pradesh,6.7,657.1,168.2,1.57,15.626
+lentil,Whole Year,Maharashtra,17.55,525.7,57.0,1.19,1.298
+coffee,Whole Year,Punjab,15.61,1769.6,127.8,0.8,1.357
+coffee,Kharif,Andhra Pradesh,13.96,1314.3,154.7,1.32,1.295
+lentil,Rabi,Punjab,2.01,446.3,84.7,1.14,1.416
+orange,Summer,Punjab,12.27,960.2,88.8,1.03,13.309
+rice,Kharif,Tamil Nadu,12.98,1254.9,149.3,1.61,4.24
+mango,Kharif,Gujarat,17.4,841.2,105.3,1.81,11.224
+coffee,Kharif,Karnataka,4.43,1456.6,155.8,2.31,1.315
+maize,Rabi,Punjab,13.55,624.9,95.8,0.71,3.785
+grapes,Kharif,Kerala,23.03,635.9,234.2,1.69,24.543
+watermelon,Rabi,Gujarat,20.33,605.2,128.6,1.05,26.708
+pomegranate,Summer,Kerala,8.45,527.7,160.0,1.31,11.598
+jute,Rabi,Uttar Pradesh,17.1,1404.2,118.9,1.05,3.025
+lentil,Kharif,Kerala,10.67,470.1,35.2,0.91,1.12
+cotton,Summer,Punjab,3.9,577.5,99.0,1.99,2.302
+mothbeans,Whole Year,Karnataka,20.15,228.0,21.8,0.49,0.629
+mango,Whole Year,Punjab,19.13,1131.2,148.7,0.51,11.219
+blackgram,Whole Year,Gujarat,19.31,382.3,82.8,0.81,1.065
+pomegranate,Summer,Tamil Nadu,7.9,609.2,67.7,1.18,11.459
+jute,Summer,Karnataka,22.74,1133.9,121.0,0.52,2.289
+blackgram,Kharif,Maharashtra,15.38,488.0,43.9,0.34,0.868
+pigeonpeas,Kharif,Uttar Pradesh,2.27,1043.5,65.9,1.31,1.266
+mungbean,Summer,Andhra Pradesh,19.76,547.3,56.1,1.02,0.981
+pigeonpeas,Summer,Kerala,7.0,543.3,61.5,0.96,1.111
+pomegranate,Kharif,Andhra Pradesh,7.07,649.6,119.6,1.88,14.987
+coffee,Summer,Punjab,17.69,884.4,117.3,0.29,1.042
+pomegranate,Rabi,Gujarat,4.91,942.8,76.6,0.97,9.732
+rice,Kharif,Kerala,23.75,1233.3,170.8,1.8,4.72
+papaya,Rabi,Uttar Pradesh,20.86,1077.9,145.9,1.06,36.422
+papaya,Kharif,Kerala,21.9,767.7,110.5,1.16,34.559
+maize,Whole Year,Andhra Pradesh,12.01,892.2,109.4,1.0,3.873
+chickpea,Whole Year,Karnataka,3.99,453.4,83.0,0.98,1.785
+blackgram,Summer,Andhra Pradesh,17.1,693.0,62.7,1.53,0.997
+apple,Rabi,Andhra Pradesh,7.75,975.2,129.1,2.32,17.426
+rice,Kharif,Karnataka,1.35,872.4,78.4,2.85,3.935
+coconut,Kharif,Andhra Pradesh,19.54,1613.9,115.8,0.58,11.951
+mothbeans,Whole Year,Andhra Pradesh,11.85,565.4,39.5,0.69,0.838
+mango,Summer,Gujarat,19.85,1032.2,85.0,1.33,8.937
+chickpea,Rabi,Maharashtra,10.91,487.1,52.5,0.81,1.369
+pigeonpeas,Summer,Punjab,16.3,1082.2,96.6,1.41,1.366
+coffee,Whole Year,Andhra Pradesh,17.31,941.8,51.1,1.64,1.023
+banana,Summer,Punjab,11.02,1245.7,337.2,2.26,42.42
+banana,Rabi,Kerala,4.16,767.4,247.2,1.3,34.942
+grapes,Kharif,Karnataka,11.89,318.9,182.1,3.9,20.473
+maize,Kharif,Tamil Nadu,4.8,764.0,67.3,1.35,3.762
+rice,Kharif,Punjab,14.2,1194.7,158.5,1.14,4.325
+maize,Kharif,Kerala,15.07,818.1,119.1,1.79,4.08
+mango,Rabi,Maharashtra,6.11,775.5,105.6,0.69,9.175
+rice,Summer,Uttar Pradesh,2.26,396.4,108.2,1.69,3.432
+chickpea,Whole Year,Gujarat,3.06,657.4,50.9,0.78,1.334
+orange,Summer,Maharashtra,15.47,1187.2,114.4,1.35,13.349
+pomegranate,Kharif,Uttar Pradesh,8.58,1037.8,160.4,1.86,13.097
+muskmelon,Summer,Maharashtra,16.06,223.2,126.3,1.6,18.723
+lentil,Summer,Uttar Pradesh,1.84,516.0,57.2,0.81,1.179
+chickpea,Summer,Punjab,22.45,472.7,63.1,1.17,1.625
+mungbean,Kharif,Karnataka,10.08,486.2,50.8,0.31,1.068
+mungbean,Rabi,Punjab,1.76,344.3,39.8,1.23,1.043
+rice,Summer,Kerala,6.91,1208.0,166.4,0.88,4.066
+banana,Rabi,Tamil Nadu,3.09,1516.2,274.3,0.98,35.173
+lentil,Whole Year,Kerala,9.75,391.0,41.8,1.13,1.212
+maize,Rabi,Punjab,24.07,567.3,115.4,1.54,4.441
+mungbean,Whole Year,Punjab,8.15,508.0,27.3,0.15,1.017
+blackgram,Summer,Andhra Pradesh,20.33,742.1,63.8,1.34,0.977
+rice,Whole Year,Uttar Pradesh,23.33,644.7,167.3,0.26,3.92
+chickpea,Kharif,Punjab,16.5,759.1,86.5,0.68,1.485
+pomegranate,Rabi,Andhra Pradesh,23.02,703.2,47.2,1.55,11.39
+orange,Summer,Tamil Nadu,10.03,1571.4,120.2,1.63,12.169
+pomegranate,Rabi,Gujarat,12.12,663.4,73.3,1.18,11.489
+orange,Whole Year,Karnataka,5.65,1042.8,155.8,1.54,18.193
+papaya,Kharif,Gujarat,24.27,1134.9,128.2,1.03,38.422
+coffee,Kharif,Gujarat,24.1,1288.5,151.4,1.56,1.284
+banana,Summer,Gujarat,15.27,1303.0,282.2,2.11,38.193
+mothbeans,Rabi,Karnataka,7.34,503.1,60.6,0.69,0.854
+orange,Kharif,Maharashtra,7.17,1099.7,115.6,0.79,13.075
+coffee,Kharif,Karnataka,6.87,1498.9,220.5,2.61,1.393
+mothbeans,Summer,Punjab,21.25,282.2,28.8,0.55,0.7
+cotton,Whole Year,Punjab,1.5,706.3,94.1,1.27,2.249
+lentil,Rabi,Kerala,16.36,255.5,58.9,0.39,1.029
+blackgram,Summer,Kerala,24.39,418.7,56.3,0.95,0.943
+coconut,Whole Year,Uttar Pradesh,11.05,1707.8,102.5,0.9,13.598
+apple,Summer,Andhra Pradesh,20.75,1172.1,202.8,2.07,16.669
+rice,Summer,Gujarat,13.5,632.9,149.2,1.67,3.463
+cotton,Summer,Karnataka,24.13,878.9,33.4,2.06,1.727
+pigeonpeas,Summer,Kerala,22.22,1012.1,34.0,1.13,1.009
+maize,Rabi,Punjab,10.76,552.9,75.9,1.95,3.759
+kidneybeans,Summer,Gujarat,2.5,704.5,72.9,0.56,1.25
+jute,Kharif,Tamil Nadu,22.51,1590.0,79.1,0.95,3.198
+coffee,Rabi,Tamil Nadu,21.86,1195.7,88.7,2.19,1.115
+pigeonpeas,Summer,Tamil Nadu,18.95,1000.1,80.9,0.87,1.298
+mango,Kharif,Maharashtra,24.97,767.8,85.7,0.93,9.043
+apple,Summer,Gujarat,17.11,873.0,173.2,2.41,15.556
+mango,Summer,Punjab,11.1,1234.3,75.3,1.12,8.378
+kidneybeans,Whole Year,Punjab,20.09,1083.0,111.6,1.84,1.92
+cotton,Summer,Andhra Pradesh,3.12,821.9,145.0,2.95,2.166
+rice,Rabi,Gujarat,22.57,787.7,176.4,3.09,4.283
+apple,Rabi,Maharashtra,9.18,1167.2,61.5,1.71,11.626
+coconut,Rabi,Andhra Pradesh,24.38,1365.2,101.5,1.24,12.749
+cotton,Rabi,Karnataka,4.68,972.3,170.0,1.63,2.089
+mungbean,Kharif,Karnataka,3.52,415.3,77.9,0.69,1.137
+mungbean,Rabi,Punjab,6.14,501.1,73.1,0.63,1.263
+banana,Whole Year,Andhra Pradesh,7.0,1466.4,182.4,2.0,38.808
+banana,Summer,Kerala,14.92,1221.9,228.1,0.59,31.951
+apple,Kharif,Maharashtra,20.21,1281.6,89.2,2.01,14.368
+mungbean,Whole Year,Uttar Pradesh,23.06,591.7,59.5,0.71,1.082
+mango,Whole Year,Andhra Pradesh,10.24,807.1,101.1,1.59,12.151
+maize,Summer,Tamil Nadu,16.69,456.0,112.8,0.54,3.003
+mango,Kharif,Karnataka,2.9,462.5,168.2,1.38,10.35
+cotton,Rabi,Tamil Nadu,4.48,707.3,137.4,0.77,2.247
+mango,Summer,Kerala,8.15,1154.9,80.8,2.34,9.156
+lentil,Whole Year,Karnataka,13.32,488.3,15.0,0.65,0.938
+blackgram,Rabi,Punjab,6.58,517.2,38.4,0.62,1.091
+chickpea,Kharif,Tamil Nadu,24.85,653.9,94.3,1.42,1.742
+muskmelon,Rabi,Tamil Nadu,18.63,402.8,130.5,1.05,23.618
+blackgram,Whole Year,Kerala,11.85,802.7,85.9,0.8,1.049
+grapes,Rabi,Tamil Nadu,6.38,420.0,199.4,3.09,24.012
+lentil,Whole Year,Maharashtra,12.45,452.0,72.1,0.72,1.282
+maize,Rabi,Uttar Pradesh,3.85,561.4,94.7,1.18,3.316
+maize,Rabi,Maharashtra,8.33,896.3,81.7,1.12,3.368
+lentil,Kharif,Andhra Pradesh,10.48,616.0,81.1,0.97,1.313
+chickpea,Summer,Tamil Nadu,21.64,631.3,56.1,1.35,1.308
+chickpea,Kharif,Maharashtra,9.35,595.6,80.3,1.72,1.526
+pigeonpeas,Whole Year,Uttar Pradesh,21.97,586.2,67.5,1.1,1.223
+grapes,Whole Year,Kerala,19.5,587.9,167.2,2.6,25.154
+pigeonpeas,Kharif,Punjab,10.39,551.9,58.2,1.16,1.362
+muskmelon,Kharif,Punjab,0.84,476.3,62.0,1.27,19.983
+coffee,Whole Year,Andhra Pradesh,21.57,1667.6,96.3,1.83,1.267
+jute,Whole Year,Gujarat,15.39,1629.6,83.8,0.89,3.032
+mothbeans,Summer,Tamil Nadu,6.49,674.2,47.5,0.67,0.728
+coconut,Kharif,Tamil Nadu,5.29,1038.8,130.1,1.2,12.53
+coffee,Summer,Karnataka,24.19,1372.8,114.0,1.39,1.08
+rice,Rabi,Uttar Pradesh,13.21,1003.0,175.2,2.96,5.292
+cotton,Whole Year,Karnataka,22.12,591.0,140.8,2.89,2.663
+banana,Whole Year,Karnataka,20.42,1578.3,303.4,1.98,38.893
+orange,Whole Year,Tamil Nadu,2.1,1117.5,138.7,0.66,15.526
+coffee,Summer,Karnataka,11.74,1430.9,101.8,1.63,1.114
+banana,Summer,Uttar Pradesh,4.62,1340.3,185.1,0.84,28.347
+pigeonpeas,Rabi,Kerala,17.15,1203.8,41.0,0.99,1.099
+kidneybeans,Whole Year,Kerala,14.53,787.8,95.9,1.59,1.811
+jute,Summer,Andhra Pradesh,13.06,972.9,81.8,0.68,2.357
+jute,Kharif,Andhra Pradesh,23.7,898.5,98.7,0.58,2.462
+mothbeans,Summer,Gujarat,16.45,755.9,32.6,0.84,0.503
+chickpea,Whole Year,Punjab,2.32,553.4,66.1,0.8,1.832
+cotton,Whole Year,Maharashtra,13.73,440.4,108.6,2.45,2.14
+pomegranate,Rabi,Maharashtra,7.21,690.7,84.9,1.67,11.608
+watermelon,Whole Year,Kerala,17.41,472.5,99.9,1.38,23.285
+mango,Rabi,Tamil Nadu,18.87,845.3,136.1,1.27,11.524
+apple,Kharif,Tamil Nadu,10.89,1024.3,122.3,1.78,16.041
+papaya,Kharif,Kerala,19.05,1453.5,102.9,2.03,42.041
+mango,Kharif,Karnataka,4.25,1391.6,91.0,0.95,7.834
+rice,Rabi,Andhra Pradesh,3.54,730.4,101.6,1.6,4.059
+mothbeans,Whole Year,Karnataka,18.55,452.8,51.1,0.56,0.958
+mango,Rabi,Uttar Pradesh,9.4,923.7,31.9,1.34,8.588
+blackgram,Summer,Uttar Pradesh,12.02,299.5,57.4,0.72,0.778
+pomegranate,Rabi,Tamil Nadu,21.57,848.6,99.1,0.37,11.564
+cotton,Kharif,Gujarat,9.15,632.0,188.4,2.85,2.824
+mango,Kharif,Karnataka,1.85,499.2,90.5,1.38,9.821
+pigeonpeas,Kharif,Punjab,19.39,1096.0,67.2,1.42,1.283
+mungbean,Kharif,Tamil Nadu,6.43,598.2,66.1,1.05,1.165
+apple,Kharif,Maharashtra,21.25,1423.5,173.3,2.34,16.714
+watermelon,Rabi,Maharashtra,16.49,532.3,91.8,1.13,22.764
+muskmelon,Summer,Uttar Pradesh,5.5,237.1,172.8,0.49,16.871
+watermelon,Whole Year,Andhra Pradesh,11.32,581.0,120.5,0.87,26.386
+mungbean,Summer,Punjab,15.03,549.6,15.0,0.45,0.831
+watermelon,Summer,Kerala,2.17,398.3,167.0,1.39,27.041
+mango,Rabi,Gujarat,8.67,870.8,24.2,0.68,7.472
+blackgram,Summer,Punjab,3.26,379.0,58.6,1.3,1.025
+blackgram,Summer,Uttar Pradesh,7.21,561.3,44.1,1.0,0.884
+watermelon,Kharif,Kerala,3.63,520.5,65.9,0.79,24.582
+coffee,Summer,Tamil Nadu,2.75,1538.7,76.5,1.66,1.117
+jute,Whole Year,Kerala,21.51,1371.7,110.3,0.93,3.12
+orange,Kharif,Gujarat,8.96,746.9,143.6,1.62,14.618
+lentil,Rabi,Punjab,24.47,406.2,69.5,0.44,1.262
+banana,Kharif,Kerala,12.43,1176.6,203.9,1.17,35.476
+cotton,Rabi,Gujarat,18.33,889.5,124.9,0.55,1.781
+banana,Kharif,Maharashtra,9.07,943.0,276.2,2.73,40.346
+grapes,Whole Year,Andhra Pradesh,14.29,878.9,132.8,3.49,22.716
+apple,Kharif,Karnataka,19.42,781.2,149.5,2.17,16.873
+mothbeans,Whole Year,Uttar Pradesh,17.7,439.2,31.1,0.83,0.876
+chickpea,Rabi,Karnataka,0.63,304.5,44.3,1.23,1.206
+lentil,Whole Year,Maharashtra,10.41,412.9,44.3,0.42,1.101
+coffee,Whole Year,Gujarat,7.08,2161.6,151.6,1.13,1.25
+banana,Kharif,Punjab,6.94,1346.3,176.6,2.49,40.211
+jute,Whole Year,Maharashtra,10.05,1345.5,127.8,0.98,3.36
+lentil,Summer,Karnataka,13.25,574.5,74.3,0.82,1.032
+kidneybeans,Kharif,Gujarat,9.11,1000.9,103.0,0.75,1.398
+chickpea,Kharif,Andhra Pradesh,24.59,407.8,49.5,0.59,1.39
+watermelon,Kharif,Kerala,11.61,629.7,94.1,0.69,25.141
+maize,Whole Year,Karnataka,24.13,399.0,73.2,0.79,2.707
+banana,Summer,Tamil Nadu,10.9,1707.9,220.8,1.88,32.453
+grapes,Whole Year,Maharashtra,4.24,727.7,181.4,5.12,27.015
+mungbean,Summer,Gujarat,16.89,555.8,32.3,0.49,0.818
+grapes,Kharif,Andhra Pradesh,11.02,825.2,194.6,2.76,24.43
+pomegranate,Kharif,Karnataka,18.99,728.1,169.9,1.49,14.913
+grapes,Rabi,Maharashtra,16.4,540.5,194.8,2.56,24.593
+mungbean,Rabi,Tamil Nadu,1.6,538.5,76.6,0.65,1.184
+muskmelon,Rabi,Tamil Nadu,15.98,311.5,129.0,1.26,24.061
+mothbeans,Summer,Gujarat,4.81,336.6,59.6,0.83,0.885
+apple,Summer,Punjab,7.6,1027.3,156.0,1.69,18.491
+grapes,Summer,Maharashtra,15.46,696.6,117.6,1.84,20.366
+apple,Whole Year,Karnataka,23.36,1329.8,191.1,2.51,18.22
+banana,Kharif,Gujarat,11.61,1419.6,345.0,1.86,39.683
+maize,Kharif,Uttar Pradesh,7.5,483.0,147.9,1.18,3.915
+muskmelon,Kharif,Gujarat,11.31,375.9,71.1,0.97,19.846
+grapes,Kharif,Uttar Pradesh,0.89,716.0,214.8,2.56,27.469
+jute,Rabi,Andhra Pradesh,19.35,1576.3,111.1,0.86,3.001
+papaya,Rabi,Maharashtra,9.51,1498.0,90.9,2.58,37.581
+jute,Summer,Karnataka,13.54,2021.0,213.3,1.42,2.812
+orange,Whole Year,Maharashtra,19.72,1311.2,80.4,0.75,11.372
+pomegranate,Summer,Karnataka,13.01,747.1,76.2,1.15,10.509
+rice,Summer,Andhra Pradesh,15.0,693.2,152.5,2.22,3.896
+kidneybeans,Rabi,Kerala,3.13,907.5,87.7,1.38,1.66
+mothbeans,Rabi,Andhra Pradesh,20.06,374.7,45.9,0.62,0.864
+lentil,Whole Year,Andhra Pradesh,10.87,354.7,54.6,0.64,1.11
+chickpea,Kharif,Andhra Pradesh,20.41,473.7,36.9,0.96,1.456
+coffee,Whole Year,Punjab,24.64,1827.3,135.7,1.84,1.622
+mango,Summer,Karnataka,18.67,663.0,114.6,1.51,9.181
+mothbeans,Rabi,Kerala,18.83,474.7,39.4,0.47,0.749
+jute,Summer,Punjab,16.07,1575.7,100.1,0.97,2.836
+banana,Summer,Uttar Pradesh,6.38,795.3,209.8,2.07,31.682
+papaya,Whole Year,Karnataka,13.32,1270.8,224.0,2.61,54.888
+watermelon,Whole Year,Maharashtra,16.67,543.2,131.8,1.26,28.033
+pigeonpeas,Kharif,Karnataka,4.86,840.5,43.3,1.12,1.111
+muskmelon,Summer,Gujarat,13.2,588.0,128.9,1.66,18.881
+coconut,Kharif,Maharashtra,3.04,1225.6,91.3,0.99,11.511
+apple,Whole Year,Uttar Pradesh,6.22,1405.2,93.8,2.6,15.143
+pomegranate,Rabi,Tamil Nadu,5.12,625.7,134.5,1.31,13.331
+pomegranate,Whole Year,Uttar Pradesh,4.03,843.6,96.3,1.16,14.099
+coffee,Rabi,Andhra Pradesh,13.19,1080.5,114.2,1.24,1.036
+watermelon,Rabi,Andhra Pradesh,22.74,537.6,77.0,1.84,24.972
+mango,Whole Year,Gujarat,1.98,881.6,139.2,2.8,13.412
+pomegranate,Summer,Gujarat,7.28,1044.4,142.3,1.58,11.582
+banana,Summer,Andhra Pradesh,22.66,736.9,123.0,2.14,26.939
+watermelon,Summer,Karnataka,4.26,425.7,165.0,1.16,26.32
+blackgram,Summer,Uttar Pradesh,14.66,700.9,71.0,0.58,0.911
+orange,Kharif,Tamil Nadu,15.31,1013.7,142.8,0.94,16.136
+mungbean,Summer,Punjab,2.69,423.6,45.5,0.56,0.925
+blackgram,Whole Year,Gujarat,12.97,725.3,77.0,0.34,1.001
+jute,Kharif,Maharashtra,11.18,1622.9,45.8,1.51,2.543
+muskmelon,Summer,Uttar Pradesh,9.45,368.6,94.1,0.59,18.915
+cotton,Rabi,Gujarat,3.59,646.5,158.3,2.38,2.27
+rice,Summer,Kerala,19.29,952.2,138.2,0.84,4.023
+kidneybeans,Kharif,Andhra Pradesh,6.33,740.5,93.2,1.99,1.791
+orange,Rabi,Uttar Pradesh,21.71,745.7,135.4,1.08,13.775
+chickpea,Rabi,Andhra Pradesh,15.42,483.9,41.3,1.29,1.355
+rice,Kharif,Kerala,11.02,428.3,157.1,1.74,3.866
+papaya,Kharif,Karnataka,18.12,1414.9,106.3,1.44,39.243
+mungbean,Whole Year,Karnataka,20.56,618.4,47.9,0.49,0.913
+mothbeans,Kharif,Andhra Pradesh,4.82,545.9,35.8,0.41,0.752
+mungbean,Rabi,Karnataka,20.74,514.7,57.0,0.86,1.017
+blackgram,Kharif,Punjab,10.01,672.8,65.0,0.74,1.21
+banana,Summer,Andhra Pradesh,22.49,1338.5,212.9,3.15,40.045
+rice,Rabi,Kerala,18.02,584.4,74.6,1.6,3.311
+muskmelon,Kharif,Kerala,2.22,615.4,152.3,1.52,21.208
+mungbean,Rabi,Andhra Pradesh,13.21,763.2,49.2,0.67,0.92
+muskmelon,Rabi,Karnataka,22.28,349.8,112.3,1.52,20.891
+watermelon,Summer,Gujarat,15.96,869.9,142.4,1.16,21.404
+cotton,Kharif,Maharashtra,16.52,655.1,73.1,2.34,1.841
+chickpea,Rabi,Punjab,4.08,532.6,57.0,0.87,1.522
+mango,Whole Year,Maharashtra,22.74,960.2,107.8,1.41,12.76
+orange,Rabi,Maharashtra,4.13,976.7,104.8,0.86,13.427
+jute,Rabi,Punjab,11.0,1130.6,45.1,0.84,2.524
+maize,Rabi,Andhra Pradesh,17.88,855.2,127.3,2.32,4.054
+mungbean,Summer,Maharashtra,15.43,500.3,44.3,0.96,0.934
+kidneybeans,Rabi,Gujarat,22.62,781.2,99.4,0.48,1.518
+watermelon,Summer,Andhra Pradesh,13.07,468.0,76.2,1.75,22.662
+banana,Summer,Uttar Pradesh,13.44,1394.9,285.6,2.01,37.809
+muskmelon,Kharif,Punjab,22.66,509.4,111.9,0.79,21.853
+maize,Summer,Karnataka,11.99,399.5,140.3,2.14,3.251
+banana,Summer,Uttar Pradesh,1.64,1291.7,146.9,1.22,30.104
+cotton,Kharif,Punjab,18.52,838.2,122.5,2.05,2.489
+kidneybeans,Summer,Kerala,23.79,533.5,77.1,1.02,1.234
+rice,Rabi,Andhra Pradesh,19.38,770.0,73.4,2.41,3.68
+grapes,Kharif,Gujarat,16.56,644.0,35.6,1.57,17.404
+orange,Summer,Punjab,11.63,1035.9,79.6,1.41,14.227
+mothbeans,Rabi,Tamil Nadu,16.56,510.3,40.3,1.19,0.782
+pigeonpeas,Summer,Uttar Pradesh,9.49,1010.0,80.2,1.36,1.145
+pomegranate,Rabi,Karnataka,3.04,368.7,123.9,1.2,11.135
+watermelon,Whole Year,Punjab,5.98,404.4,127.8,1.12,30.413
+cotton,Rabi,Tamil Nadu,12.49,476.7,144.5,4.59,2.523
+maize,Whole Year,Karnataka,23.67,184.6,112.1,1.86,3.223
+muskmelon,Kharif,Karnataka,23.08,285.2,149.2,1.08,21.227
+cotton,Whole Year,Andhra Pradesh,5.77,602.8,116.0,4.2,2.428
+coconut,Whole Year,Punjab,13.52,1794.0,202.0,1.19,16.038
+maize,Rabi,Gujarat,5.73,653.7,88.3,1.2,3.22
+mungbean,Kharif,Karnataka,4.96,451.5,34.1,0.35,0.905
+rice,Summer,Maharashtra,19.69,839.0,145.2,2.68,3.934
+pomegranate,Rabi,Maharashtra,14.85,747.1,113.7,0.81,12.025
+banana,Rabi,Kerala,1.84,843.9,240.7,2.97,40.488
+mungbean,Summer,Uttar Pradesh,19.9,439.6,59.7,0.58,0.904
+apple,Summer,Andhra Pradesh,5.57,1072.0,156.9,2.26,16.89
+blackgram,Whole Year,Gujarat,15.94,789.7,57.3,0.81,0.951
+muskmelon,Summer,Punjab,7.73,420.9,93.3,1.04,20.451
+blackgram,Kharif,Gujarat,22.29,273.8,64.7,0.83,0.878
+apple,Kharif,Tamil Nadu,24.37,1261.4,137.6,0.43,14.5
+lentil,Summer,Gujarat,21.15,464.7,51.3,0.25,1.015
+watermelon,Whole Year,Punjab,16.84,394.8,160.1,0.65,29.893
+watermelon,Whole Year,Andhra Pradesh,17.81,464.7,130.3,1.3,28.397
+mungbean,Summer,Punjab,20.3,292.2,54.9,0.53,0.878
+orange,Whole Year,Maharashtra,3.35,1397.6,153.1,0.42,12.475
+coconut,Summer,Punjab,1.29,2062.7,142.2,0.88,11.686
+blackgram,Whole Year,Maharashtra,21.57,608.0,41.4,1.03,1.117
+papaya,Whole Year,Uttar Pradesh,4.92,1204.3,184.6,0.76,43.09
+mothbeans,Rabi,Andhra Pradesh,20.62,390.5,62.4,0.55,0.926
+papaya,Whole Year,Punjab,5.84,733.8,146.0,1.05,39.781
+chickpea,Summer,Maharashtra,17.75,513.7,54.7,0.57,1.233
+maize,Whole Year,Punjab,6.82,610.2,105.9,0.4,3.894
+cotton,Rabi,Karnataka,5.46,628.2,181.7,3.32,2.499
+chickpea,Rabi,Uttar Pradesh,4.24,625.2,67.8,0.93,1.487
+kidneybeans,Kharif,Andhra Pradesh,9.7,644.5,79.1,1.43,1.584
+grapes,Kharif,Andhra Pradesh,21.43,549.8,209.6,1.8,25.428
+pomegranate,Summer,Maharashtra,19.07,647.1,127.0,2.49,12.026
+watermelon,Rabi,Andhra Pradesh,9.73,553.3,123.6,0.84,27.239
+muskmelon,Kharif,Maharashtra,15.34,409.9,102.5,1.62,20.151
+coconut,Kharif,Gujarat,9.08,1579.3,98.8,0.54,12.213
+mothbeans,Rabi,Tamil Nadu,22.89,426.0,68.4,0.16,0.881
+apple,Summer,Karnataka,24.49,909.9,217.6,1.62,16.633
+chickpea,Summer,Maharashtra,16.09,296.9,51.0,1.19,1.128
+blackgram,Whole Year,Kerala,16.19,851.4,47.9,1.25,0.915
+blackgram,Summer,Kerala,10.85,495.9,57.3,1.14,1.013
+mothbeans,Kharif,Gujarat,4.35,333.6,45.2,0.59,0.811
+cotton,Rabi,Punjab,17.25,949.6,140.5,2.94,2.498
+pigeonpeas,Whole Year,Kerala,14.15,1259.8,75.3,1.45,1.313
+lentil,Whole Year,Karnataka,14.81,571.6,35.7,0.76,1.083
+blackgram,Whole Year,Maharashtra,18.55,449.2,32.0,1.02,0.858
+mango,Kharif,Andhra Pradesh,0.73,1006.4,86.7,0.77,9.427
+apple,Summer,Andhra Pradesh,8.43,1076.8,120.6,2.24,15.418
+apple,Rabi,Tamil Nadu,10.96,1046.0,149.9,0.31,15.687
+banana,Kharif,Maharashtra,12.07,813.9,217.3,1.24,33.41
+banana,Whole Year,Andhra Pradesh,14.17,1011.2,173.2,2.63,40.96
+coffee,Summer,Uttar Pradesh,10.71,1460.3,122.0,1.24,1.141
+coconut,Summer,Gujarat,4.95,1944.2,134.3,1.3,10.8
+coconut,Summer,Gujarat,8.24,1210.6,110.1,0.3,9.2
+apple,Summer,Tamil Nadu,4.07,1022.5,192.1,2.6,16.728
+coconut,Kharif,Maharashtra,13.06,1463.3,119.2,0.86,12.393
+maize,Summer,Karnataka,17.59,534.6,108.0,0.85,2.87
+mungbean,Rabi,Punjab,8.96,495.2,57.9,0.2,1.113
+jute,Summer,Uttar Pradesh,6.83,1563.8,64.8,1.12,2.672
+cotton,Whole Year,Maharashtra,2.83,668.9,175.9,1.37,2.585
+jute,Rabi,Gujarat,23.41,1287.4,138.4,0.51,2.771
+apple,Whole Year,Gujarat,8.19,667.2,86.2,1.55,13.463
+kidneybeans,Kharif,Punjab,14.73,653.6,80.4,1.69,1.676
+banana,Whole Year,Karnataka,8.83,1390.7,237.0,1.37,37.298
+papaya,Whole Year,Tamil Nadu,6.23,1535.9,175.0,1.23,41.871
+lentil,Summer,Andhra Pradesh,10.98,424.1,81.8,0.71,1.275
+orange,Rabi,Maharashtra,3.8,799.3,114.8,1.68,13.249
+orange,Rabi,Karnataka,1.78,1254.8,131.3,0.75,13.292
+pomegranate,Kharif,Karnataka,14.81,737.0,188.6,1.15,14.754
+blackgram,Whole Year,Kerala,19.57,572.2,47.6,0.7,0.966
+mothbeans,Kharif,Gujarat,15.98,534.5,52.8,0.59,0.811
+banana,Kharif,Uttar Pradesh,3.02,1119.9,250.5,3.2,43.6
+banana,Whole Year,Andhra Pradesh,7.68,1443.5,224.1,2.38,40.596
+muskmelon,Whole Year,Punjab,9.58,560.4,73.3,1.41,20.75
+coffee,Kharif,Uttar Pradesh,2.09,1649.0,147.8,2.19,1.512
+coconut,Whole Year,Punjab,18.7,1534.9,158.8,0.92,16.333
+coconut,Kharif,Gujarat,3.62,1654.8,151.2,0.79,11.434
+mango,Whole Year,Andhra Pradesh,10.58,714.8,66.3,1.32,9.746
+pomegranate,Rabi,Karnataka,1.53,1130.7,143.3,2.09,11.842
+lentil,Kharif,Punjab,23.34,492.6,67.7,0.54,1.358
+banana,Summer,Punjab,22.06,841.5,218.7,0.99,33.07
+grapes,Kharif,Maharashtra,17.19,721.1,196.9,2.83,23.665
+blackgram,Kharif,Gujarat,9.38,512.6,64.1,1.05,1.107
+lentil,Summer,Maharashtra,3.05,645.6,68.3,1.28,1.011
+maize,Whole Year,Tamil Nadu,6.3,662.4,137.9,2.1,4.487
+coffee,Kharif,Maharashtra,3.42,1480.9,98.2,1.48,1.329
+rice,Kharif,Tamil Nadu,19.75,1139.7,116.8,1.91,4.385
+mungbean,Summer,Uttar Pradesh,8.17,521.5,56.6,0.6,0.965
+kidneybeans,Whole Year,Uttar Pradesh,23.39,804.3,126.4,0.76,1.871
+cotton,Whole Year,Andhra Pradesh,23.14,563.2,221.0,0.98,2.698
+kidneybeans,Summer,Andhra Pradesh,2.39,995.8,66.4,1.21,1.528
+maize,Summer,Uttar Pradesh,24.81,789.4,95.7,0.96,3.295
+pigeonpeas,Rabi,Maharashtra,11.42,621.7,85.7,1.02,1.191
+apple,Rabi,Maharashtra,13.14,1018.3,110.6,2.19,15.227
+grapes,Kharif,Kerala,22.95,777.3,162.9,3.22,23.253
+pomegranate,Summer,Kerala,4.17,1030.8,120.6,1.36,11.803
+apple,Summer,Gujarat,5.44,872.2,97.5,1.98,13.16
+grapes,Kharif,Kerala,21.19,734.2,199.4,2.18,24.412
+pomegranate,Kharif,Tamil Nadu,18.86,509.7,106.5,2.21,12.624
+maize,Whole Year,Tamil Nadu,15.88,953.3,57.7,1.76,3.439
+cotton,Kharif,Punjab,9.8,682.1,97.9,1.32,2.287
+lentil,Kharif,Karnataka,17.75,440.4,26.1,0.61,1.055
+papaya,Summer,Punjab,19.06,1432.2,135.3,2.51,47.263
+watermelon,Rabi,Maharashtra,6.18,456.5,81.2,0.9,21.438
+jute,Kharif,Punjab,11.36,1163.1,127.5,1.35,3.357
+kidneybeans,Summer,Maharashtra,12.09,1172.9,102.6,1.02,1.457
+mungbean,Kharif,Gujarat,0.61,427.2,50.3,0.38,0.881
+chickpea,Summer,Gujarat,24.4,317.0,103.0,0.67,1.357
+banana,Whole Year,Karnataka,15.47,1620.6,174.8,1.77,32.15
+orange,Kharif,Punjab,9.89,957.8,54.5,1.04,14.171
+pigeonpeas,Rabi,Tamil Nadu,7.96,720.4,99.6,0.66,1.382
+grapes,Kharif,Tamil Nadu,19.64,555.5,156.5,2.59,23.165
+kidneybeans,Kharif,Uttar Pradesh,6.46,877.0,36.2,1.41,1.423
+grapes,Whole Year,Uttar Pradesh,24.85,594.1,212.9,2.06,26.288
+maize,Rabi,Punjab,9.23,733.5,192.0,1.22,4.242
+blackgram,Rabi,Uttar Pradesh,12.56,539.5,57.6,0.65,1.014
+apple,Kharif,Andhra Pradesh,9.85,1108.8,154.3,1.79,16.101
+lentil,Kharif,Maharashtra,18.76,657.4,84.1,0.53,1.116
+blackgram,Rabi,Maharashtra,1.79,732.4,68.9,0.53,0.893
+chickpea,Kharif,Gujarat,13.68,530.3,72.8,1.02,1.626
+pigeonpeas,Whole Year,Kerala,5.36,518.2,67.6,1.41,1.189
+muskmelon,Summer,Uttar Pradesh,20.08,216.3,101.1,1.73,18.268
+maize,Kharif,Karnataka,7.81,844.4,87.2,1.37,3.499
+banana,Summer,Kerala,10.39,1132.9,155.4,2.34,33.968
+papaya,Kharif,Punjab,19.53,1404.6,221.3,1.78,57.329
+blackgram,Rabi,Karnataka,11.32,566.9,63.4,0.91,1.165
+jute,Whole Year,Punjab,7.49,1481.3,73.3,0.63,2.71
+cotton,Summer,Punjab,24.81,585.1,219.9,2.74,2.642
+rice,Kharif,Tamil Nadu,9.16,1319.9,140.7,1.08,3.751
+pomegranate,Kharif,Punjab,4.99,1055.9,121.8,1.34,14.161
+orange,Kharif,Uttar Pradesh,7.41,823.5,97.1,0.98,14.332
+blackgram,Rabi,Kerala,0.74,513.1,45.1,0.8,0.945
+blackgram,Rabi,Kerala,10.8,523.9,51.9,0.71,0.976
+watermelon,Kharif,Uttar Pradesh,9.1,766.5,135.3,1.46,27.408
+kidneybeans,Whole Year,Andhra Pradesh,15.49,769.4,102.8,0.8,1.865
+grapes,Kharif,Punjab,14.77,878.4,166.0,1.85,22.875
+chickpea,Summer,Kerala,14.01,444.3,55.9,0.17,1.044
+papaya,Summer,Tamil Nadu,16.89,912.1,145.9,1.58,33.725
+mothbeans,Whole Year,Tamil Nadu,7.81,482.1,56.8,0.27,0.912
+cotton,Summer,Punjab,19.16,662.9,112.3,0.1,2.11
+maize,Kharif,Maharashtra,17.57,639.5,96.2,1.02,3.611
+papaya,Whole Year,Punjab,8.8,1732.0,170.3,1.52,47.877
+cotton,Rabi,Gujarat,7.87,430.3,149.3,1.77,2.099
+lentil,Whole Year,Gujarat,13.48,287.2,58.1,0.41,1.022
+watermelon,Whole Year,Maharashtra,24.34,600.7,116.2,0.82,24.52
+mango,Whole Year,Gujarat,19.3,945.0,89.7,2.31,11.31
+muskmelon,Rabi,Kerala,6.09,417.7,97.7,0.91,20.892
+watermelon,Whole Year,Gujarat,22.32,707.3,154.2,1.66,27.83
+orange,Kharif,Andhra Pradesh,14.55,1258.0,124.5,1.7,15.16
+coconut,Kharif,Maharashtra,8.39,1754.1,124.8,1.0,12.019
+kidneybeans,Kharif,Tamil Nadu,24.6,917.3,53.2,0.85,1.462
+lentil,Whole Year,Tamil Nadu,12.99,488.0,45.2,0.84,1.246
+cotton,Rabi,Karnataka,3.27,1079.8,90.8,1.57,1.767
+jute,Rabi,Tamil Nadu,2.01,1820.1,83.2,1.23,2.89
+coconut,Whole Year,Punjab,18.23,1193.3,110.8,1.43,15.523
+orange,Kharif,Kerala,14.13,872.2,90.2,0.94,14.166
+orange,Kharif,Kerala,7.86,613.3,121.9,0.8,12.553
+rice,Rabi,Maharashtra,17.01,1003.6,138.6,1.66,4.284
+blackgram,Summer,Maharashtra,22.73,483.5,41.9,0.73,0.912
+muskmelon,Kharif,Maharashtra,11.55,491.9,94.4,1.21,19.231
+orange,Kharif,Gujarat,12.64,774.6,109.5,1.94,14.087
+pigeonpeas,Whole Year,Tamil Nadu,2.09,923.7,64.3,1.2,1.569
+kidneybeans,Kharif,Tamil Nadu,11.92,484.3,64.7,1.28,1.321
+banana,Summer,Punjab,15.36,1804.3,315.3,2.25,39.922
+chickpea,Summer,Gujarat,6.26,446.0,64.2,0.96,1.182
+coconut,Rabi,Andhra Pradesh,9.95,1705.3,178.6,0.85,13.056
+chickpea,Rabi,Tamil Nadu,12.34,632.7,92.2,0.41,1.477
+mothbeans,Whole Year,Maharashtra,17.17,199.9,33.5,0.33,0.656
+coconut,Rabi,Uttar Pradesh,19.58,1800.3,125.3,0.84,12.078
+chickpea,Kharif,Gujarat,3.6,526.8,77.0,1.12,1.663
+cotton,Rabi,Maharashtra,5.5,783.5,145.3,2.82,2.194
+pomegranate,Kharif,Karnataka,1.84,696.0,82.7,2.07,12.048
+chickpea,Summer,Andhra Pradesh,6.52,496.0,95.8,0.67,1.495
+cotton,Rabi,Karnataka,15.02,892.6,119.5,2.47,2.24
+jute,Rabi,Andhra Pradesh,6.97,1577.2,97.4,0.72,2.779
+cotton,Whole Year,Punjab,13.3,975.2,182.4,2.64,2.661
+mothbeans,Rabi,Maharashtra,11.09,432.0,49.9,0.53,0.801
+orange,Whole Year,Kerala,8.03,863.8,167.8,1.3,16.27
+cotton,Kharif,Karnataka,7.16,857.8,86.6,3.38,2.129
+lentil,Rabi,Andhra Pradesh,5.42,332.7,30.0,0.51,0.94
+mothbeans,Summer,Andhra Pradesh,20.97,379.6,40.3,0.57,0.82
+orange,Summer,Uttar Pradesh,3.1,623.5,89.2,1.62,11.514
+jute,Kharif,Gujarat,14.52,1891.0,125.2,0.86,2.833
+muskmelon,Whole Year,Gujarat,3.16,547.2,134.6,0.97,22.553
+apple,Whole Year,Punjab,7.78,680.4,131.8,2.25,18.051
+mothbeans,Kharif,Tamil Nadu,24.21,477.7,34.3,0.66,0.78
+orange,Whole Year,Maharashtra,1.05,703.8,93.7,1.31,12.707
+mungbean,Whole Year,Uttar Pradesh,10.84,442.1,52.8,1.14,1.235
+maize,Kharif,Maharashtra,17.18,783.6,75.3,1.77,3.436
+mothbeans,Whole Year,Kerala,7.37,301.1,37.9,0.49,0.796
+mungbean,Summer,Gujarat,12.07,568.6,59.7,0.83,1.006
+mothbeans,Summer,Uttar Pradesh,16.24,686.5,60.9,0.54,0.674
+grapes,Summer,Gujarat,1.79,587.5,99.8,1.55,17.861
+orange,Summer,Tamil Nadu,24.24,1072.7,154.8,1.47,16.782
+mango,Summer,Maharashtra,21.85,897.6,132.4,2.49,11.118
+mungbean,Whole Year,Uttar Pradesh,15.47,607.9,45.9,1.63,1.056
+coconut,Summer,Gujarat,8.0,1587.1,147.8,0.74,12.612
+mungbean,Rabi,Gujarat,2.94,497.9,35.6,0.78,0.969
+coconut,Whole Year,Andhra Pradesh,3.7,1013.8,108.0,0.71,13.11
+cotton,Kharif,Kerala,15.77,679.4,61.3,2.96,2.103
+papaya,Rabi,Tamil Nadu,9.85,1709.5,230.4,2.49,50.126
+cotton,Whole Year,Andhra Pradesh,3.47,383.6,166.5,1.82,2.251
+mothbeans,Whole Year,Andhra Pradesh,14.68,287.8,45.0,0.85,0.883
+coconut,Rabi,Gujarat,5.6,1857.3,93.5,0.48,9.168
+orange,Rabi,Punjab,2.08,732.7,126.7,1.19,16.6
+pomegranate,Kharif,Maharashtra,4.63,782.6,79.4,1.55,12.542
+kidneybeans,Kharif,Andhra Pradesh,3.21,647.3,122.6,1.32,1.847
+mungbean,Summer,Maharashtra,6.46,599.5,72.6,0.62,1.106
+orange,Summer,Kerala,19.44,861.0,161.9,1.55,14.51
+chickpea,Summer,Punjab,15.21,412.4,62.0,1.06,1.445
+chickpea,Summer,Gujarat,15.53,229.7,69.7,0.27,0.964
+mango,Summer,Uttar Pradesh,21.28,501.4,50.5,1.72,7.696
+maize,Whole Year,Kerala,10.82,787.8,108.3,1.8,4.457
+orange,Summer,Andhra Pradesh,9.59,851.4,116.5,0.95,12.223
+pomegranate,Summer,Gujarat,14.05,749.5,69.7,2.15,11.66
+mungbean,Summer,Andhra Pradesh,15.71,446.6,50.0,1.28,1.059
+cotton,Whole Year,Kerala,10.94,857.2,157.1,0.94,2.32
+muskmelon,Whole Year,Maharashtra,8.16,457.6,159.4,1.26,24.312
+kidneybeans,Rabi,Uttar Pradesh,23.8,862.3,96.0,1.09,1.706
+coffee,Whole Year,Maharashtra,11.14,1997.5,125.1,0.77,1.079
+mango,Whole Year,Andhra Pradesh,0.76,670.0,144.1,2.07,13.445
+mungbean,Kharif,Punjab,15.9,587.9,45.5,0.84,1.127
+coconut,Kharif,Andhra Pradesh,1.68,1409.0,133.1,1.16,13.567
+orange,Summer,Kerala,3.31,832.1,98.6,1.21,12.767
+papaya,Rabi,Tamil Nadu,24.08,1668.7,131.3,2.29,40.415
+orange,Whole Year,Andhra Pradesh,24.19,1043.2,139.6,1.39,17.347
+mango,Whole Year,Tamil Nadu,7.95,1075.0,114.5,1.32,12.35
+muskmelon,Summer,Uttar Pradesh,10.6,386.2,165.6,0.83,21.401
+lentil,Whole Year,Maharashtra,19.83,423.6,50.7,0.72,1.096
+blackgram,Whole Year,Andhra Pradesh,18.14,259.4,69.1,1.24,1.035
+muskmelon,Kharif,Maharashtra,6.5,354.4,32.0,1.07,18.247
+kidneybeans,Summer,Punjab,14.47,887.4,109.8,0.97,2.001
+chickpea,Rabi,Punjab,11.44,429.0,56.7,1.22,1.563
+pigeonpeas,Whole Year,Gujarat,9.29,989.4,76.0,1.08,1.38
+chickpea,Rabi,Andhra Pradesh,7.15,459.7,107.5,1.19,1.583
+cotton,Rabi,Karnataka,9.13,705.2,177.7,0.75,2.306
+coffee,Summer,Gujarat,23.02,1520.1,125.2,2.2,1.204
+cotton,Rabi,Kerala,10.02,1021.3,147.3,1.97,1.837
+maize,Summer,Andhra Pradesh,12.97,620.0,121.6,1.12,3.449
+apple,Whole Year,Karnataka,9.44,723.2,150.2,0.7,13.872
+muskmelon,Whole Year,Karnataka,2.12,513.5,84.3,0.79,19.075
+orange,Rabi,Andhra Pradesh,11.03,1571.4,110.4,1.35,12.303
+grapes,Rabi,Punjab,14.9,550.4,232.8,3.1,29.481
+mungbean,Summer,Kerala,10.67,617.0,70.8,1.24,1.079
+lentil,Whole Year,Karnataka,17.81,432.7,40.2,0.9,1.102
+coffee,Summer,Tamil Nadu,23.72,2016.8,106.3,1.85,1.088
+pomegranate,Whole Year,Kerala,15.91,431.9,107.0,1.49,12.252
+mothbeans,Rabi,Gujarat,5.53,421.4,32.6,0.5,0.834
+blackgram,Rabi,Karnataka,6.05,455.3,43.8,0.85,0.92
+mungbean,Rabi,Karnataka,4.67,400.7,52.0,1.11,0.958
+coconut,Whole Year,Gujarat,7.05,1301.7,153.3,0.52,13.107
+orange,Rabi,Tamil Nadu,24.96,1010.1,74.5,1.29,14.456
+pigeonpeas,Rabi,Gujarat,6.49,934.8,62.0,0.36,1.178
+jute,Rabi,Andhra Pradesh,17.92,1701.3,67.2,1.11,2.919
+watermelon,Whole Year,Uttar Pradesh,24.01,563.8,123.5,1.7,31.889
+mothbeans,Summer,Gujarat,20.01,401.2,45.5,0.65,0.846
+mango,Whole Year,Kerala,6.62,991.1,98.2,1.26,10.263
+mungbean,Rabi,Andhra Pradesh,18.38,286.0,54.6,0.78,0.969
+mango,Kharif,Gujarat,14.79,1199.5,70.5,1.24,9.723
+papaya,Rabi,Maharashtra,14.02,1709.0,234.8,0.85,37.59
+coffee,Rabi,Tamil Nadu,23.46,1358.7,146.4,1.95,1.397
+mothbeans,Rabi,Gujarat,20.88,442.6,62.0,0.55,0.894
+mango,Kharif,Gujarat,4.25,1142.5,100.9,1.54,9.437
+chickpea,Rabi,Andhra Pradesh,24.02,530.1,69.0,0.51,1.394
+maize,Summer,Kerala,14.39,840.9,116.3,1.34,3.873
+papaya,Summer,Karnataka,14.69,1478.7,179.1,2.37,41.659
+blackgram,Kharif,Tamil Nadu,12.68,715.3,15.0,0.92,0.82
+maize,Summer,Karnataka,19.94,766.9,132.4,1.27,4.05
+papaya,Kharif,Karnataka,24.79,1740.6,235.2,1.54,46.56
+kidneybeans,Kharif,Karnataka,17.58,1045.0,69.0,1.82,1.326
+chickpea,Rabi,Tamil Nadu,21.54,552.9,49.5,0.82,1.352
+maize,Kharif,Maharashtra,10.3,584.8,118.9,1.59,3.677
+rice,Summer,Maharashtra,7.61,1123.4,151.5,2.79,4.252
+kidneybeans,Kharif,Uttar Pradesh,12.29,459.6,29.0,1.0,1.203
+coffee,Summer,Tamil Nadu,16.27,1281.1,108.8,1.49,1.146
+cotton,Rabi,Gujarat,16.38,799.8,131.7,3.34,2.184
+muskmelon,Kharif,Gujarat,19.62,313.5,154.3,1.84,22.455
+jute,Kharif,Karnataka,15.8,2278.6,125.7,0.7,2.674
+kidneybeans,Summer,Andhra Pradesh,13.82,776.2,131.7,0.96,1.835
+blackgram,Summer,Andhra Pradesh,6.07,326.5,50.3,0.65,0.88
+papaya,Kharif,Tamil Nadu,21.03,1008.2,230.4,2.05,47.504
+papaya,Rabi,Maharashtra,11.21,968.8,204.7,1.81,40.172
+pomegranate,Whole Year,Maharashtra,5.16,499.9,136.2,2.04,13.572
+lentil,Summer,Gujarat,21.92,348.1,58.0,0.92,1.035
+cotton,Whole Year,Tamil Nadu,5.96,749.5,123.9,2.02,2.527
+maize,Summer,Maharashtra,8.37,730.2,89.6,2.06,3.512
+coffee,Rabi,Andhra Pradesh,21.37,1774.7,118.2,0.8,1.128
+coconut,Summer,Maharashtra,19.49,208.3,151.3,1.06,8.846
+orange,Kharif,Maharashtra,11.42,1383.7,74.4,1.27,11.846
+banana,Rabi,Tamil Nadu,2.14,1593.1,329.8,2.51,37.087
+apple,Summer,Tamil Nadu,0.61,875.5,220.0,2.18,17.59
+watermelon,Whole Year,Gujarat,0.56,906.3,93.3,0.95,19.217
+coconut,Summer,Karnataka,2.39,1176.0,169.9,0.9,13.102
+banana,Rabi,Uttar Pradesh,13.69,1290.1,195.1,1.9,34.436
+banana,Rabi,Gujarat,17.36,1400.0,230.8,3.09,38.609
+mungbean,Kharif,Punjab,18.75,484.3,61.4,1.02,1.258
+papaya,Rabi,Punjab,22.14,1237.5,102.5,1.68,41.467
+jute,Kharif,Maharashtra,2.82,1671.2,75.1,1.23,2.71
+grapes,Rabi,Maharashtra,12.05,649.8,217.2,3.07,27.82
+muskmelon,Summer,Tamil Nadu,4.87,369.4,75.8,0.88,17.762
+coconut,Summer,Maharashtra,15.72,1638.2,106.4,0.91,9.996
+mungbean,Rabi,Maharashtra,11.76,484.9,25.8,0.68,0.926
+mothbeans,Kharif,Karnataka,15.66,288.4,41.7,0.38,0.703
+mango,Rabi,Karnataka,20.82,1190.4,88.4,0.97,9.11
+grapes,Rabi,Punjab,8.88,660.9,180.2,2.43,28.026
+jute,Kharif,Kerala,0.64,1497.5,102.3,0.77,3.105
+orange,Whole Year,Andhra Pradesh,24.12,1055.0,85.1,1.46,15.739
+cotton,Kharif,Gujarat,14.52,680.9,120.2,2.4,2.392
+mothbeans,Whole Year,Uttar Pradesh,16.15,524.7,35.9,1.12,0.877
+kidneybeans,Summer,Karnataka,7.45,978.4,76.1,0.48,1.199
+lentil,Rabi,Kerala,2.97,544.4,56.0,0.53,1.075
+mungbean,Whole Year,Maharashtra,1.77,399.2,46.2,0.9,1.026
+apple,Summer,Gujarat,16.6,1019.7,118.3,1.34,13.833
+banana,Summer,Maharashtra,22.5,1691.4,290.7,1.92,33.577
+pigeonpeas,Summer,Uttar Pradesh,17.58,659.2,70.5,1.56,1.231
+jute,Whole Year,Tamil Nadu,15.19,648.6,154.2,1.11,2.79
+banana,Whole Year,Uttar Pradesh,10.43,917.7,138.2,0.53,28.404
+grapes,Rabi,Tamil Nadu,10.27,853.6,123.2,3.09,22.635
+chickpea,Whole Year,Karnataka,19.46,465.8,88.5,1.49,1.879
+rice,Rabi,Punjab,16.3,951.0,148.1,0.71,4.192
+apple,Summer,Andhra Pradesh,15.73,724.1,156.4,1.5,14.659
+mungbean,Summer,Andhra Pradesh,18.85,678.0,61.6,0.71,0.921
+coconut,Rabi,Kerala,15.45,1281.1,121.8,0.91,12.148
+apple,Rabi,Punjab,5.4,1099.8,84.5,2.52,16.604
+pomegranate,Kharif,Karnataka,10.37,624.4,133.8,1.81,13.691
+rice,Summer,Karnataka,19.78,818.9,189.5,2.0,4.347
+coffee,Summer,Karnataka,20.49,1297.1,160.1,1.82,1.074
+cotton,Rabi,Gujarat,22.36,640.6,146.7,0.88,1.813
+pomegranate,Rabi,Tamil Nadu,3.03,591.8,48.7,1.37,11.535
+muskmelon,Whole Year,Uttar Pradesh,19.44,483.9,110.7,1.02,23.223
+rice,Whole Year,Punjab,16.02,867.8,165.8,1.59,5.742
+apple,Rabi,Andhra Pradesh,8.2,1118.0,99.3,2.47,15.045
+pomegranate,Summer,Andhra Pradesh,22.16,926.5,132.9,0.91,10.971
+muskmelon,Summer,Andhra Pradesh,7.42,332.6,162.5,1.41,21.709
+grapes,Whole Year,Kerala,19.9,893.5,226.7,2.63,26.495
+lentil,Whole Year,Andhra Pradesh,12.81,528.3,70.7,0.82,1.351
+blackgram,Kharif,Tamil Nadu,20.41,347.4,66.2,0.9,0.987
+watermelon,Rabi,Punjab,7.91,575.0,87.8,0.63,26.061
+watermelon,Summer,Tamil Nadu,16.81,533.0,139.9,1.87,25.984
+pomegranate,Summer,Maharashtra,6.41,1011.3,44.5,2.78,8.837
+pigeonpeas,Kharif,Uttar Pradesh,7.28,773.6,52.4,1.4,1.276
+chickpea,Rabi,Kerala,8.02,403.4,58.6,0.93,1.321
+apple,Whole Year,Karnataka,19.47,910.1,132.6,2.43,16.759
+mothbeans,Whole Year,Maharashtra,13.31,232.2,69.2,0.91,0.824
+banana,Whole Year,Gujarat,21.3,1609.3,206.3,3.14,34.715
+kidneybeans,Whole Year,Tamil Nadu,8.51,753.7,91.9,1.38,1.81
+coffee,Rabi,Andhra Pradesh,10.47,1700.7,171.4,1.45,1.258
+mungbean,Rabi,Uttar Pradesh,24.66,565.9,57.3,0.88,1.019
+apple,Rabi,Uttar Pradesh,1.62,809.1,88.5,1.72,13.623
+banana,Whole Year,Uttar Pradesh,14.16,843.1,235.8,2.19,36.625
+papaya,Summer,Karnataka,4.05,1081.0,151.4,0.67,33.122
+mungbean,Whole Year,Uttar Pradesh,15.16,742.5,68.1,0.3,0.884
+rice,Kharif,Kerala,8.64,1335.6,130.4,1.67,3.672
+mothbeans,Summer,Kerala,13.06,395.4,66.8,0.57,0.927
+muskmelon,Kharif,Tamil Nadu,11.77,470.7,138.6,0.91,24.27
+banana,Rabi,Tamil Nadu,14.63,989.6,243.3,1.92,40.915
+papaya,Summer,Karnataka,23.05,659.3,146.8,1.76,34.373
+jute,Rabi,Gujarat,2.58,1825.5,81.1,0.95,2.536
+mango,Kharif,Uttar Pradesh,11.81,971.1,122.1,1.34,11.531
+pigeonpeas,Kharif,Tamil Nadu,5.38,743.8,47.6,1.54,1.31
+apple,Summer,Gujarat,15.24,1278.7,109.6,2.45,13.013
+cotton,Summer,Andhra Pradesh,18.67,649.9,162.9,2.34,2.258
+mango,Summer,Gujarat,4.51,714.6,113.9,2.65,10.377
+orange,Kharif,Karnataka,18.75,564.6,112.6,0.78,11.621
+mango,Rabi,Tamil Nadu,12.87,1158.2,74.7,0.77,8.737
+blackgram,Whole Year,Kerala,13.85,386.6,63.6,0.97,1.037
+watermelon,Whole Year,Gujarat,5.18,574.6,187.3,1.17,29.398
+kidneybeans,Summer,Kerala,7.25,789.2,97.1,1.24,1.63
+kidneybeans,Summer,Punjab,6.02,1066.1,106.3,1.05,1.549
+grapes,Whole Year,Maharashtra,7.29,581.9,162.2,1.72,23.583
+mothbeans,Kharif,Maharashtra,6.58,319.1,44.4,0.46,0.687
+blackgram,Summer,Andhra Pradesh,20.47,427.2,59.8,1.03,0.974
+maize,Rabi,Karnataka,19.22,710.8,146.0,1.45,4.304
+grapes,Whole Year,Karnataka,3.39,866.3,66.0,3.82,20.496
+apple,Rabi,Punjab,15.36,1352.9,135.0,2.2,15.708
+maize,Rabi,Tamil Nadu,23.2,705.9,169.7,1.35,4.156
+watermelon,Rabi,Andhra Pradesh,23.59,583.9,66.8,1.49,23.414
+blackgram,Summer,Karnataka,22.77,786.3,57.8,1.34,0.893
+jute,Rabi,Tamil Nadu,10.9,1957.0,120.8,1.19,2.93
+kidneybeans,Summer,Karnataka,15.03,1095.9,69.9,0.74,1.166
+watermelon,Rabi,Gujarat,15.59,625.0,108.7,1.86,23.551
+coffee,Whole Year,Punjab,3.87,746.5,192.1,2.14,1.367
+watermelon,Whole Year,Andhra Pradesh,15.56,423.0,80.7,1.31,23.48
+orange,Rabi,Uttar Pradesh,8.06,1171.9,106.1,1.31,13.903
+mungbean,Kharif,Andhra Pradesh,7.81,423.7,43.0,1.09,1.116
+pomegranate,Kharif,Karnataka,17.61,720.5,189.4,0.96,13.885
+mango,Kharif,Maharashtra,2.58,1159.9,113.6,1.94,10.984
+blackgram,Rabi,Kerala,21.36,733.0,93.4,1.14,1.005
+jute,Whole Year,Gujarat,21.93,1321.9,67.4,1.2,2.672
+watermelon,Summer,Kerala,10.37,615.9,75.0,1.53,23.032
+mungbean,Summer,Maharashtra,10.79,542.8,56.7,0.86,1.101
+chickpea,Rabi,Karnataka,1.26,763.2,59.0,0.39,1.075
+orange,Rabi,Kerala,19.38,1031.6,162.5,1.59,17.39
+papaya,Rabi,Karnataka,20.33,1819.5,201.3,1.84,38.23
+apple,Whole Year,Karnataka,22.6,851.4,133.2,1.79,16.229
+chickpea,Kharif,Punjab,14.37,650.5,72.2,0.63,1.517
+chickpea,Rabi,Maharashtra,12.43,774.1,81.3,0.94,1.216
+rice,Kharif,Karnataka,8.42,1337.2,67.4,2.04,3.285
+papaya,Whole Year,Uttar Pradesh,6.26,1329.5,221.1,1.23,50.079
+coconut,Kharif,Uttar Pradesh,19.44,1301.5,110.0,1.08,12.224
+papaya,Summer,Andhra Pradesh,21.11,859.6,252.9,0.98,37.55
+watermelon,Rabi,Andhra Pradesh,1.13,428.4,157.9,1.25,29.554
+mungbean,Whole Year,Uttar Pradesh,8.93,301.9,83.9,0.93,1.18
+pigeonpeas,Summer,Punjab,9.0,913.7,49.7,1.42,1.315
+mango,Rabi,Kerala,7.9,623.8,153.2,0.97,10.345
+chickpea,Rabi,Gujarat,11.08,619.4,69.8,1.06,1.383
+banana,Whole Year,Gujarat,22.39,1164.4,372.8,1.82,39.438
+watermelon,Whole Year,Kerala,22.58,532.0,112.9,0.8,29.924
+jute,Rabi,Uttar Pradesh,16.69,1952.3,99.5,0.68,2.414
+papaya,Whole Year,Punjab,21.23,1325.8,89.3,1.82,45.859
+muskmelon,Whole Year,Kerala,20.65,508.7,118.2,1.28,22.972
+jute,Rabi,Tamil Nadu,8.8,1422.8,128.2,1.5,3.103
+muskmelon,Summer,Andhra Pradesh,21.54,578.2,83.7,1.59,17.252
+grapes,Whole Year,Tamil Nadu,7.67,465.1,203.9,3.52,26.149
+banana,Summer,Kerala,20.4,1262.6,173.6,1.77,33.326
+pigeonpeas,Whole Year,Punjab,15.81,1031.1,70.1,0.43,1.425
+blackgram,Summer,Uttar Pradesh,9.49,691.5,64.2,0.86,1.004
+maize,Rabi,Kerala,4.09,674.2,96.2,1.61,4.091
+chickpea,Summer,Kerala,19.99,569.5,111.9,1.42,1.674
+banana,Summer,Kerala,5.88,1175.3,223.6,0.49,32.597
+mungbean,Rabi,Tamil Nadu,11.79,724.7,64.1,1.44,0.986
+apple,Whole Year,Maharashtra,24.76,1052.0,113.5,1.77,15.484
+mungbean,Whole Year,Uttar Pradesh,10.75,514.5,74.2,0.88,1.398
+watermelon,Summer,Karnataka,14.38,647.8,143.4,0.84,25.137
+jute,Whole Year,Uttar Pradesh,19.98,1502.3,80.1,0.81,2.788
+maize,Summer,Punjab,19.0,648.8,146.3,1.52,4.564
+banana,Rabi,Karnataka,3.11,921.9,191.7,1.48,34.226
+coffee,Summer,Tamil Nadu,24.53,1254.1,192.3,2.49,1.284
+maize,Rabi,Gujarat,15.91,695.4,89.3,0.24,3.149
+coffee,Rabi,Punjab,5.26,1713.6,73.4,2.05,1.251
+blackgram,Summer,Uttar Pradesh,21.23,653.2,58.1,0.87,0.983
+jute,Kharif,Andhra Pradesh,6.0,1859.0,114.6,0.81,2.976
+coffee,Whole Year,Andhra Pradesh,1.47,973.1,78.6,1.43,1.148
+papaya,Rabi,Maharashtra,8.49,1141.8,151.3,1.59,35.939
+chickpea,Kharif,Karnataka,14.95,367.4,96.0,1.34,1.539
+cotton,Rabi,Uttar Pradesh,21.56,540.8,140.0,2.42,2.098
+pigeonpeas,Summer,Tamil Nadu,7.22,716.9,64.4,0.96,1.175
+apple,Summer,Andhra Pradesh,5.02,1056.8,169.6,2.09,17.054
+coffee,Rabi,Uttar Pradesh,18.76,1570.3,123.8,1.49,1.252
+coconut,Kharif,Maharashtra,12.9,1290.4,147.5,1.03,14.608
+jute,Summer,Tamil Nadu,15.29,1810.9,53.5,0.66,2.202
+coconut,Kharif,Gujarat,20.3,1318.2,146.3,0.54,12.504
+lentil,Kharif,Gujarat,6.39,578.4,75.3,0.25,1.169
+kidneybeans,Rabi,Punjab,4.66,627.5,94.5,1.89,1.763
+papaya,Kharif,Karnataka,9.44,1839.0,196.9,1.01,36.676
+rice,Rabi,Kerala,2.14,676.6,173.4,1.74,4.113
+cotton,Whole Year,Uttar Pradesh,24.42,571.9,180.0,2.58,2.632
+kidneybeans,Rabi,Punjab,4.55,887.9,69.4,0.84,1.631
+mothbeans,Summer,Gujarat,18.26,395.2,49.8,0.85,0.912
+chickpea,Whole Year,Punjab,2.43,479.0,74.8,0.74,1.934
+mango,Kharif,Uttar Pradesh,10.27,731.4,94.1,1.38,11.064
+apple,Whole Year,Kerala,9.43,598.9,96.8,1.62,13.924
+lentil,Rabi,Maharashtra,18.26,346.1,50.0,0.55,1.011
+chickpea,Whole Year,Maharashtra,7.25,449.1,80.8,0.85,1.675
+papaya,Summer,Karnataka,14.36,936.2,176.4,2.57,36.147
+rice,Kharif,Gujarat,14.55,603.4,99.3,1.52,3.477
+mothbeans,Summer,Andhra Pradesh,10.89,472.7,26.7,0.53,0.705
+mothbeans,Summer,Andhra Pradesh,22.41,260.3,57.0,0.68,0.802
+pomegranate,Rabi,Gujarat,7.61,1007.4,178.5,1.14,11.932
+apple,Kharif,Uttar Pradesh,22.48,1148.6,172.8,1.69,17.818
+chickpea,Whole Year,Karnataka,23.57,435.2,83.1,1.2,1.768
+maize,Summer,Tamil Nadu,9.16,1053.4,123.6,1.54,3.453
+rice,Whole Year,Uttar Pradesh,14.71,705.6,173.2,2.84,4.397
+chickpea,Summer,Karnataka,6.77,651.7,74.9,1.35,1.4
+maize,Whole Year,Maharashtra,24.05,681.1,131.7,1.37,4.13
+mango,Summer,Uttar Pradesh,14.15,946.0,41.2,1.09,7.387
+coffee,Kharif,Tamil Nadu,18.08,1822.5,241.1,2.41,1.455
+muskmelon,Whole Year,Karnataka,20.81,242.7,110.9,1.25,22.07
+orange,Summer,Punjab,12.97,1015.5,117.4,0.91,14.875
+rice,Kharif,Kerala,19.89,1108.1,170.1,2.23,4.614
+chickpea,Rabi,Karnataka,12.87,402.0,89.9,1.15,1.639
+coffee,Kharif,Uttar Pradesh,7.02,1385.1,197.9,1.51,1.304
+jute,Whole Year,Maharashtra,8.67,1591.1,94.4,1.53,2.814
+mango,Summer,Kerala,8.98,406.1,126.2,1.21,9.189
+blackgram,Whole Year,Punjab,20.57,444.9,56.5,1.06,1.204
+maize,Kharif,Punjab,5.96,756.7,91.7,1.36,4.165
+jute,Summer,Punjab,20.12,2237.0,116.6,1.56,2.628
+coffee,Kharif,Andhra Pradesh,3.59,1882.5,157.3,2.28,1.202
+coffee,Rabi,Punjab,17.83,1830.4,136.6,1.81,1.435
+kidneybeans,Whole Year,Uttar Pradesh,18.09,790.7,43.8,1.23,1.667
+coconut,Whole Year,Karnataka,24.91,1329.8,134.8,0.68,13.775
+watermelon,Kharif,Tamil Nadu,8.5,396.3,184.1,1.82,32.669
+papaya,Rabi,Maharashtra,14.44,978.1,180.6,2.07,42.313
+grapes,Summer,Karnataka,3.62,662.3,141.6,3.27,22.402
+coffee,Summer,Karnataka,23.86,1784.6,97.3,2.1,1.095
+coconut,Rabi,Tamil Nadu,13.22,1629.2,158.9,0.51,14.028
+papaya,Summer,Andhra Pradesh,13.75,1012.0,86.0,1.98,37.253
+mango,Whole Year,Uttar Pradesh,17.7,1069.1,98.6,1.94,11.536
+mothbeans,Summer,Karnataka,21.74,299.9,57.8,0.85,0.876
+grapes,Rabi,Gujarat,15.5,572.0,244.5,4.08,26.889
+lentil,Summer,Uttar Pradesh,0.57,481.8,88.2,0.76,1.281
+coffee,Summer,Andhra Pradesh,8.06,1792.7,101.7,1.01,1.098
+muskmelon,Kharif,Punjab,17.51,341.5,142.1,1.1,24.346
+banana,Summer,Maharashtra,3.86,1135.2,195.1,1.98,32.224
+coconut,Rabi,Uttar Pradesh,1.35,1296.9,184.0,0.34,12.457
+apple,Rabi,Maharashtra,5.79,795.2,153.3,1.46,14.973
+muskmelon,Kharif,Kerala,5.82,315.3,100.6,0.96,20.565
+pomegranate,Summer,Tamil Nadu,15.46,749.3,75.2,2.11,12.793
+kidneybeans,Rabi,Maharashtra,10.47,776.7,32.6,1.2,1.361
+kidneybeans,Summer,Karnataka,15.81,707.5,66.4,1.08,1.389
+coffee,Kharif,Karnataka,18.99,1632.1,158.9,2.28,1.37
+kidneybeans,Kharif,Karnataka,1.38,704.0,43.8,1.01,1.409
+cotton,Kharif,Kerala,19.72,946.9,122.4,1.42,2.008
+pomegranate,Summer,Kerala,8.31,871.9,154.9,0.26,11.521
+kidneybeans,Summer,Andhra Pradesh,24.2,698.9,76.6,0.89,1.383
+lentil,Rabi,Kerala,17.5,334.3,28.5,1.0,0.947
+lentil,Kharif,Kerala,13.62,417.1,69.1,0.46,1.184
+orange,Rabi,Uttar Pradesh,18.45,1003.8,144.1,1.52,16.829
+banana,Kharif,Andhra Pradesh,23.7,848.6,232.7,1.52,38.611
+coconut,Whole Year,Punjab,11.24,1398.2,124.8,0.78,15.179
+grapes,Kharif,Maharashtra,3.35,616.5,204.4,2.27,25.863
+orange,Whole Year,Uttar Pradesh,2.96,1352.4,157.8,0.75,15.134
+orange,Whole Year,Tamil Nadu,11.06,685.7,189.1,0.94,13.886
+watermelon,Kharif,Kerala,12.34,400.8,229.8,1.04,26.069
+muskmelon,Whole Year,Maharashtra,6.22,311.0,118.9,0.66,23.025
+muskmelon,Rabi,Karnataka,13.71,370.7,91.7,0.81,18.76
+lentil,Rabi,Gujarat,3.45,340.1,76.7,0.64,1.131
+mothbeans,Whole Year,Andhra Pradesh,2.39,486.4,36.0,0.72,0.867
+coffee,Rabi,Karnataka,19.75,1839.9,123.5,1.34,1.232
+maize,Rabi,Uttar Pradesh,7.16,602.4,143.8,1.46,4.1
+grapes,Rabi,Gujarat,0.64,884.6,241.1,3.08,25.429
+coconut,Summer,Tamil Nadu,17.04,1876.7,156.7,1.06,13.097
+mango,Whole Year,Tamil Nadu,10.18,851.7,89.0,0.46,11.176
+grapes,Kharif,Karnataka,0.81,438.3,207.6,1.89,21.047
+jute,Whole Year,Uttar Pradesh,5.13,1564.4,117.8,0.71,3.044
+muskmelon,Kharif,Tamil Nadu,22.9,546.3,74.6,0.98,19.529
+kidneybeans,Summer,Kerala,20.72,898.1,70.3,0.73,1.368
+lentil,Kharif,Andhra Pradesh,8.47,659.8,49.7,0.78,1.178
+coffee,Rabi,Uttar Pradesh,18.33,1482.9,150.3,1.49,1.377
+rice,Summer,Maharashtra,15.58,615.4,127.8,0.84,3.096
