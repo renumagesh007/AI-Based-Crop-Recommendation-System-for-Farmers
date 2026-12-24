@@ -70,7 +70,7 @@ def train_crop_recommendation_model(crop_csv: Path | None = None) -> dict:
     )
 
     clf = RandomForestClassifier(
-        n_estimators=200,
+        n_estimators=50,
         max_depth=16,
         min_samples_split=3,
         random_state=42,
@@ -135,7 +135,7 @@ def train_yield_prediction_model(yield_csv: Path | None = None) -> dict:
             (
                 "regressor",
                 RandomForestRegressor(
-                    n_estimators=180,
+                    n_estimators=50,
                     max_depth=18,
                     min_samples_split=3,
                     random_state=42,
