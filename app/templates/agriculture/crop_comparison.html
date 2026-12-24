@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+{% block title %}Crop Comparison{% endblock %}
+
+{% block content %}
+<div class="fade-in-up">
+    <h3 class="fw-bold text-success mb-2">
+        <i class="bi bi-bar-chart-line me-2"></i>Crop Comparison
+    </h3>
+    <p class="text-muted mb-4">
+        Compare important crop details to make better farming decisions.
+    </p>
+
+    <div class="agri-card p-4">
+        <div class="table-responsive">
+            <table class="table table-bordered table-hover align-middle">
+                <thead class="table-success">
+                    <tr>
+                        <th>Feature</th>
+                        <th>Crop 1</th>
+                        <th>Crop 2</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th>Water Requirement</th>
+                        <td>Depends on crop</td>
+                        <td>Depends on crop</td>
+                    </tr>
+                    <tr>
+                        <th>Growing Duration</th>
+                        <td>Varies</td>
+                        <td>Varies</td>
+                    </tr>
+                    <tr>
+                        <th>Soil Suitability</th>
+                        <td>Soil dependent</td>
+                        <td>Soil dependent</td>
+                    </tr>
+                    <tr>
+                        <th>Estimated Cost</th>
+                        <td>Varies</td>
+                        <td>Varies</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <p class="text-muted small mb-0">
+            Crop comparison helps farmers understand differences in
+            water needs, growing period, soil suitability and cost.
+        </p>
+    </div>
+</div>
+{% endblock %}
