@@ -79,8 +79,7 @@ def train_crop_recommendation_model(crop_csv: Path | None = None) -> dict:
     clf.fit(X_train, y_train)
     y_pred = clf.predict(X_test)
 
-    cv_scores = cross_val_score(clf, X, y, cv=5, scoring="accuracy")
-
+cv_scores = cross_val_score(clf, X, y, cv=2, scoring="accuracy", n_jobs=1)
     feature_importance = {
         feat: round(float(imp), 4)
         for feat, imp in zip(CROP_FEATURES, clf.feature_importances_)
