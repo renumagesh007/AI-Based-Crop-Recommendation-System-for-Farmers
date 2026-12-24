@@ -72,15 +72,24 @@ def get_crop_model():
     global _crop_model
     if _crop_model is None:
         _ensure_tabular_models()
-        _crop_model = joblib.load(MODELS_DIR / "crop_rf_model.joblib")
+        model_path = MODELS_DIR / "crop_rf_model.joblib"
+        try:
+            _crop_model = joblib.load(model_path)
+        except Exception:
+            train_all_models()
+            _crop_model = joblib.load(model_path)
     return _crop_model
-
 
 def get_yield_model():
     global _yield_model
     if _yield_model is None:
         _ensure_tabular_models()
-        _yield_model = joblib.load(MODELS_DIR / "yield_rf_model.joblib")
+        model_path = MODELS_DIR / "yield_rf_model.joblib"
+        try:
+            _yield_model = joblib.load(model_path)
+        except Exception:
+            train_all_models()
+            _yield_model = joblib.load(model_path)
     return _yield_model
 
 
