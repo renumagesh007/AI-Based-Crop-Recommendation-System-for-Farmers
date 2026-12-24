@@ -1,0 +1,115 @@
+{% extends "base.html" %}
+{% block title %}Farmer Dashboard{% endblock %}
+
+{% block content %}
+<div class="fade-in-up">
+    <h3 class="fw-bold text-success mb-4">Farmer Dashboard</h3>
+
+    <div class="row g-3 mb-4">
+        <div class="col-md-3">
+            <div class="agri-card p-3">
+                <h4 class="text-success">{{ total_recommendations }}</h4>
+                <p class="mb-0">Total Recommendations</p>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="agri-card p-3">
+                <h4 class="text-success">{{ crop_rec_count }}</h4>
+                <p class="mb-0">Crop Recommendations</p>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="agri-card p-3">
+                <h4 class="text-success">{{ fert_rec_count }}</h4>
+                <p class="mb-0">Fertilizer Recommendations</p>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="agri-card p-3">
+                <h4 class="text-success">{{ yield_count }}</h4>
+                <p class="mb-0">Yield Predictions</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="row g-4">
+        <div class="col-lg-6">
+            <div class="agri-card p-3">
+                <h5 class="text-success">Latest Soil Record</h5>
+                {% if latest_soil %}
+                    <p>Nitrogen: {{ latest_soil.nitrogen }}</p>
+                    <p>Phosphorus: {{ latest_soil.phosphorus }}</p>
+                    <p>Potassium: {{ latest_soil.potassium }}</p>
+                {% else %}
+                    <p class="text-muted">No soil records available.</p>
+                {% endif %}
+            </div>
+        </div>
+
+        <div class="col-lg-6">
+            <div class="agri-card p-3">
+                <h5 class="text-success">Latest Weather Record</h5>
+                {% if latest_weather %}
+                    <p>Temperature: {{ latest_weather.temperature }} °C</p>
+                    <p>Humidity: {{ latest_weather.humidity }}%</p>
+                {% else %}
+                    <p class="text-muted">No weather records available.</p>
+                {% endif %}
+            </div>
+        </div>
+
+        <div class="col-lg-6">
+            <div class="agri-card p-3">
+                <h5 class="text-success">Latest Crop Recommendation</h5>
+                {% if latest_crop_rec %}
+                    <h4 class="text-success">{{ latest_crop_rec.predicted_crop|title }}</h4>
+                    <p>Confidence: {{ latest_crop_rec.confidence_score }}%</p>
+                    {% if top_preds %}
+                        <p>Other predictions:</p>
+                        <ul>
+                            {% for item in top_preds %}
+                                <li>{{ item }}</li>
+                            {% endfor %}
+                        </ul>
+                    {% endif %}
+                {% else %}
+                    <p class="text-muted">No crop recommendations yet.</p>
+                {% endif %}
+            </div>
+        </div>
+
+        <div class="col-lg-6">
+            <div class="agri-card p-3">
+                <h5 class="text-success">Upcoming Crop Calendar</h5>
+                {% for item in upcoming_calendars %}
+                    <p>{{ item.crop_name }} - {{ item.expected_harvest_date }}</p>
+                {% else %}
+                    <p class="text-muted">No upcoming calendar events.</p>
+                {% endfor %}
+            </div>
+        </div>
+
+        <div class="col-lg-6">
+            <div class="agri-card p-3">
+                <h5 class="text-success">Recent Activities</h5>
+                {% for item in recent_activities %}
+                    <p>{{ item }}</p>
+                {% else %}
+                    <p class="text-muted">No recent activities.</p>
+                {% endfor %}
+            </div>
+        </div>
+
+        <div class="col-lg-6">
+            <div class="agri-card p-3">
+                <h5 class="text-success">Notifications</h5>
+                {% for item in unread_notifications %}
+                    <p>{{ item }}</p>
+                {% else %}
+                    <p class="text-muted">No new notifications.</p>
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
