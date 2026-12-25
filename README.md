@@ -3,6 +3,10 @@
 A full-stack smart agriculture decision-support web application built with **Flask**, **MySQL / SQLAlchemy**, **Bootstrap 5**, **Scikit-learn**, **Chart.js / Plotly**, **ReportLab**, and optional **TensorFlow** leaf disease classification.
 
 ---
+## Live Demo
+
+🌐 Project Website: https://ai-based-crop-recommendation-system-for-qbn3.onrender.com
+
 
 ## Core Modules Implemented
 
